@@ -25,6 +25,7 @@ def gerar_sitemap(dominio: str, posts: list, prospectos: list = None) -> None:
     urls.append(f"  <url><loc>{dominio}/track-record.html</loc><changefreq>daily</changefreq></url>")
     urls.append(f"  <url><loc>{dominio}/metodologia.html</loc><changefreq>monthly</changefreq></url>")
     urls.append(f"  <url><loc>{dominio}/privacidade.html</loc><changefreq>yearly</changefreq></url>")
+    urls.append(f"  <url><loc>{dominio}/painel-familiar.html</loc><changefreq>monthly</changefreq></url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + "\n".join(urls) + "\n</urlset>\n")

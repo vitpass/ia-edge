@@ -160,7 +160,7 @@ def pagina(titulo: str, descricao: str, conteudo: str, tr: dict, canonical: str,
 <header class="topo">
   <a class="logo" href="/">IA<span>EDGE</span></a>
   {sparkline(tr)}
-  <nav><a href="/prospectos.html">Prospectos</a><a href="/track-record.html">Track record</a><a href="/metodologia.html">Como funciona</a><a href="/feed.xml">RSS</a></nav>
+  <nav><a href="/painel-familiar.html">Painel Familiar</a><a href="/prospectos.html">Prospectos</a><a href="/track-record.html">Track record</a><a href="/metodologia.html">Como funciona</a><a href="/feed.xml">RSS</a></nav>
 </header>
 <main>
 {conteudo}
@@ -631,6 +631,99 @@ def construir_privacidade(tr: dict) -> None:
                    jsonld_webpage("Política de Privacidade", desc, can, SITE["dominio"]))
     (SAIDA / "privacidade.html").write_text(htmlp, encoding="utf-8")
 
+# ---------- página de produto: Painel Familiar ----------
+DEMO_PAINEL = "https://painel-production-ae448f3b.up.railway.app"
+
+FAQ_PAINEL = [
+    ("Preciso ter Home Assistant?",
+     "Não. Agenda, tarefas, compras, recados, assistente e porta-retratos funcionam sem ele. "
+     "O Home Assistant só é necessário para o mapa da casa (luzes, cenas e TV)."),
+    ("Que equipamento é preciso?",
+     "Qualquer tela com navegador: um tablet, uma TV ou um monitor touchscreen com Raspberry Pi "
+     "preso na parede. O painel roda na nuvem e a tela só abre o endereço."),
+    ("Uma família vê os dados da outra?",
+     "Não. Cada família recebe a própria instalação, com endereço, senha e dados separados."),
+    ("Funciona com a agenda do Google?",
+     "Sim, e também com Outlook e iCloud: basta o link privado da agenda no formato iCal. "
+     "Eventos recorrentes e de dia inteiro aparecem nas visões de dia, semana e mês."),
+]
+
+
+def construir_painel(tr: dict) -> None:
+    dominio = SITE["dominio"]
+    can = dominio + "/painel-familiar.html"
+    desc = ("Painel Familiar: agenda, tarefas, compras, recados e controle da casa numa tela "
+            "touchscreen na parede. Integra Google Agenda e Home Assistant.")
+    fig = lambda arq, alt, leg: (f'<figure><img src="/static/painel/{arq}" alt="{html.escape(alt)}" '
+                                 f'width="1600" height="900" loading="lazy">'
+                                 f'<figcaption>{leg}</figcaption></figure>')
+    faq_html = "".join(f"<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>\n" for q, a in FAQ_PAINEL)
+    conteudo = f"""<article class="post produto">
+<p class="eyebrow mono">Produto · IA Edge Lab</p>
+<h1>Painel Familiar: a casa inteira numa tela na parede</h1>
+<p>Uma central de comando para a família, feita para uma tela touchscreen na cozinha ou na sala.
+Agenda de todos, tarefas de cada um, lista de compras, recados à mão e o controle da casa,
+tudo a um toque. Uma alternativa aberta e personalizável aos calendários de parede comerciais.</p>
+<div class="cta">
+  <a class="btn-cta" href="{DEMO_PAINEL}" target="_blank" rel="noopener">Ver demonstração ao vivo →</a>
+  <a class="btn-cta sec" href="#recursos">O que ele faz</a>
+</div>
+{fig("inicio.jpg", "Tela inicial do Painel Familiar com agenda do dia, tarefas por pessoa e lista de compras",
+     "Tela inicial: agenda do dia, tarefas com responsável e lista de compras. Cada item mostra quem adicionou e quando.")}
+
+<h2 id="recursos">O que o painel faz?</h2>
+<div class="recursos">
+  <div><b>📅 Agenda da família</b><span>Google Agenda, Outlook ou iCloud em visões de dia, semana e mês.</span></div>
+  <div><b>✅ Tarefas por pessoa</b><span>Cada membro tem avatar e cor. Filtre o que é de cada um.</span></div>
+  <div><b>🛒 Lista de compras</b><span>Compartilhada em tempo real, por toque ou por voz.</span></div>
+  <div><b>🗺️ Mapa da casa</b><span>Acenda luzes, ative cenas e controle a TV pelo Home Assistant.</span></div>
+  <div><b>✏️ Recados à mão</b><span>Desenhe com o dedo e fixe no mural da família.</span></div>
+  <div><b>🎙️ Assistente</b><span>“Adicionar leite na lista”, “timer de 10 minutos”, “quais as tarefas?”.</span></div>
+  <div><b>📰 Porta-retratos</b><span>Parado, vira um jornal vintage com fotos da família e a agenda do dia.</span></div>
+  <div><b>👤 Quem fez o quê</b><span>Um toque no próprio avatar, sem senha, e o painel registra o autor.</span></div>
+</div>
+
+<h2>Como fica a agenda?</h2>
+<p>As agendas de todos aparecem juntas, cada uma com sua cor. Eventos que se repetem, como a
+natação de segunda e quarta, entram sozinhos. Um toque no dia abre os detalhes.</p>
+{fig("agenda.jpg", "Visão semanal da agenda da família no Painel Familiar", "Visão da semana. Também há visões de dia e de mês.")}
+
+<h2>Como o painel controla a casa?</h2>
+<p>Com o Home Assistant conectado, o painel lê sozinho os cômodos, as luzes, os sensores, as TVs,
+as cenas e as rotinas da casa e monta um mapa em estilo pergaminho. Tocar num cômodo acende ou
+apaga a luz; onde há sensor de movimento, aparecem pegadas. Botões grandes disparam cenas como
+“Cinema” ou “Boa noite”. O painel só controla o que aparece no mapa, nada além disso.</p>
+{fig("casa.jpg", "Mapa da casa em estilo pergaminho com velas indicando luzes acesas", "Mapa da casa: velas acesas indicam as luzes ligadas.")}
+
+<h2>E os recados e o assistente?</h2>
+<p>O quadro de recados aceita desenho com o dedo, em várias cores. O recado fixado vai para o
+mural com o avatar de quem escreveu. O assistente entende comandos simples em português, por
+voz ou digitando, e responde falando.</p>
+{fig("recados.jpg", "Quadro de recados com desenho à mão e mural", "Quadro de recados com o mural ao lado.")}
+{fig("assistente.jpg", "Assistente do Painel Familiar adicionando itens à lista e criando um timer", "O assistente adicionou itens à lista de compras e iniciou um timer.")}
+
+<h2>Como é a instalação?</h2>
+<ul>
+<li><strong>Tela:</strong> tablet, TV ou monitor touchscreen com Raspberry Pi. O painel abre em tela cheia.</li>
+<li><strong>Agenda:</strong> o link privado da agenda Google, Outlook ou iCloud.</li>
+<li><strong>Casa (opcional):</strong> endereço e token do Home Assistant. O mapa se monta sozinho.</li>
+<li><strong>Fotos (opcional):</strong> servidor Immich ou uma lista de fotos.</li>
+</ul>
+<p>Cada família recebe a própria instalação, protegida por senha e com dados separados.</p>
+<div class="cta">
+  <a class="btn-cta" href="{DEMO_PAINEL}" target="_blank" rel="noopener">Abrir a demonstração →</a>
+</div>
+<p class="mono" style="color:var(--grafite);margin-top:12px">A demonstração usa dados de exemplo e é compartilhada entre os visitantes.</p>
+
+<h2>Perguntas rápidas</h2>
+{faq_html}
+</article>"""
+    jsonld = (jsonld_webpage("Painel Familiar", desc, can, dominio) + "\n" + jsonld_faq(FAQ_PAINEL))
+    htmlp = pagina("Painel Familiar: agenda e casa numa tela — " + SITE["nome"], desc, conteudo, tr, can, jsonld,
+                   og_image=f"{dominio}/static/painel/inicio.jpg")
+    (SAIDA / "painel-familiar.html").write_text(htmlp, encoding="utf-8")
+
+
 def main() -> None:
     if SAIDA.exists():
         shutil.rmtree(SAIDA)
@@ -646,6 +739,7 @@ def main() -> None:
     construir_track_record(tr)
     construir_metodologia(tr)
     construir_privacidade(tr)
+    construir_painel(tr)
     dominio = SITE["dominio"]
     seo.gerar_sitemap(dominio, posts, prospectos)
     seo.gerar_rss(dominio, SITE["nome"], SITE["tagline"], posts)

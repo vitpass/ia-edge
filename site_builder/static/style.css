@@ -106,3 +106,19 @@ footer p:last-child{max-width:760px;margin:0 auto}
 .leia li{margin:6px 0}
 .leia a{color:var(--tinta);text-decoration-color:var(--ouro);text-underline-offset:3px}
 .leia p{margin-top:12px;font-size:14px}
+
+/* página de produto: Painel Familiar */
+.produto .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn-cta{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;
+  font-weight:600;text-decoration:none;background:var(--tinta);color:var(--papel)}
+.btn-cta:hover{background:var(--ouro);color:var(--tinta)}
+.btn-cta.sec{background:transparent;color:var(--tinta);border:1px solid var(--tinta)}
+.btn-cta.sec:hover{border-color:var(--ouro);color:var(--ouro);background:transparent}
+.produto figure{margin:22px 0 8px}
+.produto figure img{width:100%;height:auto;display:block;border-radius:10px;
+  border:1px solid var(--nevoa);box-shadow:0 12px 32px rgba(14,27,44,.14)}
+.produto figcaption{font-size:13px;color:var(--grafite);margin-top:8px}
+.recursos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:22px 0}
+.recursos div{background:var(--nevoa);border-radius:8px;padding:16px}
+.recursos b{display:block;font-family:'Space Grotesk',sans-serif;margin-bottom:4px}
+.recursos span{font-size:14px;color:var(--grafite)}
