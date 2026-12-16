@@ -5,7 +5,7 @@
   "posicoes": [
     {
       "ativo": "ITUB4",
-      "percentual_carteira": 15.0,
+      "percentual_carteira": 10.0,
       "preco_referencia": 42.5,
       "data_entrada": "2026-07-19"
     },
@@ -903,6 +903,13 @@
       "cdi_acum": 6.17,
       "ibov_acum": -5.83,
       "sp500_acum": -6.34
+    },
+    {
+      "data": "2026-12-16",
+      "patrimonio": 89755.0,
+      "cdi_acum": 6.22,
+      "ibov_acum": -6.45,
+      "sp500_acum": -7.57
     }
   ],
   "decisoes": [
@@ -993,13 +1000,21 @@
       "percentual_carteira": 4.0,
       "preco_referencia": 44.11,
       "justificativa": "3T26 com dividendo de R$ 1,19/ação abaixo do consenso e capex 2026 elevado para US$ 24-25,5 bi; Brent perdeu prêmio de guerra; desfaz o reforço de 07/10 — reduz de 16% para 12%"
+    },
+    {
+      "data": "2026-12-16",
+      "acao": "vender",
+      "ativo": "ITUB4",
+      "percentual_carteira": 5.0,
+      "preco_referencia": 37.61,
+      "justificativa": "Gatilho de 09/12 disparado: Congresso aprovou a CSLL de 25% para bancos (vale a partir de abril/2027), reduzindo a rentabilidade permanente da tese — reduz de 15% para 10%, com execução atrasada desde 11/12"
     }
   ],
   "estatisticas": {
-    "retorno_total_pct": -9.66,
-    "vs_cdi_pct": -15.83,
-    "vs_ibov_pct": -3.83,
-    "vs_sp500_pct": -3.32,
+    "retorno_total_pct": -10.25,
+    "vs_cdi_pct": -16.47,
+    "vs_ibov_pct": -3.8,
+    "vs_sp500_pct": -2.68,
     "acertos": 0,
     "erros": 0
   }
