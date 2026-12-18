@@ -917,6 +917,13 @@
       "cdi_acum": 6.27,
       "ibov_acum": -5.79,
       "sp500_acum": -6.48
+    },
+    {
+      "data": "2026-12-18",
+      "patrimonio": 91288.0,
+      "cdi_acum": 6.32,
+      "ibov_acum": -4.97,
+      "sp500_acum": -3.5
     }
   ],
   "decisoes": [
@@ -1018,10 +1025,10 @@
     }
   ],
   "estatisticas": {
-    "retorno_total_pct": -9.78,
-    "vs_cdi_pct": -16.05,
-    "vs_ibov_pct": -3.99,
-    "vs_sp500_pct": -3.3,
+    "retorno_total_pct": -8.71,
+    "vs_cdi_pct": -15.03,
+    "vs_ibov_pct": -3.74,
+    "vs_sp500_pct": -5.21,
     "acertos": 0,
     "erros": 0
   }
