@@ -938,6 +938,13 @@
       "cdi_acum": 6.37,
       "ibov_acum": -4.95,
       "sp500_acum": -2.1
+    },
+    {
+      "data": "2026-12-21",
+      "patrimonio": 91406.0,
+      "cdi_acum": 6.37,
+      "ibov_acum": -4.95,
+      "sp500_acum": -2.1
     }
   ],
   "decisoes": [
