@@ -85,6 +85,7 @@ main{flex:1;width:100%;max-width:760px;margin:0 auto;padding:0 20px 60px}
 .stats .grande{font-size:24px;color:var(--ouro)}
 .stats span:last-child{font-size:12px;opacity:.75}
 
+.tabela{overflow-x:auto}
 table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
 th{text-align:left;font-family:var(--mono);font-size:11px;text-transform:uppercase;
    letter-spacing:.06em;color:var(--grafite);padding:8px 10px;border-bottom:2px solid var(--tinta)}

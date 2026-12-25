@@ -24,10 +24,31 @@ AVISO = ("A carteira da IA Edge é <strong>teórica</strong> (paper trading). Es
 
 
 # ---------- markdown mínimo ----------
+SEPARADOR_TABELA = re.compile(r"^\s*\|(\s*:?-+:?\s*\|)+\s*$")
+
+
+def _celulas(ln: str) -> list:
+    return [c.strip() for c in ln.strip().strip("|").split("|")]
+
+
+def _tabela(linhas: list) -> str:
+    """Converte cabeçalho + separador + linhas de uma tabela markdown."""
+    cab = "".join(f"<th>{_inline(c)}</th>" for c in _celulas(linhas[0]))
+    corpo = "".join(
+        "<tr>" + "".join(f"<td>{_inline(c)}</td>" for c in _celulas(ln)) + "</tr>"
+        for ln in linhas[2:]
+    )
+    return (f'<div class="tabela"><table><thead><tr>{cab}</tr></thead>'
+            f"<tbody>{corpo}</tbody></table></div>")
+
+
 def md_para_html(md: str) -> str:
     linhas = md.split("\n")
     saida, em_lista = [], False
-    for ln in linhas:
+    i = 0
+    while i < len(linhas):
+        ln = linhas[i]
+        i += 1
         if re.match(r"^\s*[-*] ", ln):
             if not em_lista:
                 saida.append("<ul>")
@@ -37,7 +58,14 @@ def md_para_html(md: str) -> str:
         if em_lista:
             saida.append("</ul>")
             em_lista = False
-        if ln.startswith("### "):
+        if (ln.lstrip().startswith("|") and i < len(linhas)
+                and SEPARADOR_TABELA.match(linhas[i])):
+            fim = i + 1
+            while fim < len(linhas) and linhas[fim].lstrip().startswith("|"):
+                fim += 1
+            saida.append(_tabela(linhas[i - 1:fim]))
+            i = fim
+        elif ln.startswith("### "):
             saida.append("<h3>" + _inline(ln[4:]) + "</h3>")
         elif ln.startswith("## "):
             saida.append("<h2>" + _inline(ln[3:]) + "</h2>")
@@ -56,7 +84,8 @@ def _inline(t: str) -> str:
     t = html.escape(t, quote=False)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"\*(.+?)\*", r"<em>\1</em>", t)
-    t = re.sub(r"\[(.+?)\]\((https?://[^)]+)\)", r'<a href="\2" rel="noopener">\1</a>', t)
+    t = re.sub(r"\[([^\[\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" rel="noopener">\1</a>', t)
+    t = re.sub(r"\[([^\[\]]+)\]\((/(?!/)[^)\s]*)\)", r'<a href="\2">\1</a>', t)
     return t
 
 
