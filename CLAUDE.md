@@ -23,7 +23,7 @@ cada etapa.
 - `.github/workflows/daily.yml` — publica o site no GitHub Pages a cada push
 - `backtests/` + `data/backtests/` — laboratório de backtests do robô (aba
   /backtests.html); regras e DSL em `backtests/README.md`
-- `.github/workflows/backtests.yml` — motor de backtest no CI (sábados, mudanças nas
+- `.github/workflows/backtests.yml` — motor de backtest no CI (todo dia, mudanças nas
   hipóteses, ou manual)
 
 ## PIPELINE DIÁRIO

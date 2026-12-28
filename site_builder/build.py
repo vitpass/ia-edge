@@ -744,7 +744,7 @@ def construir_backtests(tr: dict, lab: list = ()) -> None:
 <li><strong>Viés de sobrevivência:</strong> testes de tempo de entrada usam índices (que já carregam as empresas falidas dentro deles). Quando um teste usa ações individuais de hoje, o aviso aparece no resultado — empresas que quebraram não estão na amostra, e isso infla o passado.</li>
 <li><strong>Regras imutáveis:</strong> hipótese registrada não muda para melhorar o resultado; se falhar, o veredito fica público.</li>
 </ul>
-<p>O motor roda no GitHub Actions toda semana e o código está
+<p>O motor roda no GitHub Actions todo dia e o código está
 <a href="https://github.com/vitpass/ia-edge" rel="noopener">aberto no repositório</a>.
 Backtest mostra o passado: nenhum resultado aqui garante retorno futuro.</p>
 </article>"""

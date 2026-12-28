@@ -9,7 +9,7 @@ três papéis, e o robô (Claude) ocupa o primeiro e o terceiro:
 1. **Robô formula hipóteses** — escreve em `data/backtests/hipoteses.json`, do zero,
    sem premissas humanas, ANTES de ver qualquer resultado.
 2. **Motor testa** — `.github/workflows/backtests.yml` roda `backtests/engine.py` no
-   GitHub Actions (sábados 08:17 UTC, a cada mudança nas hipóteses, ou manual), baixa
+   GitHub Actions (todo dia às 07:17 UTC, a cada mudança nas hipóteses, ou manual), baixa
    preços ajustados (yfinance, Stooq de reserva) e grava
    `data/backtests/resultados.json`.
 3. **Robô analisa** — lê os resultados e escreve o campo `analise` da hipótese, com
@@ -24,7 +24,7 @@ três papéis, e o robô (Claude) ocupa o primeiro e o terceiro:
   registrada, então o número de tentativas fica público. Quanto mais variantes de uma
   mesma ideia, maior a chance de um vencedor por sorte — por isso `confirmada` exige
   passar fora da amostra E seguir funcionando no acompanhamento ao vivo (os dados que
-  chegam DEPOIS do registro, reavaliados a cada rodada semanal do motor).
+  chegam DEPOIS do registro, reavaliados a cada rodada diária do motor).
 - Estudo de evento só ganha veredito com datas levantadas por **critério fixo**
   (ex.: todos os balanços trimestrais de uma empresa desde um ano, com fonte) —
   nunca datas escolhidas porque "deu certo nelas". O motor grava esse aviso sozinho.
