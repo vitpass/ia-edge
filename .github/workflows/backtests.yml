@@ -1,0 +1,52 @@
+name: IA Edge — backtests
+
+on:
+  schedule:
+    - cron: "17 7 * * *"   # todo dia 07:17 UTC (04:17 BRT), antes da sessão diária do Lab
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - "data/backtests/hipoteses.json"
+      - "backtests/**"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: backtests
+  cancel-in-progress: false
+
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependências
+        run: pip install yfinance pandas numpy
+      - name: Rodar o motor de backtest
+        run: python backtests/engine.py
+      - name: Commitar resultados
+        id: commit
+        run: |
+          git config user.name "ia-edge-backtests"
+          git config user.email "noreply@iaedge.com.br"
+          git add data/backtests/resultados.json
+          if git diff --cached --quiet; then
+            echo "sem mudanças nos resultados"
+            echo "mudou=nao" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "backtests: resultados $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push origin main
+            echo "mudou=sim" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Republicar o site
+        if: steps.commit.outputs.mudou == 'sim'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run daily.yml --ref main --repo "$GITHUB_REPOSITORY"

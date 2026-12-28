@@ -1,0 +1,116 @@
+{
+ "versao": 1,
+ "nota": "Laboratório do robô: hipóteses formuladas do zero — marcadores clássicos, marcadores analíticos próprios, estudos de evento (fatos relevantes) e correlações entre países. Fluxo separado dos posts diários. Registrada aqui, a hipótese fica imutável: se falhar, o veredito é publicado — nunca apagado. Campos e DSL: ver backtests/README.md.",
+ "hipoteses": [
+  {
+   "id": "BT-001",
+   "titulo": "Média de 200 dias em índices globais",
+   "premissa": "Ficar comprado num índice só quando ele está acima da própria média de 200 dias evita as grandes quedas (2008, 2020, 2022) e, depois dos custos, entrega retorno parecido com comprar-e-segurar com drawdown bem menor. Se a tese estiver certa, o filtro deve se pagar sobretudo em mercados voláteis como o Brasil.",
+   "criada_em": "2026-12-28",
+   "status": "ativa",
+   "universo": {
+    "tipo": "indices",
+    "tickers": ["SPY", "QQQ", "EWZ", "EWJ", "EWG", "FXI", "EEM"],
+    "nota": "ETFs de índices (EUA, Nasdaq, Brasil, Japão, Alemanha, China, emergentes) — índice já carrega as falências dentro dele, sem viés de sobrevivência"
+   },
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {
+    "entrada": [{"ind": "close", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}],
+    "saida": [{"ind": "close", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}]
+   },
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  },
+  {
+   "id": "BT-002",
+   "titulo": "Momentum entre países (12 meses menos 1)",
+   "premissa": "Os mercados nacionais que mais subiram nos últimos 12 meses (ignorando o último mês) tendem a continuar subindo. Comprar todo mês os 3 melhores entre 10 ETFs de países deve render mais que segurar os 10 de uma vez — é o fator com mais literatura acadêmica, testado aqui entre países em vez de entre ações.",
+   "criada_em": "2026-12-28",
+   "status": "ativa",
+   "universo": {
+    "tipo": "indices",
+    "tickers": ["SPY", "QQQ", "EWZ", "EWJ", "EWG", "EWU", "FXI", "EEM", "EWC", "EWA"],
+    "nota": "EUA, Nasdaq, Brasil, Japão, Alemanha, Reino Unido, China, emergentes, Canadá, Austrália"
+   },
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {
+    "score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}},
+    "top_n": 3
+   },
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  },
+  {
+   "id": "BT-003",
+   "titulo": "Comprar pânico em índices (RSI de 2 dias)",
+   "premissa": "Quedas curtas e exageradas em índices (RSI de 2 dias abaixo de 10) revertem em poucos pregões; comprar o pânico e sair no repique (RSI acima de 60) rende mais por dia exposto que ficar sempre comprado. O risco da tese: o giro alto pode entregar o ganho inteiro aos custos.",
+   "criada_em": "2026-12-28",
+   "status": "ativa",
+   "universo": {
+    "tipo": "indices",
+    "tickers": ["SPY", "QQQ", "EWZ", "EEM"],
+    "nota": "índices líquidos; reversão curta costuma aparecer mais em índice que em ação isolada"
+   },
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {
+    "entrada": [{"ind": "rsi", "p": {"n": 2}, "op": "<", "ref": 10}],
+    "saida": [{"ind": "rsi", "p": {"n": 2}, "op": ">", "ref": 60}]
+   },
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  },
+  {
+   "id": "BT-004",
+   "titulo": "Cadeia ouro→prata: a prata segue com atraso?",
+   "premissa": "Quando o ouro dispara (alta de mais de 10% em 3 meses), a prata — metade metal monetário, metade industrial — tende a seguir com atraso e amplificar o movimento. Comprar prata só nesses períodos deve capturar as disparadas e dormir em caixa no resto do tempo. É a primeira cadeia do blog posta à prova com números.",
+   "criada_em": "2026-12-28",
+   "status": "ativa",
+   "universo": {
+    "tipo": "indices",
+    "tickers": ["SLV"],
+    "nota": "ETF de prata física; o gatilho vem do GLD (ouro), que entra só como sinal"
+   },
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {
+    "entrada": [{"ind": "ret", "p": {"n": 63}, "de": "GLD", "op": ">", "ref": 0.10}],
+    "saida": [{"ind": "ret", "p": {"n": 63}, "de": "GLD", "op": "<", "ref": 0.0}]
+   },
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  },
+  {
+   "id": "BT-005",
+   "titulo": "O fechamento dos EUA comanda o Brasil no dia seguinte?",
+   "premissa": "Correlação entre países posta à prova: quando o S&P 500 fecha em alta, o mercado brasileiro tende a subir no pregão seguinte — e vice-versa. Se o arrasto existir e sobreviver ao giro diário com custos, é um marcador de vai-e-vem entre países que vale generalizar para outros pares; se não, fica demonstrado que 'seguir Wall Street' já está no preço na abertura.",
+   "criada_em": "2026-12-28",
+   "status": "ativa",
+   "universo": {
+    "tipo": "indices",
+    "tickers": ["EWZ"],
+    "nota": "ETF do Brasil listado em NY; o SPY entra só como gatilho do sinal"
+   },
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {
+    "entrada": [{"ind": "ret", "p": {"n": 1}, "de": "SPY", "op": ">", "ref": 0}],
+    "saida": [{"ind": "ret", "p": {"n": 1}, "de": "SPY", "op": "<", "ref": 0}]
+   },
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  }
+ ]
+}

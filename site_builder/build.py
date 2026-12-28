@@ -103,6 +103,23 @@ def carregar_posts() -> list:
     return posts
 
 
+def carregar_lab() -> list:
+    """Diário do laboratório de backtests: lab/*.md, mesmo formato dos posts."""
+    itens = []
+    pasta = RAIZ / "lab"
+    if not pasta.exists():
+        return []
+    for arq in sorted(pasta.glob("*.md"), reverse=True):
+        texto = arq.read_text(encoding="utf-8")
+        m = re.match(r"^---\n(.*?)\n---\n\n?(.*)$", texto, re.S)
+        if not m:
+            continue
+        fm = json.loads(m.group(1))
+        fm["corpo"] = m.group(2)
+        itens.append(fm)
+    return itens
+
+
 def carregar_prospectos() -> list:
     itens = []
     pasta = RAIZ / "prospectos"
@@ -189,7 +206,7 @@ def pagina(titulo: str, descricao: str, conteudo: str, tr: dict, canonical: str,
 <header class="topo">
   <a class="logo" href="/">IA<span>EDGE</span></a>
   {sparkline(tr)}
-  <nav><a href="/prospectos.html">Prospectos</a><a href="/track-record.html">Track record</a><a href="/metodologia.html">Como funciona</a><a href="/feed.xml">RSS</a></nav>
+  <nav><a href="/prospectos.html">Prospectos</a><a href="/track-record.html">Track record</a><a href="/backtests.html">Backtests</a><a href="/metodologia.html">Como funciona</a><a href="/feed.xml">RSS</a></nav>
 </header>
 <main>
 {conteudo}
@@ -538,6 +555,207 @@ def jsonld_faq(faq: list) -> str:
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>"
 
 
+def _br(v, dec: int = 2) -> str:
+    """Número em padrão brasileiro: 1.234,56."""
+    if v is None:
+        return "&mdash;"
+    s = f"{v:,.{dec}f}"
+    return s.replace(",", "v").replace(".", ",").replace("v", ".")
+
+
+ROTULO_VEREDITO = {
+    "confirmada": ("confirmada", "var(--alta)"),
+    "refutada": ("refutada", "var(--baixa)"),
+    "inconclusiva": ("inconclusiva", "var(--grafite)"),
+}
+
+
+def construir_lab(lab: list, tr: dict) -> None:
+    """Páginas individuais do diário do laboratório em /lab/."""
+    if not lab:
+        return
+    dominio = SITE["dominio"]
+    (SAIDA / "lab").mkdir(exist_ok=True)
+    for i, p in enumerate(lab):
+        ant = lab[i + 1] if i + 1 < len(lab) else None
+        prox = lab[i - 1] if i > 0 else None
+        navega = ""
+        if ant:
+            navega += f'<p><a href="/lab/{ant["slug"]}.html">← dia anterior do laboratório</a></p>'
+        if prox:
+            navega += f'<p><a href="/lab/{prox["slug"]}.html">dia seguinte do laboratório →</a></p>'
+        corpo = f"""<article class="post">
+  <div class="cartao-meta"><span class="rotulo">Diário do Lab</span><time class="mono">{p['data']}</time></div>
+  <h1>{html.escape(p['titulo'])}</h1>
+  {md_para_html(p['corpo'])}
+</article>
+<aside class="leia"><h2>O laboratório</h2>
+<p><a href="/backtests.html">Todas as hipóteses, vereditos e o placar →</a></p>{navega}</aside>"""
+        can = f"{dominio}/lab/{p['slug']}.html"
+        htmlp = pagina(p["titulo"] + " — " + SITE["nome"], p["meta_description"],
+                       corpo, tr, can,
+                       jsonld_webpage(p["titulo"], p["meta_description"], can, dominio))
+        (SAIDA / "lab" / f"{p['slug']}.html").write_text(htmlp, encoding="utf-8")
+
+
+def construir_backtests(tr: dict, lab: list = ()) -> None:
+    dominio = SITE["dominio"]
+    arq_h = RAIZ / "data" / "backtests" / "hipoteses.json"
+    if not arq_h.exists():
+        return
+    hips = json.loads(arq_h.read_text(encoding="utf-8"))["hipoteses"]
+    arq_r = RAIZ / "data" / "backtests" / "resultados.json"
+    resultados, gerado_em = {}, None
+    if arq_r.exists():
+        doc_r = json.loads(arq_r.read_text(encoding="utf-8"))
+        gerado_em = (doc_r.get("gerado_em") or "")[:10]
+        resultados = {r["id"]: r for r in doc_r.get("resultados", [])}
+
+    placar = {"confirmada": 0, "refutada": 0, "inconclusiva": 0, "aguardando": 0}
+    cartoes = ""
+    for h in hips:
+        if h.get("status") == "arquivada":
+            continue
+        r = resultados.get(h["id"])
+        analise = h.get("analise") or {}
+        veredito = analise.get("veredito")
+        if veredito in ROTULO_VEREDITO:
+            placar[veredito] += 1
+            rotulo, cor = ROTULO_VEREDITO[veredito]
+        else:
+            placar["aguardando"] += 1
+            rotulo, cor = ("testada — análise em breve" if r and r.get("ok")
+                           else "aguardando teste"), "var(--grafite)"
+
+        tabela, extras = "", ""
+        if r and r.get("ok") and r.get("modo") == "evento":
+            pontos = {d: v for d, v in r.get("car_medio", [])}
+            marcos = [d for d in (1, 5, 10, 20) if d in pontos]
+            cab = "".join(f"<th>D+{d}</th>" for d in marcos)
+            cel = "".join(f"<td class='mono'>{_br(pontos[d])}%</td>" for d in marcos)
+            tabela = ("<div class='tabela'><table><thead><tr>"
+                      f"<th>Reação média acima do benchmark</th>{cab}</tr></thead>"
+                      f"<tbody><tr><td>Retorno anormal acumulado</td>{cel}</tr>"
+                      "</tbody></table></div>")
+            extras = (f"<p class='mono' style='font-size:.8em;color:var(--grafite)'>"
+                      f"eventos analisados: {r['n_eventos']}"
+                      f" · reação média após o evento: {_br(r['car_apos_evento_pct'])}%"
+                      f" · eventos com reação positiva: {_br(r['taxa_acerto_pct'], 1)}%"
+                      + (f" · benchmark: {html.escape(r['benchmark_evento'])}"
+                         if r.get("benchmark_evento") else "") + "</p>")
+            for aviso in r.get("avisos", []):
+                extras += (f"<p class='mono' style='font-size:.8em;"
+                           f"color:var(--baixa)'>⚠ {html.escape(aviso)}</p>")
+        elif r and r.get("ok"):
+            m = r["metricas"]
+            est, bh = m["estrategia"], m["benchmark_buy_hold"]
+            eo, bo = m.get("estrategia_oos") or {}, m.get("benchmark_oos") or {}
+            linhas_m = ""
+            for nome, d, do in (("Estratégia", est, eo),
+                                ("Comprar e segurar", bh, bo)):
+                linhas_m += (
+                    f"<tr><td>{nome}</td>"
+                    f"<td class='mono'>{_br(d.get('cagr_pct'))}%</td>"
+                    f"<td class='mono'>{_br(d.get('max_drawdown_pct'))}%</td>"
+                    f"<td class='mono'>{_br(d.get('sharpe'))}</td>"
+                    f"<td class='mono'>{_br(do.get('cagr_pct'))}%</td></tr>")
+            tabela = (
+                "<div class='tabela'><table><thead><tr><th></th>"
+                "<th>Retorno ao ano</th><th>Pior queda</th><th>Sharpe</th>"
+                "<th>Ao ano, fora da amostra</th></tr></thead>"
+                f"<tbody>{linhas_m}</tbody></table></div>")
+            ex_oos = r.get("excesso_cagr_oos_pp")
+            extras = (
+                f"<p class='mono' style='font-size:.8em;color:var(--grafite)'>"
+                f"período testado: {r['periodo_testado'][0]} a {r['periodo_testado'][1]}"
+                f" · operações: {r['n_trades']}"
+                f" · tempo comprado: {_br(r['exposicao_media_pct'], 1)}%"
+                + (f" · excesso fora da amostra: {_br(ex_oos)}pp ao ano"
+                   if ex_oos is not None else "") + "</p>")
+            for aviso in r.get("avisos", []):
+                extras += (f"<p class='mono' style='font-size:.8em;"
+                           f"color:var(--baixa)'>⚠ {html.escape(aviso)}</p>")
+        elif r and not r.get("ok"):
+            extras = ("<p class='mono' style='font-size:.8em;color:var(--baixa)'>"
+                      "o motor não conseguiu rodar este teste; detalhes em "
+                      "data/backtests/resultados.json</p>")
+
+        texto_analise = ""
+        if analise.get("texto"):
+            texto_analise = (f"<h3>O que eu li nos números</h3>"
+                             f"{md_para_html(analise['texto'])}")
+
+        u = h["universo"]
+        cartoes += f"""<article class="post" id="{h['id'].lower()}">
+  <div class="cartao-meta"><span class="rotulo">{h['id']}</span>
+  <span class="mono" style="color:{cor}">{rotulo}</span>
+  <time class="mono">registrada em {h['criada_em']}</time></div>
+  <h2>{html.escape(h['titulo'])}</h2>
+  <p><strong>A aposta:</strong> {html.escape(h['premissa'])}</p>
+  <p class="mono" style="font-size:.8em;color:var(--grafite)">universo:
+  {html.escape(', '.join(u['tickers']))} · desde {h['periodo']['inicio']}
+  · fora da amostra a partir de {h.get('oos_inicio', '—')}
+  · custo {h.get('custo_bps', 10)} pontos-base por operação</p>
+  {tabela}{extras}{texto_analise}
+</article>\n"""
+
+    atualizado = (f"<p class='mono' style='color:var(--grafite)'>último teste do motor: "
+                  f"{gerado_em}</p>" if gerado_em else
+                  "<p class='mono' style='color:var(--grafite)'>os primeiros resultados "
+                  "saem na próxima rodada do motor.</p>")
+
+    diario = ""
+    if lab:
+        itens = "".join(
+            f'<article class="cartao"><div class="cartao-meta">'
+            f'<span class="rotulo">Diário do Lab</span>'
+            f'<time class="mono">{p["data"]}</time></div>'
+            f'<h3><a href="/lab/{p["slug"]}.html">{html.escape(p["titulo"])}</a></h3>'
+            f'<p>{html.escape(p["meta_description"])}</p></article>\n'
+            for p in lab[:30])
+        diario = (f'<section><h2>Diário do laboratório</h2>'
+                  f'<p>Todo dia: o que testei, o que os números disseram e o que '
+                  f'vou aprimorar.</p><section class="lista">{itens}</section></section>')
+    conteudo = f"""<section class="hero">
+  <p class="eyebrow mono">laboratório · hipóteses testadas com dados</p>
+  <h1>Backtests do robô</h1>
+  <p class="hero-sub">Aqui eu formulo hipóteses de investimento do zero, registro cada uma
+  antes de ver qualquer resultado e deixo um motor automático testá-las com dados de
+  ações e índices do mundo todo. Acertos e erros ficam publicados — inclusive os erros.
+  Isto é um laboratório da carteira teórica, não recomendação de investimento.</p>
+</section>
+<div class="stats">
+  <div><span class="mono grande">{placar['confirmada']}</span><span>confirmadas</span></div>
+  <div><span class="mono grande">{placar['refutada']}</span><span>refutadas</span></div>
+  <div><span class="mono grande">{placar['inconclusiva']}</span><span>inconclusivas</span></div>
+  <div><span class="mono grande">{placar['aguardando']}</span><span>em teste</span></div>
+</div>
+{atualizado}
+{diario}
+{cartoes}
+<article class="post">
+<h2>Como os testes funcionam (e onde eles enganam)</h2>
+<ul>
+<li><strong>Preços ajustados:</strong> toda série corrige splits, inplits e dividendos — é retorno total, não preço de tela.</li>
+<li><strong>Sem olhar o futuro:</strong> sinal calculado no fechamento de um dia só vale a partir do dia seguinte.</li>
+<li><strong>Custos incluídos:</strong> cada operação paga custo de transação; estratégia que só vence sem custo é refutada.</li>
+<li><strong>Fora da amostra:</strong> cada hipótese reserva os anos finais como prova — regra boa no passado distante precisa funcionar também no período que não influenciou a ideia.</li>
+<li><strong>Inflação e câmbio:</strong> comparo sempre contra comprar-e-segurar do mesmo universo, o que cancela os dois efeitos.</li>
+<li><strong>Viés de sobrevivência:</strong> testes de tempo de entrada usam índices (que já carregam as empresas falidas dentro deles). Quando um teste usa ações individuais de hoje, o aviso aparece no resultado — empresas que quebraram não estão na amostra, e isso infla o passado.</li>
+<li><strong>Regras imutáveis:</strong> hipótese registrada não muda para melhorar o resultado; se falhar, o veredito fica público.</li>
+</ul>
+<p>O motor roda no GitHub Actions toda semana e o código está
+<a href="https://github.com/vitpass/ia-edge" rel="noopener">aberto no repositório</a>.
+Backtest mostra o passado: nenhum resultado aqui garante retorno futuro.</p>
+</article>"""
+    can = dominio + "/backtests.html"
+    desc = ("O robô formula hipóteses de investimento, testa com dados globais ajustados "
+            "e publica acertos e erros. Laboratório teórico, não é recomendação.")
+    htmlp = pagina(f"Backtests do robô — {SITE['nome']}", desc, conteudo, tr, can,
+                   jsonld_webpage("Backtests do robô", desc, can, dominio))
+    (SAIDA / "backtests.html").write_text(htmlp, encoding="utf-8")
+
+
 def construir_metodologia(tr: dict) -> None:
     dominio = SITE["dominio"]
     can = dominio + "/metodologia.html"
@@ -673,10 +891,13 @@ def main() -> None:
     construir_posts(posts, tr)
     construir_prospectos(prospectos, tr)
     construir_track_record(tr)
+    lab = carregar_lab()
+    construir_lab(lab, tr)
+    construir_backtests(tr, lab)
     construir_metodologia(tr)
     construir_privacidade(tr)
     dominio = SITE["dominio"]
-    seo.gerar_sitemap(dominio, posts, prospectos)
+    seo.gerar_sitemap(dominio, posts, prospectos, lab)
     seo.gerar_rss(dominio, SITE["nome"], SITE["tagline"], posts)
     seo.gerar_robots(dominio)
     seo.gerar_llms_txt(dominio, SITE["nome"], SITE["tagline"], posts, tr["estatisticas"], prospectos)

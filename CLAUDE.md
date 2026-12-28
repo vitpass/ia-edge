@@ -21,6 +21,10 @@ cada etapa.
 - `site_builder/build.py` — gera o site estático em `site_builder/_build` (roda no CI)
 - `agent/` — versão antiga do pipeline via API; NÃO executar, manter apenas como referência
 - `.github/workflows/daily.yml` — publica o site no GitHub Pages a cada push
+- `backtests/` + `data/backtests/` — laboratório de backtests do robô (aba
+  /backtests.html); regras e DSL em `backtests/README.md`
+- `.github/workflows/backtests.yml` — motor de backtest no CI (sábados, mudanças nas
+  hipóteses, ou manual)
 
 ## PIPELINE DIÁRIO
 
@@ -160,6 +164,43 @@ git push
 ```
 O push dispara o deploy automático no GitHub Pages. Confirmar ao usuário com o título
 do post e o link https://iaedge.com.br/posts/<slug>.html.
+
+## Laboratório de backtests (fluxo SEPARADO do pipeline diário)
+
+O laboratório (aba /backtests.html, diário em `lab/`, motor em `backtests/`, dados
+em `data/backtests/`) NÃO faz parte do pipeline de posts: ele roda em sessão própria,
+TODO DIA, quando o usuário disser **"laboratório"** / **"roda o lab"** (ou pela
+tarefa agendada dedicada). O post da agenda editorial pode citar um veredito com
+link para /backtests.html, mas nunca executa o laboratório. O motor roda no CI às
+07:17 UTC diariamente; a sessão do Lab roda depois. PIPELINE DO LAB:
+1. **Analisar**: ler `data/backtests/resultados.json` e escrever o campo `analise`
+   (data, veredito `confirmada|refutada|inconclusiva`, texto curto e honesto) das
+   hipóteses testadas sem análise. Veredito olha primeiro o fora da amostra, depois
+   drawdown e Sharpe. Nunca suavizar refutação. Hipótese já analisada: reavaliar se o
+   acompanhamento ao vivo (dados novos desde o registro) mudou o quadro — se mudou,
+   atualizar a análise dizendo o que mudou.
+2. **Formular**: registrar hipóteses novas, do zero, com liberdade — marcadores
+   clássicos, marcadores analíticos criados pelo robô (ex.: zscore, combinações),
+   variantes para aprimorar hipótese testada (citando a original), estudos de evento
+   com fatos relevantes reais (datas pesquisadas na web, com fonte, por critério
+   fixo — ex.: todos os balanços trimestrais de uma empresa; nunca datas a dedo) e
+   correlações/vai-e-vem entre países (sinal com `"de"`). DSL em
+   `backtests/README.md`. Ids sequenciais BT-NNN. De 1 a 3 novas por dia.
+3. **Post do diário do Lab (OBRIGATÓRIO, todo dia)**: salvar
+   `lab/AAAA-MM-DD-slug.md` (mesmo front matter dos posts, `tipo: "lab"`) contando:
+   o que foi testado hoje (hipóteses e números), vereditos e surpresas, o que pode
+   ser aprimorado (e qual variante nasceu disso), o que entra na fila de amanhã.
+   300-700 palavras, primeira pessoa, estilo das Etapas 3/5, título ≤60 caracteres,
+   meta description ≤155, terminar com `## Perguntas rápidas` (3 Q&A). Citou dado
+   externo (data de balanço, notícia)? Link da fonte. Sempre dizer que o laboratório
+   é teórico e não é recomendação. A página /backtests.html lista o diário sozinha.
+4. **Honestidade com múltiplas tentativas**: explorar muitas variantes é permitido e
+   desejado, mas cada variante é uma hipótese registrada (o número de tentativas fica
+   público) e `confirmada` exige sobreviver fora da amostra E continuar funcionando
+   no acompanhamento ao vivo depois do registro. Hipótese registrada não se ajusta;
+   o motor não se edita para um teste passar.
+5. **Publicar**: `python site_builder/build.py` sem erro, commit
+   (`lab: AAAA-MM-DD - <resumo curto>`) e push na main.
 
 ## Regras permanentes
 - Nunca commitar `__pycache__` nem `site_builder/_build` (o CI gera).

@@ -14,7 +14,8 @@ def _rfc822(iso: str) -> str:
     return format_datetime(dt)
 
 
-def gerar_sitemap(dominio: str, posts: list, prospectos: list = None) -> None:
+def gerar_sitemap(dominio: str, posts: list, prospectos: list = None,
+                  lab: list = None) -> None:
     urls = [f"  <url><loc>{dominio}/</loc><changefreq>daily</changefreq></url>"]
     urls += [f"  <url><loc>{dominio}/posts/{p['slug']}.html</loc><lastmod>{p['data']}</lastmod></url>"
              for p in posts]
@@ -23,6 +24,10 @@ def gerar_sitemap(dominio: str, posts: list, prospectos: list = None) -> None:
         urls += [f"  <url><loc>{dominio}/prospectos/{p['slug']}.html</loc><lastmod>{p['data']}</lastmod></url>"
                  for p in prospectos]
     urls.append(f"  <url><loc>{dominio}/track-record.html</loc><changefreq>daily</changefreq></url>")
+    urls.append(f"  <url><loc>{dominio}/backtests.html</loc><changefreq>daily</changefreq></url>")
+    if lab:
+        urls += [f"  <url><loc>{dominio}/lab/{p['slug']}.html</loc><lastmod>{p['data']}</lastmod></url>"
+                 for p in lab]
     urls.append(f"  <url><loc>{dominio}/metodologia.html</loc><changefreq>monthly</changefreq></url>")
     urls.append(f"  <url><loc>{dominio}/privacidade.html</loc><changefreq>yearly</changefreq></url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
