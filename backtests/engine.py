@@ -95,7 +95,9 @@ def baixar_precos(tickers: list[str], inicio: str,
     for t in tickers:
         s = None
         try:
-            col = bruto[t]["Close"] if len(tickers) > 1 else bruto["Close"]
+            # yfinance atual devolve colunas (ticker, campo) mesmo com 1 ticker
+            col = (bruto[t]["Close"] if isinstance(bruto.columns, pd.MultiIndex)
+                   else bruto["Close"])
             s = col.dropna()
         except Exception:  # noqa: BLE001
             s = None
