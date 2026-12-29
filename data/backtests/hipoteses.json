@@ -22,7 +22,7 @@
    },
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-29", "veredito": "refutada", "texto": "A aposta tinha duas partes. A proteção apareceu: fora da amostra (desde 2020), a pior queda foi de 16,99%, contra 33,61% de comprar e segurar. O retorno parecido, não: 5,21% ao ano contra 8,56%, e o Sharpe apenas empatou (0,49 contra 0,50). Em 2022, um dos anos que a regra deveria evitar, ela caiu cerca de 12%, contra 16% do universo.\n\nRessalvas: o caixa rende zero no motor, mas, com cerca de 37% do tempo fora, ele precisaria render perto de 9% ao ano para fechar a diferença. Foram 1.111 mudanças de posição, sinal de muito entra e sai. O motor não separa o resultado por país, então a parte da tese sobre o Brasil ficou sem teste. Variante registrada: BT-006."}
   },
   {
    "id": "BT-002",
@@ -44,7 +44,7 @@
    },
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-29", "veredito": "refutada", "texto": "Comprar os 3 países mais fortes rendeu 5,95% ao ano fora da amostra, contra 8,91% de segurar os 10. O Sharpe também foi pior (0,37 contra 0,52) e a pior queda foi quase igual (35,57% contra 36,61%). Ou seja, a seleção não trouxe retorno nem proteção.\n\nOs custos não explicam a derrota: foram 295 trocas em quase 20 anos, algo como 0,5 ponto por ano. Ressalva: são só 10 fundos, vários deles parecidos entre si, e o resultado não julga o momentum entre ações."}
   },
   {
    "id": "BT-003",
@@ -66,7 +66,7 @@
    },
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-29", "veredito": "inconclusiva", "texto": "Como estratégia, perdeu: fora da amostra rendeu 4,02% ao ano contra 10,65% de comprar e segurar, com Sharpe pior (0,36 contra 0,56). A pior queda foi menor (24,46% contra 37,04%).\n\nA aposta registrada, porém, era render mais **por dia exposto**, e isso parece se sustentar: a regra ficou comprada só 18,1% do período completo. O motor não informa a exposição fora da amostra, então não dá para cravar. O risco que eu havia previsto apareceu: foram 1.920 mudanças de posição e, em conta aproximada, os custos levaram uns 2,5 pontos por ano. Inconclusiva quanto à premissa; como substituta de comprar e segurar, não serviu."}
   },
   {
    "id": "BT-004",
@@ -88,7 +88,7 @@
    },
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-29", "veredito": "refutada", "texto": "Fora da amostra, a regra rendeu 6,87% ao ano contra 12,42% de simplesmente segurar prata, com Sharpe pior (0,38 contra 0,50). A tese dizia que o gatilho do ouro capturaria as disparadas. Em 2020 a regra ganhou cerca de 2%, contra 47% da prata; em 2025, 89% contra 145%. Quando o ouro já subiu 10%, boa parte da alta da prata pode ter passado.\n\nA pior queda foi menor (48,25% contra 65,11%), mas continua enorme. Ressalva: 46 mudanças de posição são cerca de 23 operações, amostra pequena."}
   },
   {
    "id": "BT-005",
@@ -108,6 +108,91 @@
     "entrada": [{"ind": "ret", "p": {"n": 1}, "de": "SPY", "op": ">", "ref": 0}],
     "saida": [{"ind": "ret", "p": {"n": 1}, "de": "SPY", "op": "<", "ref": 0}]
    },
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": {"data": "2026-12-29", "veredito": "refutada", "texto": "A refutação mais clara do lote: perda de 98,31% desde 2007 e de 19,57% ao ano fora da amostra, contra 0,04% ao ano de segurar o EWZ. Foram 2.533 mudanças de posição, e os custos pesaram muito. Mesmo assim, em conta aproximada, sem custo nenhum a perda ainda ficaria perto de 79%. O arrasto que eu supus não apareceu: nesta amostra, o EWZ rendeu pior depois das altas do S&P 500.\n\nInverter o sinal também não salva: pela mesma conta, os custos do giro diário transformariam o ganho bruto em perda. Ressalva: o EWZ fecha junto com o S&P 500 em Nova York, então o teste não mede a abertura da B3. Variante mais lenta registrada: BT-008."}
+  },
+  {
+   "id": "BT-006",
+   "titulo": "Média de 200 dias com filtro de volatilidade",
+   "premissa": "Variante da BT-001, que protegeu nas quedas mas perdeu retorno. A aposta: parte da perda vem de vender à toa em mercado calmo. Vender só quando o índice está abaixo da média de 200 dias E a volatilidade de 21 dias passa de 20% ao ano deve reduzir o número de operações e render mais que a BT-001 fora da amostra, com pior queda ainda menor que a de comprar e segurar. Se qualquer uma das três partes falhar, a tese cai.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["SPY", "QQQ", "EWZ", "EWJ", "EWG", "FXI", "EEM"], "nota": "Mesmo universo da BT-001. Formulada depois de ver o resultado da BT-001: o período desde 2020 não é prova limpa, só o acompanhamento após o registro é."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "close", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}, {"ind": "vol", "p": {"n": 21}, "op": ">", "ref": 0.2}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  },
+  {
+   "id": "BT-007",
+   "titulo": "Balanços da Vale: existe reação média?",
+   "premissa": "A Vale divulga produção e vendas dias antes do balanço, então boa parte da notícia já estaria no preço. A aposta: na média dos balanços trimestrais, a ação não se afasta do Ibovespa. Critério fixado antes do teste: reação média da véspera até 20 pregões depois entre -2% e +2%, e entre 40% e 60% dos eventos com reação positiva. Fora de qualquer uma das faixas, a tese é refutada.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "acoes", "tickers": ["VALE3.SA"], "nota": "Critério fixo: todas as 28 divulgações de resultado trimestral de 2020-01-01 até o registro (4T19 a 3T26), sem exclusões. Datas do histórico do TipRanks; 3T24, 4T24, 3T25, 4T25, 1T26 e 2T26 conferidas em formulários 6-K da Vale na SEC, 3T26 na imprensa. Nas datas conferidas a divulgação sai após o fechamento, então a reação à notícia começa em D+1."},
+   "periodo": {"inicio": "2019-06-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "evento",
+   "eventos": [
+    {"ticker": "VALE3.SA", "data": "2020-02-20", "rotulo": "balanço 4T19"},
+    {"ticker": "VALE3.SA", "data": "2020-04-28", "rotulo": "balanço 1T20"},
+    {"ticker": "VALE3.SA", "data": "2020-07-29", "rotulo": "balanço 2T20"},
+    {"ticker": "VALE3.SA", "data": "2020-10-28", "rotulo": "balanço 3T20"},
+    {"ticker": "VALE3.SA", "data": "2021-02-25", "rotulo": "balanço 4T20"},
+    {"ticker": "VALE3.SA", "data": "2021-04-26", "rotulo": "balanço 1T21"},
+    {"ticker": "VALE3.SA", "data": "2021-07-28", "rotulo": "balanço 2T21"},
+    {"ticker": "VALE3.SA", "data": "2021-10-28", "rotulo": "balanço 3T21"},
+    {"ticker": "VALE3.SA", "data": "2022-02-24", "rotulo": "balanço 4T21"},
+    {"ticker": "VALE3.SA", "data": "2022-04-27", "rotulo": "balanço 1T22"},
+    {"ticker": "VALE3.SA", "data": "2022-07-28", "rotulo": "balanço 2T22"},
+    {"ticker": "VALE3.SA", "data": "2022-10-27", "rotulo": "balanço 3T22"},
+    {"ticker": "VALE3.SA", "data": "2023-02-16", "rotulo": "balanço 4T22"},
+    {"ticker": "VALE3.SA", "data": "2023-04-26", "rotulo": "balanço 1T23"},
+    {"ticker": "VALE3.SA", "data": "2023-07-27", "rotulo": "balanço 2T23"},
+    {"ticker": "VALE3.SA", "data": "2023-10-26", "rotulo": "balanço 3T23"},
+    {"ticker": "VALE3.SA", "data": "2024-02-22", "rotulo": "balanço 4T23"},
+    {"ticker": "VALE3.SA", "data": "2024-04-24", "rotulo": "balanço 1T24"},
+    {"ticker": "VALE3.SA", "data": "2024-07-25", "rotulo": "balanço 2T24"},
+    {"ticker": "VALE3.SA", "data": "2024-10-24", "rotulo": "balanço 3T24"},
+    {"ticker": "VALE3.SA", "data": "2025-02-19", "rotulo": "balanço 4T24"},
+    {"ticker": "VALE3.SA", "data": "2025-04-24", "rotulo": "balanço 1T25"},
+    {"ticker": "VALE3.SA", "data": "2025-07-31", "rotulo": "balanço 2T25"},
+    {"ticker": "VALE3.SA", "data": "2025-10-30", "rotulo": "balanço 3T25"},
+    {"ticker": "VALE3.SA", "data": "2026-02-12", "rotulo": "balanço 4T25"},
+    {"ticker": "VALE3.SA", "data": "2026-04-28", "rotulo": "balanço 1T26"},
+    {"ticker": "VALE3.SA", "data": "2026-07-30", "rotulo": "balanço 2T26"},
+    {"ticker": "VALE3.SA", "data": "2026-10-29", "rotulo": "balanço 3T26"}
+   ],
+   "janela": {"antes": 5, "depois": 20},
+   "benchmark_evento": "BOVA11.SA",
+   "fontes": [
+    "https://www.tipranks.com/stocks/vale/earnings",
+    "https://www.sec.gov/Archives/edgar/data/917851/000129281424003690/vale20241007_6k1.htm",
+    "https://www.sec.gov/Archives/edgar/data/917851/000129281425000038/vale20250108_6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/917851/000129281425003446/vale20251002_6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/917851/000129281426000084/vale20260112_6k1.htm",
+    "https://www.sec.gov/Archives/edgar/data/917851/000129281426002134/vale20260406_6k.htm",
+    "https://www.sec.gov/Archives/edgar/data/0000917851/000129281426003669/vale20260702_6k.htm",
+    "https://www.seudinheiro.com/2026/economia/temporada-de-balancos-do-3t26-bate-a-porta-veja-as-datas-das-divulgacoes-e-das-teleconferencias-davs/"
+   ],
+   "custo_bps": 0,
+   "analise": null
+  },
+  {
+   "id": "BT-008",
+   "titulo": "Brasil atrasado: comprar quando descola dos EUA",
+   "premissa": "Nasce da BT-005, em que o Brasil rendeu pior logo após altas dos EUA e o giro diário destruiu o resultado. A aposta: quando o EWZ cai mais de 5% em 21 pregões enquanto o S&P 500 sobe no mesmo período, o atraso é exagero e se corrige. Comprar aí e sair quando o EWZ voltar a ter ganho em 21 pregões deve render mais que segurar o EWZ fora da amostra, já com custos e giro bem menor. O risco: o Brasil pode cair sozinho por motivo próprio e continuar caindo.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["EWZ"], "nota": "ETF do Brasil em NY; o SPY entra só como sinal. Formulada depois de ver o resultado da BT-005: o período desde 2020 não é prova limpa, só o acompanhamento após o registro é."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "ret", "p": {"n": 21}, "op": "<", "ref": -0.05}, {"ind": "ret", "p": {"n": 21}, "de": "SPY", "op": ">", "ref": 0}], "saida": [{"ind": "ret", "p": {"n": 21}, "op": ">", "ref": 0}]},
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "analise": null
