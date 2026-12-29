@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-29T17:10:40Z",
+ "gerado_em": "2026-12-29T17:11:40Z",
  "nota": "Resultados brutos do motor. Preços ajustados por splits, inplits e dividendos (retorno total). Comparação sempre contra comprar-e-segurar do mesmo universo, o que neutraliza inflação e câmbio. Carteira teórica; nada aqui é recomendação.",
  "resultados": [
   {
@@ -23,7 +23,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 292.01,
+     "retorno_total_pct": 292.08,
      "cagr_pct": 7.09,
      "vol_anual_pct": 23.18,
      "sharpe": 0.41,
@@ -32,14 +32,14 @@
     "estrategia_oos": {
      "dias": 1757,
      "retorno_total_pct": 42.35,
-     "cagr_pct": 5.19,
+     "cagr_pct": 5.2,
      "vol_anual_pct": 11.65,
      "sharpe": 0.49,
      "max_drawdown_pct": -16.99
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 77.06,
+     "retorno_total_pct": 77.08,
      "cagr_pct": 8.54,
      "vol_anual_pct": 20.79,
      "sharpe": 0.5,
@@ -47,7 +47,7 @@
     }
    },
    "excesso_cagr_total_pp": -4.2,
-   "excesso_cagr_oos_pp": -3.35,
+   "excesso_cagr_oos_pp": -3.34,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -233,7 +233,7 @@
     ],
     [
      "2010-10",
-     1.0019
+     1.002
     ],
     [
      "2010-11",
@@ -1971,7 +1971,7 @@
     ],
     [
      "2026-12",
-     3.9201
+     3.9208
     ]
    ]
   },
@@ -1988,15 +1988,15 @@
    "metricas": {
     "estrategia": {
      "dias": 5028,
-     "retorno_total_pct": 154.07,
-     "cagr_pct": 4.78,
+     "retorno_total_pct": 154.11,
+     "cagr_pct": 4.79,
      "vol_anual_pct": 22.78,
      "sharpe": 0.32,
      "max_drawdown_pct": -63.01
     },
     "benchmark_buy_hold": {
      "dias": 5028,
-     "retorno_total_pct": 266.71,
+     "retorno_total_pct": 266.75,
      "cagr_pct": 6.73,
      "vol_anual_pct": 22.61,
      "sharpe": 0.4,
@@ -2004,7 +2004,7 @@
     },
     "estrategia_oos": {
      "dias": 1757,
-     "retorno_total_pct": 49.36,
+     "retorno_total_pct": 49.38,
      "cagr_pct": 5.92,
      "vol_anual_pct": 21.92,
      "sharpe": 0.37,
@@ -2012,14 +2012,14 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 80.85,
+     "retorno_total_pct": 80.87,
      "cagr_pct": 8.87,
      "vol_anual_pct": 20.36,
      "sharpe": 0.52,
      "max_drawdown_pct": -36.61
     }
    },
-   "excesso_cagr_total_pp": -1.95,
+   "excesso_cagr_total_pp": -1.94,
    "excesso_cagr_oos_pp": -2.95,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
@@ -2762,7 +2762,7 @@
     ],
     [
      "2022-05",
-     1.8728
+     1.8729
     ],
     [
      "2022-06",
@@ -2958,7 +2958,7 @@
     ],
     [
      "2026-06",
-     2.6795
+     2.6796
     ],
     [
      "2026-07",
@@ -2982,7 +2982,7 @@
     ],
     [
      "2026-12",
-     2.5407
+     2.5411
     ]
    ],
    "curva_mensal_benchmark": [
@@ -3944,7 +3944,7 @@
     ],
     [
      "2026-12",
-     3.6671
+     3.6675
     ]
    ]
   },
@@ -3969,7 +3969,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 458.45,
+     "retorno_total_pct": 458.5,
      "cagr_pct": 9.0,
      "vol_anual_pct": 24.2,
      "sharpe": 0.48,
@@ -3985,7 +3985,7 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 102.29,
+     "retorno_total_pct": 102.31,
      "cagr_pct": 10.63,
      "vol_anual_pct": 22.61,
      "sharpe": 0.56,
@@ -4211,7 +4211,7 @@
     ],
     [
      "2011-06",
-     2.1311
+     2.131
     ],
     [
      "2011-07",
@@ -4299,7 +4299,7 @@
     ],
     [
      "2013-04",
-     2.0965
+     2.0964
     ],
     [
      "2013-05",
@@ -4435,7 +4435,7 @@
     ],
     [
      "2016-02",
-     1.883
+     1.8829
     ],
     [
      "2016-03",
@@ -5565,7 +5565,7 @@
     ],
     [
      "2019-08",
-     2.4164
+     2.4165
     ],
     [
      "2019-09",
@@ -5917,7 +5917,7 @@
     ],
     [
      "2026-12",
-     5.5845
+     5.585
     ]
    ]
   },
@@ -5942,7 +5942,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 197.34,
+     "retorno_total_pct": 197.38,
      "cagr_pct": 5.61,
      "vol_anual_pct": 33.29,
      "sharpe": 0.33,
@@ -5958,7 +5958,7 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 123.86,
+     "retorno_total_pct": 123.89,
      "cagr_pct": 12.25,
      "vol_anual_pct": 37.92,
      "sharpe": 0.5,
@@ -7890,7 +7890,7 @@
     ],
     [
      "2026-12",
-     2.9734
+     2.9738
     ]
    ]
   },
@@ -7915,7 +7915,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 51.29,
+     "retorno_total_pct": 51.27,
      "cagr_pct": 2.1,
      "vol_anual_pct": 37.51,
      "sharpe": 0.24,
@@ -7931,7 +7931,7 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 0.87,
+     "retorno_total_pct": 0.85,
      "cagr_pct": 0.12,
      "vol_anual_pct": 36.39,
      "sharpe": 0.19,
@@ -8173,7 +8173,7 @@
     ],
     [
      "2011-10",
-     0.2963
+     0.2964
     ],
     [
      "2011-11",
@@ -8353,7 +8353,7 @@
     ],
     [
      "2015-07",
-     0.1194
+     0.1195
     ],
     [
      "2015-08",
@@ -8785,7 +8785,7 @@
     ],
     [
      "2024-07",
-     0.0197
+     0.0198
     ],
     [
      "2024-08",
@@ -8987,7 +8987,7 @@
     ],
     [
      "2008-09",
-     1.2326
+     1.2325
     ],
     [
      "2008-10",
@@ -9863,7 +9863,7 @@
     ],
     [
      "2026-12",
-     1.5129
+     1.5127
     ]
    ]
   },
@@ -9880,7 +9880,7 @@
    "metricas": {
     "estrategia": {
      "dias": 5029,
-     "retorno_total_pct": 86.63,
+     "retorno_total_pct": 86.64,
      "cagr_pct": 3.18,
      "vol_anual_pct": 12.25,
      "sharpe": 0.32,
@@ -9888,7 +9888,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 292.03,
+     "retorno_total_pct": 292.07,
      "cagr_pct": 7.09,
      "vol_anual_pct": 23.18,
      "sharpe": 0.41,
@@ -9896,7 +9896,7 @@
     },
     "estrategia_oos": {
      "dias": 1757,
-     "retorno_total_pct": 47.67,
+     "retorno_total_pct": 47.68,
      "cagr_pct": 5.75,
      "vol_anual_pct": 12.24,
      "sharpe": 0.52,
@@ -9904,7 +9904,7 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 77.06,
+     "retorno_total_pct": 77.08,
      "cagr_pct": 8.54,
      "vol_anual_pct": 20.79,
      "sharpe": 0.5,
@@ -10874,7 +10874,7 @@
     ],
     [
      "2026-12",
-     1.8663
+     1.8664
     ]
    ],
    "curva_mensal_benchmark": [
@@ -11300,7 +11300,7 @@
     ],
     [
      "2015-10",
-     1.3813
+     1.3812
     ],
     [
      "2015-11",
@@ -11404,7 +11404,7 @@
     ],
     [
      "2017-12",
-     1.9682
+     1.9681
     ],
     [
      "2018-01",
@@ -11540,7 +11540,7 @@
     ],
     [
      "2020-10",
-     2.1335
+     2.1334
     ],
     [
      "2020-11",
@@ -11836,7 +11836,7 @@
     ],
     [
      "2026-12",
-     3.9203
+     3.9207
     ]
    ]
   },
@@ -11982,7 +11982,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 51.29,
+     "retorno_total_pct": 51.27,
      "cagr_pct": 2.1,
      "vol_anual_pct": 37.51,
      "sharpe": 0.24,
@@ -11998,7 +11998,7 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 0.87,
+     "retorno_total_pct": 0.85,
      "cagr_pct": 0.12,
      "vol_anual_pct": 36.39,
      "sharpe": 0.19,
@@ -12404,7 +12404,7 @@
     ],
     [
      "2015-03",
-     0.2825
+     0.2824
     ],
     [
      "2015-04",
@@ -13930,7 +13930,7 @@
     ],
     [
      "2026-12",
-     1.5129
+     1.5127
     ]
    ]
   },
@@ -13947,7 +13947,7 @@
    "metricas": {
     "estrategia": {
      "dias": 2027,
-     "retorno_total_pct": 119.84,
+     "retorno_total_pct": 119.89,
      "cagr_pct": 10.29,
      "vol_anual_pct": 23.97,
      "sharpe": 0.53,
@@ -13955,7 +13955,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 2027,
-     "retorno_total_pct": 338.89,
+     "retorno_total_pct": 338.94,
      "cagr_pct": 20.19,
      "vol_anual_pct": 20.06,
      "sharpe": 1.02,
@@ -13963,7 +13963,7 @@
     },
     "estrategia_oos": {
      "dias": 1757,
-     "retorno_total_pct": 120.06,
+     "retorno_total_pct": 120.11,
      "cagr_pct": 11.98,
      "vol_anual_pct": 25.75,
      "sharpe": 0.57,
@@ -13971,15 +13971,15 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 243.54,
-     "cagr_pct": 19.36,
+     "retorno_total_pct": 243.58,
+     "cagr_pct": 19.37,
      "vol_anual_pct": 20.52,
      "sharpe": 0.97,
      "max_drawdown_pct": -29.59
     }
    },
    "excesso_cagr_total_pp": -9.9,
-   "excesso_cagr_oos_pp": -7.38,
+   "excesso_cagr_oos_pp": -7.39,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [
     "universo de ações atuais: viés de sobrevivência — empresas que quebraram não estão na amostra"
@@ -14155,7 +14155,7 @@
     ],
     [
      "2022-06",
-     1.1729
+     1.173
     ],
     [
      "2022-07",
@@ -14371,7 +14371,7 @@
     ],
     [
      "2026-12",
-     2.1984
+     2.1989
     ]
    ],
    "curva_mensal_benchmark": [
@@ -14761,7 +14761,7 @@
     ],
     [
      "2026-12",
-     4.3889
+     4.3894
     ]
    ]
   },
@@ -14778,7 +14778,7 @@
    "metricas": {
     "estrategia": {
      "dias": 2005,
-     "retorno_total_pct": 212.53,
+     "retorno_total_pct": 212.64,
      "cagr_pct": 15.4,
      "vol_anual_pct": 27.45,
      "sharpe": 0.66,
@@ -14786,7 +14786,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 2005,
-     "retorno_total_pct": 188.33,
+     "retorno_total_pct": 188.45,
      "cagr_pct": 14.24,
      "vol_anual_pct": 27.35,
      "sharpe": 0.62,
@@ -14794,15 +14794,15 @@
     },
     "estrategia_oos": {
      "dias": 1740,
-     "retorno_total_pct": 212.84,
-     "cagr_pct": 17.96,
+     "retorno_total_pct": 212.95,
+     "cagr_pct": 17.97,
      "vol_anual_pct": 29.46,
      "sharpe": 0.71,
      "max_drawdown_pct": -38.92
     },
     "benchmark_oos": {
      "dias": 1740,
-     "retorno_total_pct": 129.08,
+     "retorno_total_pct": 129.17,
      "cagr_pct": 12.76,
      "vol_anual_pct": 28.11,
      "sharpe": 0.57,
@@ -14810,7 +14810,7 @@
     }
    },
    "excesso_cagr_total_pp": 1.16,
-   "excesso_cagr_oos_pp": 5.2,
+   "excesso_cagr_oos_pp": 5.21,
    "veredito_bruto": "supera_oos",
    "avisos": [
     "universo de ações atuais: viés de sobrevivência — empresas que quebraram não estão na amostra"
@@ -15058,7 +15058,7 @@
     ],
     [
      "2023-12",
-     2.4495
+     2.4494
     ],
     [
      "2024-01",
@@ -15154,7 +15154,7 @@
     ],
     [
      "2025-12",
-     3.248
+     3.2479
     ],
     [
      "2026-01",
@@ -15202,7 +15202,7 @@
     ],
     [
      "2026-12",
-     3.1253
+     3.1264
     ]
    ],
    "curva_mensal_benchmark": [
@@ -15592,7 +15592,7 @@
     ],
     [
      "2026-12",
-     2.8833
+     2.8845
     ]
    ]
   },
@@ -15609,7 +15609,7 @@
    "metricas": {
     "estrategia": {
      "dias": 2028,
-     "retorno_total_pct": 91.08,
+     "retorno_total_pct": 91.09,
      "cagr_pct": 8.38,
      "vol_anual_pct": 12.48,
      "sharpe": 0.71,
@@ -15617,7 +15617,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 2028,
-     "retorno_total_pct": 338.88,
+     "retorno_total_pct": 338.94,
      "cagr_pct": 20.18,
      "vol_anual_pct": 20.06,
      "sharpe": 1.02,
@@ -15625,7 +15625,7 @@
     },
     "estrategia_oos": {
      "dias": 1757,
-     "retorno_total_pct": 91.08,
+     "retorno_total_pct": 91.09,
      "cagr_pct": 9.73,
      "vol_anual_pct": 13.41,
      "sharpe": 0.76,
@@ -15633,15 +15633,15 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 243.53,
-     "cagr_pct": 19.36,
+     "retorno_total_pct": 243.58,
+     "cagr_pct": 19.37,
      "vol_anual_pct": 20.52,
      "sharpe": 0.97,
      "max_drawdown_pct": -29.59
     }
    },
    "excesso_cagr_total_pp": -11.8,
-   "excesso_cagr_oos_pp": -9.63,
+   "excesso_cagr_oos_pp": -9.64,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [
     "universo de ações atuais: viés de sobrevivência — empresas que quebraram não estão na amostra"
@@ -15849,7 +15849,7 @@
     ],
     [
      "2023-02",
-     1.2691
+     1.2692
     ],
     [
      "2023-03",
@@ -16033,7 +16033,7 @@
     ],
     [
      "2026-12",
-     1.9108
+     1.9109
     ]
    ],
    "curva_mensal_benchmark": [
@@ -16423,7 +16423,7 @@
     ],
     [
      "2026-12",
-     4.3888
+     4.3894
     ]
    ]
   },
@@ -16440,7 +16440,7 @@
    "metricas": {
     "estrategia": {
      "dias": 4989,
-     "retorno_total_pct": -34.8,
+     "retorno_total_pct": -34.81,
      "cagr_pct": -2.14,
      "vol_anual_pct": 6.72,
      "sharpe": -0.29,
@@ -16456,7 +16456,7 @@
     },
     "estrategia_oos": {
      "dias": 1757,
-     "retorno_total_pct": -6.62,
+     "retorno_total_pct": -6.63,
      "cagr_pct": -0.98,
      "vol_anual_pct": 5.22,
      "sharpe": -0.16,
@@ -16766,11 +16766,11 @@
     ],
     [
      "2013-03",
-     0.8622
+     0.8623
     ],
     [
      "2013-04",
-     0.8538
+     0.8539
     ],
     [
      "2013-05",
@@ -17426,7 +17426,7 @@
     ],
     [
      "2026-12",
-     0.652
+     0.6519
     ]
    ],
    "curva_mensal_benchmark": [
@@ -18397,7 +18397,7 @@
    "metricas": {
     "estrategia": {
      "dias": 5028,
-     "retorno_total_pct": 721.33,
+     "retorno_total_pct": 721.41,
      "cagr_pct": 11.13,
      "vol_anual_pct": 14.34,
      "sharpe": 0.81,
@@ -18405,7 +18405,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 5028,
-     "retorno_total_pct": 406.07,
+     "retorno_total_pct": 406.12,
      "cagr_pct": 8.47,
      "vol_anual_pct": 14.32,
      "sharpe": 0.64,
@@ -18413,7 +18413,7 @@
     },
     "estrategia_oos": {
      "dias": 1757,
-     "retorno_total_pct": 143.75,
+     "retorno_total_pct": 143.77,
      "cagr_pct": 13.63,
      "vol_anual_pct": 15.7,
      "sharpe": 0.89,
@@ -18421,15 +18421,15 @@
     },
     "benchmark_oos": {
      "dias": 1757,
-     "retorno_total_pct": 94.53,
-     "cagr_pct": 10.01,
+     "retorno_total_pct": 94.54,
+     "cagr_pct": 10.02,
      "vol_anual_pct": 13.72,
      "sharpe": 0.76,
      "max_drawdown_pct": -22.29
     }
    },
    "excesso_cagr_total_pp": 2.66,
-   "excesso_cagr_oos_pp": 3.62,
+   "excesso_cagr_oos_pp": 3.61,
    "veredito_bruto": "supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -18891,7 +18891,7 @@
     ],
     [
      "2016-07",
-     2.7368
+     2.7369
     ],
     [
      "2016-08",
@@ -19131,7 +19131,7 @@
     ],
     [
      "2021-07",
-     4.2569
+     4.257
     ],
     [
      "2021-08",
@@ -19235,7 +19235,7 @@
     ],
     [
      "2023-09",
-     4.4865
+     4.4866
     ],
     [
      "2023-10",
@@ -19359,7 +19359,7 @@
     ],
     [
      "2026-04",
-     9.0599
+     9.06
     ],
     [
      "2026-05",
@@ -19383,7 +19383,7 @@
     ],
     [
      "2026-10",
-     8.9482
+     8.9483
     ],
     [
      "2026-11",
@@ -19391,7 +19391,7 @@
     ],
     [
      "2026-12",
-     8.2133
+     8.2141
     ]
    ],
    "curva_mensal_benchmark": [
@@ -19793,7 +19793,7 @@
     ],
     [
      "2015-04",
-     1.8669
+     1.8668
     ],
     [
      "2015-05",
@@ -20353,7 +20353,7 @@
     ],
     [
      "2026-12",
-     5.0607
+     5.0612
     ]
    ]
   },
@@ -20378,7 +20378,7 @@
     },
     "benchmark_buy_hold": {
      "dias": 4487,
-     "retorno_total_pct": 10415.11,
+     "retorno_total_pct": 10411.33,
      "cagr_pct": 29.88,
      "vol_anual_pct": 54.83,
      "sharpe": 0.75,
@@ -20394,15 +20394,15 @@
     },
     "benchmark_oos": {
      "dias": 2555,
-     "retorno_total_pct": 568.5,
-     "cagr_pct": 20.61,
+     "retorno_total_pct": 568.26,
+     "cagr_pct": 20.6,
      "vol_anual_pct": 49.47,
      "sharpe": 0.63,
      "max_drawdown_pct": -76.63
     }
    },
    "excesso_cagr_total_pp": 4.56,
-   "excesso_cagr_oos_pp": -0.16,
+   "excesso_cagr_oos_pp": -0.15,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -21590,7 +21590,7 @@
     ],
     [
      "2026-12",
-     105.1511
+     105.1133
     ]
    ]
   }
