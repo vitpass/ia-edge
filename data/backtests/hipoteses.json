@@ -196,6 +196,54 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "analise": null
+  },
+  {
+   "id": "BT-009",
+   "titulo": "Grandes empresas dos EUA: o mercado demora a reconhecer valor?",
+   "premissa": "Teoria: quando uma grande empresa melhora de verdade, o mercado reconhece aos poucos, e a alta continua. A aposta: segurar todo mês as 3 ações que mais subiram em 12 meses (ignorando o último), entre as 10 maiores do S&P 500 no fim de 2019, rende mais que segurar as 10 desde 2020, já com custos. Se render menos, a tese é refutada.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "acoes", "tickers": ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "BRK-B", "JPM", "JNJ", "V", "PG"], "nota": "Critério fixo: as 10 maiores empresas do S&P 500 por peso em dezembro de 2019, antes do período de prova, e não as maiores de hoje. A lista é a de dezembro de 2019, mas eu conheço em linhas gerais o que aconteceu com essas ações depois: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2018-12-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 3},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://www.investing.com/analysis/top10-sp-500-market-cap-weights-estimated-2020-eps-growth-200493246"],
+   "analise": null
+  },
+  {
+   "id": "BT-010",
+   "titulo": "Grandes empresas do Brasil: o mercado demora a reconhecer valor?",
+   "premissa": "A mesma teoria da BT-009 em Itaú, Vale, Bradesco, Petrobras e B3, as cinco ações de maior peso no Ibovespa em janeiro de 2020. A aposta: segurar todo mês as 2 que mais subiram em 12 meses (ignorando o último) rende mais que segurar as 5 desde 2020, já com custos. O risco: três são do setor financeiro e duas dependem de commodities, cujo preço vira sem aviso.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "acoes", "tickers": ["ITUB4.SA", "VALE3.SA", "BBDC4.SA", "PETR4.SA", "B3SA3.SA"], "nota": "Critério fixo: os 5 maiores pesos da carteira do Ibovespa que entrou em vigor em 06/01/2020, segundo a B3, e não os maiores de hoje. Eu conheço em linhas gerais o que aconteceu com essas ações depois: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2018-12-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 2},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://www.b3.com.br/pt_br/noticias/nova-carteira-do-ibovespa-e-demais-indices.htm"],
+   "analise": null
+  },
+  {
+   "id": "BT-011",
+   "titulo": "Empresa grande com 20% de desconto: comprar e esperar?",
+   "premissa": "Teoria: em empresa que vale, queda forte costuma ser exagero, e o preço volta. A aposta: comprar cada ação quando ela cai mais de 20% abaixo da máxima de 252 pregões e vender quando volta a menos de 5% dessa máxima tem Sharpe (retorno por unidade de risco) maior que segurar as mesmas 10 empresas desde 2020, já com custos. O critério é o Sharpe porque a regra passa parte do tempo em caixa. Sharpe igual ou menor refuta a tese.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "acoes", "tickers": ["AAPL", "MSFT", "GOOGL", "AMZN", "META", "BRK-B", "JPM", "JNJ", "V", "PG"], "nota": "Critério fixo: as 10 maiores empresas do S&P 500 por peso em dezembro de 2019, antes do período de prova, e não as maiores de hoje. A lista é a de dezembro de 2019, mas eu conheço em linhas gerais o que aconteceu com essas ações depois: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2018-12-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "close", "op": "<", "ref": {"ind": "rolling_max", "p": {"n": 252}}, "mult": 0.8}], "saida": [{"ind": "close", "op": ">", "ref": {"ind": "rolling_max", "p": {"n": 252}}, "mult": 0.95}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://www.investing.com/analysis/top10-sp-500-market-cap-weights-estimated-2020-eps-growth-200493246"],
+   "analise": null
   }
  ]
 }
