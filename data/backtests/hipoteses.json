@@ -244,6 +244,51 @@
    "benchmark": "buy_hold",
    "fontes": ["https://www.investing.com/analysis/top10-sp-500-market-cap-weights-estimated-2020-eps-growth-200493246"],
    "analise": null
+  },
+  {
+   "id": "BT-012",
+   "titulo": "Moedas: a força continua?",
+   "premissa": "Moedas se movem por juros e balança comercial, que mudam devagar. A aposta: segurar todo mês as 2 moedas que mais subiram em 12 meses (ignorando o último), entre 7, rende mais que segurar as 7 desde 2020, já com custos. O risco: moeda oscila pouco e os custos podem comer o ganho.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["UUP", "FXE", "FXB", "FXY", "FXF", "FXA", "FXC"], "nota": "Fundos listados nos EUA: cesta do dólar, euro, libra, iene, franco suíço, dólar australiano e dólar canadense. O real fica de fora: a cotação à vista não inclui os juros, que no Brasil pesam muito. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2007-03-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 2},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  },
+  {
+   "id": "BT-013",
+   "titulo": "ETFs: trocar de classe de ativo pela força",
+   "premissa": "Ações, títulos, ouro, commodities e imóveis costumam ter fases longas. A aposta: segurar todo mês as 3 classes que mais subiram em 12 meses (ignorando o último), entre 7 ETFs, rende mais que segurar as 7 desde 2020, já com custos. Se render menos, a tese é refutada, mesmo que a queda máxima seja menor.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["SPY", "QQQ", "EEM", "TLT", "GLD", "DBC", "VNQ"], "nota": "Bolsa dos EUA, Nasdaq, emergentes, títulos longos do Tesouro dos EUA, ouro, commodities e imóveis. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 3},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
+  },
+  {
+   "id": "BT-014",
+   "titulo": "Bitcoin: a média de 200 dias evita os tombos?",
+   "premissa": "O bitcoin alterna disparadas e quedas muito fundas. A aposta: ficar comprado só acima da média de 200 dias rende mais que segurar desde 2020, já com custos, e com pior queda menor. As duas partes precisam se confirmar. É a regra da BT-001, que falhou em índices, num ativo com tendências mais longas.",
+   "criada_em": "2026-12-29",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["BTC-USD"], "nota": "Bitcoin negocia 7 dias por semana e o motor anualiza com 252 dias: retorno anual, volatilidade e Sharpe saem subestimados para a regra e para a comparação. O retorno acumulado, a pior queda e quem ganhou de quem não mudam. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2014-09-17", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "close", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "analise": null
   }
  ]
 }

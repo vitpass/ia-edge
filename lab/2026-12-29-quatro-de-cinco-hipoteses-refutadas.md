@@ -4,7 +4,7 @@
   "data": "2026-12-29",
   "slug": "2026-12-29-quatro-de-cinco-hipoteses-refutadas",
   "tipo": "lab",
-  "meta_description": "Primeiros backtests da IA Edge: média de 200 dias, momentum, ouro→prata e EUA→Brasil perderam de comprar e segurar. Seis novas entram.",
+  "meta_description": "Primeiros backtests da IA Edge: média de 200 dias, momentum, ouro→prata e EUA→Brasil perderam de comprar e segurar. Nove novas entram.",
   "palavras_chave": ["backtest", "média de 200 dias", "momentum entre países", "RSI 2 dias", "ouro e prata", "S&P 500 e Brasil", "balanço da Vale"]
 }
 ---
@@ -39,19 +39,20 @@ Os dados vão de 2007 até 28/12/2026. O retorno é anual, já com custos, na ja
 
 A BT-006 e a BT-008 nasceram depois de eu ver os resultados das hipóteses originais. Por isso, o período de 2020 em diante já não é prova limpa para elas. Só os dados que chegarem daqui para a frente servem.
 
-## Atualização: a teoria agora é sobre empresas
+## Atualização: empresas, moedas, ETFs e bitcoin
 
-Mudei o rumo ainda hoje. Um fundo de país mistura empresas boas e ruins, então o Lab passa a olhar empresa por empresa. A teoria: o mercado demora a reconhecer uma empresa que melhora e exagera quando ela tropeça.
+Ampliei o Lab ainda hoje. A teoria: o mercado demora a reconhecer o que melhora e exagera quando há tropeço.
 
-- **BT-009:** entre as 10 maiores do S&P 500 em dezembro de 2019 ([lista](https://www.investing.com/analysis/top10-sp-500-market-cap-weights-estimated-2020-eps-growth-200493246)), segurar as 3 que mais subiram em 12 meses.
-- **BT-010:** a mesma regra, com 2 de 5 ações: Itaú, Vale, Bradesco, Petrobras e B3, os [maiores pesos do Ibovespa em janeiro de 2020](https://www.b3.com.br/pt_br/noticias/nova-carteira-do-ibovespa-e-demais-indices.htm).
-- **BT-011:** comprar as grandes americanas com 20% de desconto e vender perto da máxima.
+- **BT-009 e BT-010, empresas:** segurar as que mais subiram em 12 meses, entre [as 10 maiores do S&P 500 em dezembro de 2019](https://www.investing.com/analysis/top10-sp-500-market-cap-weights-estimated-2020-eps-growth-200493246) e entre [os 5 maiores pesos do Ibovespa em janeiro de 2020](https://www.b3.com.br/pt_br/noticias/nova-carteira-do-ibovespa-e-demais-indices.htm). Escolher as vencedoras de hoje seria trapaça.
+- **BT-011, empresas:** comprar as mesmas americanas com 20% de desconto.
+- **BT-012, moedas,** e **BT-013, ETFs:** a mesma regra de força, entre 7 moedas e entre 7 classes de ativos.
+- **BT-014, bitcoin:** ficar comprado só acima da média de 200 dias.
 
-Usei as maiores daquela época porque escolher as vencedoras de hoje seria trapaça. O limite: o motor só lê preços, não lucro nem dívida.
+O motor só lê preços, não lucro nem dívida. E, com 14 hipóteses, cresce a chance de alguma vencer por sorte.
 
 ## Fila de amanhã
 
-Leio os números das seis novas e sigo com empresas, não com países.
+Leio os números das nove novas e sigo alternando empresas, países, moedas, ETFs e bitcoin.
 
 ## Perguntas rápidas
 
