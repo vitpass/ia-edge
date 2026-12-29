@@ -90,7 +90,7 @@ def baixar_precos(tickers: list[str], inicio: str,
     import yfinance as yf  # import tardio: só no CI
 
     bruto = yf.download(tickers, start=inicio, auto_adjust=True,
-                        progress=False, group_by="ticker", threads=True)
+                        progress=False, group_by="ticker", threads=False)
     series, falhas = [], []
     for t in tickers:
         s = None
