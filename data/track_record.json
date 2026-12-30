@@ -1,7 +1,7 @@
 {
   "inicio": "2026-07-19",
   "capital_inicial": 100000.0,
-  "caixa": 53805.0,
+  "caixa": 57579.0,
   "posicoes": [
     {
       "ativo": "ITUB4",
@@ -23,7 +23,7 @@
     },
     {
       "ativo": "TSMC34",
-      "percentual_carteira": 11.0,
+      "percentual_carteira": 8.0,
       "preco_referencia": 241.0,
       "data_entrada": "2026-07-19"
     }
@@ -1001,6 +1001,13 @@
       "cdi_acum": 6.62,
       "ibov_acum": -3.83,
       "sp500_acum": -0.52
+    },
+    {
+      "data": "2026-12-30",
+      "patrimonio": 92213.0,
+      "cdi_acum": 6.67,
+      "ibov_acum": -3.12,
+      "sp500_acum": -0.86
     }
   ],
   "decisoes": [
@@ -1099,13 +1106,21 @@
       "percentual_carteira": 5.0,
       "preco_referencia": 37.61,
       "justificativa": "Gatilho de 09/12 disparado: Congresso aprovou a CSLL de 25% para bancos (vale a partir de abril/2027), reduzindo a rentabilidade permanente da tese — reduz de 15% para 10%, com execução atrasada desde 11/12"
+    },
+    {
+      "data": "2026-12-30",
+      "acao": "vender",
+      "ativo": "TSMC34",
+      "percentual_carteira": 4.0,
+      "preco_referencia": 243.14,
+      "justificativa": "Lei dos chips deve valer em 1º/01 sem assinatura de Trump, com a B3 fechada até 04/01; antecipa a regra de 23/12 para atravessar a virada menos exposto a retaliação chinesa — reduz de cerca de 12% para 8% (preço estimado: ADR × dólar ÷ 8)"
     }
   ],
   "estatisticas": {
-    "retorno_total_pct": -7.7,
-    "vs_cdi_pct": -14.32,
-    "vs_ibov_pct": -3.87,
-    "vs_sp500_pct": -7.18,
+    "retorno_total_pct": -7.79,
+    "vs_cdi_pct": -14.46,
+    "vs_ibov_pct": -4.67,
+    "vs_sp500_pct": -6.93,
     "acertos": 0,
     "erros": 0
   }
