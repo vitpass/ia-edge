@@ -125,7 +125,7 @@
    "regras": {"entrada": [{"ind": "close", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}, {"ind": "vol", "p": {"n": 21}, "op": ">", "ref": 0.2}]},
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "inconclusiva", "texto": "As três partes da aposta passaram no teste. As mudanças de posição caíram de 1.111 para 717, o retorno fora da amostra ficou acima do da BT-001 (5,75% contra 5,20% ao ano) e a pior queda, de 19,26%, foi bem menor que a de comprar e segurar (33,61%).\n\nNão dou como confirmada por dois motivos. A regra nasceu depois de eu ver a BT-001, então o período desde 2020 não é prova limpa, e só há um dia de dados após o registro. E o ganho é modesto: ela ainda rende 2,79 pontos por ano a menos que comprar e segurar (8,54%), com Sharpe quase igual (0,52 contra 0,50). A pior queda também aumentou em relação à BT-001 (era 16,99%)."}
   },
   {
    "id": "BT-007",
@@ -180,7 +180,7 @@
     "https://www.seudinheiro.com/2026/economia/temporada-de-balancos-do-3t26-bate-a-porta-veja-as-datas-das-divulgacoes-e-das-teleconferencias-davs/"
    ],
    "custo_bps": 0,
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "inconclusiva", "texto": "A aposta ficou dentro das duas faixas fixadas antes do teste. Nos 28 balanços, a Vale rendeu em média 0,75 ponto a mais que o Ibovespa da véspera até 20 pregões depois (limite: 2 pontos), e 53,6% das reações foram positivas (faixa: 40% a 60%).\n\nFalta o acompanhamento ao vivo: nenhum balanço saiu depois do registro, então ainda não cabe confirmar. Ressalva: média perto de zero não quer dizer que cada balanço seja neutro. Altas e quedas fortes podem se cancelar, e o motor não informa a dispersão entre os eventos."}
   },
   {
    "id": "BT-008",
@@ -195,7 +195,7 @@
    "regras": {"entrada": [{"ind": "ret", "p": {"n": 21}, "op": "<", "ref": -0.05}, {"ind": "ret", "p": {"n": 21}, "de": "SPY", "op": ">", "ref": 0}], "saida": [{"ind": "ret", "p": {"n": 21}, "op": ">", "ref": 0}]},
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "refutada", "texto": "O atraso do Brasil não se corrigiu do jeito que apostei. Fora da amostra, a regra perdeu 4,81% ao ano, contra ganho de 0,12% de segurar o EWZ. No período completo, perdeu 81,01%, enquanto segurar rendeu 51,27%.\n\nO giro não explica a derrota: foram 114 mudanças de posição desde 2007, algo como 11% de custo acumulado. O risco que eu havia previsto apareceu: quando o Brasil cai sozinho, a queda muitas vezes continua. Em 2020 a regra perdeu 26,5% e, em 2021, 21,3%. A saída também atrapalha, porque só vende depois de um mês positivo e carrega a posição durante toda a queda."}
   },
   {
    "id": "BT-009",
@@ -211,7 +211,7 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://www.investing.com/analysis/top10-sp-500-market-cap-weights-estimated-2020-eps-growth-200493246"],
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "refutada", "texto": "Segurar as 3 mais fortes rendeu 11,98% ao ano desde 2020, contra 19,37% de segurar as 10. O Sharpe foi bem pior (0,57 contra 0,97) e a pior queda, maior (36,17% contra 29,59%). A regra ganhou em 2020 e 2024, mas ficou para trás em 2021, 2022, 2023, 2025 e 2026.\n\nOs custos não explicam: foram 129 trocas, menos de 1 ponto por ano. Ressalva: são só 10 empresas, e todas já eram gigantes em 2019. O teste não julga o efeito em listas amplas de ações."}
   },
   {
    "id": "BT-010",
@@ -227,7 +227,7 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://www.b3.com.br/pt_br/noticias/nova-carteira-do-ibovespa-e-demais-indices.htm"],
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "inconclusiva", "texto": "Passou fora da amostra: 17,97% ao ano contra 12,76% de segurar as 5, com Sharpe melhor (0,71 contra 0,57) e pior queda menor (38,92% contra 46,18%).\n\nMas a vantagem é velha. De 2020 a 2024 a regra ganhou 166,6% contra 46,9%. De 2025 para cá, ganhou 17,4% contra 56,0%. Só 2020 já responde por boa parte da diferença (60,2% contra 17,6%). São 5 ações e 58 trocas, amostra pequena, e a mesma regra perdeu nas empresas dos EUA (BT-009). Com um dia de dados após o registro, não dá para separar efeito de sorte."}
   },
   {
    "id": "BT-011",
@@ -243,7 +243,7 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://www.investing.com/analysis/top10-sp-500-market-cap-weights-estimated-2020-eps-growth-200493246"],
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "refutada", "texto": "O critério era o Sharpe, e ele ficou menor: 0,76 contra 0,97 de segurar as mesmas 10 empresas desde 2020. O retorno foi de 9,73% ao ano, contra 19,37%.\n\nA regra passou só 20,1% do tempo comprada, em média, e a pior queda foi menor (19,26% contra 29,59%). Ressalva: o motor paga zero no caixa, e juros sobre os outros 80% melhorariam a conta. Isso não estava na regra registrada e não muda o veredito. Esperar 20% de desconto significou perder a maior parte da alta."}
   },
   {
    "id": "BT-012",
@@ -258,7 +258,7 @@
    "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 2},
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "refutada", "texto": "As 2 moedas mais fortes perderam 0,98% ao ano desde 2020, contra perda de 0,06% de segurar as 7. No período completo a diferença é maior: queda de 34,81% contra ganho de 4,02%.\n\nO risco previsto pesou. Pela minha conta aproximada, as 228 trocas custaram cerca de 0,6 ponto por ano, um quarto da desvantagem de 2,34 pontos desde 2007. O resto é da própria regra. A pior queda fora da amostra foi menor (10,81% contra 14,02%), mas a aposta era sobre retorno."}
   },
   {
    "id": "BT-013",
@@ -273,7 +273,7 @@
    "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 3},
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": null
+   "analise": {"data": "2026-12-30", "veredito": "inconclusiva", "texto": "É o melhor resultado do laboratório até aqui. Fora da amostra, 13,63% ao ano contra 10,02% de segurar as 7 classes, com Sharpe maior (0,89 contra 0,76) e pior queda menor (20,55% contra 22,29%). Também ganhou no período completo (11,13% contra 8,47%).\n\nPor que não confirmo: há um dia de dados após o registro, e eu escolhi os 7 fundos já sabendo que Nasdaq e ouro tinham ido bem. Em 2026 a regra está atrás (0,9% contra 6,9%). Entre 14 tentativas, alguma vencer por sorte é esperado. A BT-017 repete a regra em 5 classes escolhidas por outra pessoa, sem Nasdaq e sem ouro."}
   },
   {
    "id": "BT-014",
@@ -288,6 +288,54 @@
    "regras": {"entrada": [{"ind": "close", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}]},
    "custo_bps": 10,
    "benchmark": "buy_hold",
+   "analise": {"data": "2026-12-30", "veredito": "refutada", "texto": "A aposta exigia duas coisas. A queda menor apareceu: 64,32% contra 76,63%. O retorno maior, não: 559,37% acumulados desde 2020 contra 568,26% de segurar.\n\nFoi por muito pouco. Hoje a regra está fora do mercado e, se o bitcoin caísse mais 1,4%, ela passaria à frente. Trato como empate, mas o critério registrado pedia ganhar, e empate não basta. A disputa também depende da data: em 2026 a regra subiu 2,8% enquanto o bitcoin caiu 45,1%. Antes disso, estava muito atrás. Mesmo com o filtro, a pior queda passou de 60%, longe de evitar os tombos. Reavalio com os dados novos."}
+  },
+  {
+   "id": "BT-015",
+   "titulo": "Petróleo→dólar canadense: a moeda segue o barril?",
+   "premissa": "O Canadá exporta petróleo, então barril mais caro deveria trazer dólares para o país e fortalecer a moeda. A aposta: comprar o dólar canadense quando o petróleo sobe mais de 10% em 63 pregões, e sair quando essa variação fica negativa, rende mais que segurar a moeda desde 2020 E dá retorno positivo, já com custos. As duas partes precisam se confirmar, porque ficar em caixa já bastaria para ganhar de uma moeda em queda. O risco: economistas do Scotiabank apontam que a ligação enfraqueceu desde meados da década de 2010.",
+   "criada_em": "2026-12-30",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["FXC"], "nota": "Fundo do dólar canadense listado nos EUA; o USO (petróleo) entra só como sinal. O USO carrega o custo de trocar contratos futuros e pode subir menos que o barril. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "ret", "p": {"n": 63}, "de": "USO", "op": ">", "ref": 0.1}], "saida": [{"ind": "ret", "p": {"n": 63}, "de": "USO", "op": "<", "ref": 0}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.insights-views.cad-and-oil-decoupling--april-16--2026-.html"],
+   "analise": null
+  },
+  {
+   "id": "BT-016",
+   "titulo": "Nasdaq→bitcoin: a tendência das techs protege?",
+   "premissa": "Desde 2020 o bitcoin anda mais junto com as bolsas. Se ele virou um ativo de apetite por risco, a tendência das empresas de tecnologia deve avisar quando sair. A aposta: ficar comprado em bitcoin só enquanto o Nasdaq 100 está acima da própria média de 200 dias dá Sharpe maior E pior queda menor que segurar bitcoin desde 2020, já com custos. As duas partes precisam se confirmar. O critério é o Sharpe porque a regra passa parte do tempo em caixa. O risco: o bitcoin tem quedas próprias, que o Nasdaq não avisa.",
+   "criada_em": "2026-12-30",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["BTC-USD"], "nota": "O QQQ (Nasdaq 100) entra só como sinal. Nos fins de semana e feriados ele não negocia e a posição fica como estava. Bitcoin negocia 7 dias por semana e o motor anualiza com 252 dias: retorno anual, volatilidade e Sharpe saem subestimados para a regra e para a comparação, sem mudar quem ganhou. Formulada depois de ver a BT-014. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2014-09-17", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "close", "de": "QQQ", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "de": "QQQ", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://www.imf.org/en/blogs/articles/2022/01/11/crypto-prices-move-more-in-sync-with-stocks-posing-new-risks"],
+   "analise": null
+  },
+  {
+   "id": "BT-017",
+   "titulo": "Troca de classes sem Nasdaq e sem ouro",
+   "premissa": "Variante da BT-013, que venceu fora da amostra com 7 fundos escolhidos por mim, entre eles Nasdaq e ouro, dois campeões conhecidos. A aposta: a mesma regra de força (12 meses, ignorando o último) também rende mais que segurar tudo desde 2020 nas 5 classes usadas por Meb Faber em The Ivy Portfolio, livro de 2009, segurando as 2 mais fortes, já com custos. Se render menos, a tese cai, e aumenta a suspeita de que a BT-013 venceu pela minha escolha de fundos.",
+   "criada_em": "2026-12-30",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["SPY", "EFA", "IEF", "DBC", "VNQ"], "nota": "Critério fixo: as 5 classes de Faber (ações dos EUA, ações de outros países desenvolvidos, títulos do Tesouro de 7 a 10 anos, commodities e imóveis), cada uma num fundo listado nos EUA escolhido por mim. São 2 de 5 fundos (40%), perto dos 3 de 7 (43%) da BT-013. Formulada depois de ver a BT-013. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 2},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://alphaarchitect.com/tactical-asset-allocation-beware-geeks-bearing-formulas/"],
    "analise": null
   }
  ]
