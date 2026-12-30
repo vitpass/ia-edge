@@ -189,10 +189,10 @@ def rodar_sinal(h: dict, precos: pd.DataFrame) -> tuple[pd.Series, pd.Series, in
         idx = close.index
         entrada = np.ones(len(idx), dtype=bool)
         for c in h["regras"]["entrada"]:
-            entrada &= avaliar_condicao(c, t, precos).reindex(idx).fillna(False).values
+            entrada &= avaliar_condicao(c, t, precos).reindex(idx, fill_value=False).values
         saida = np.ones(len(idx), dtype=bool)
         for c in h["regras"]["saida"]:
-            saida &= avaliar_condicao(c, t, precos).reindex(idx).fillna(False).values
+            saida &= avaliar_condicao(c, t, precos).reindex(idx, fill_value=False).values
         pos = np.zeros(len(idx))
         dentro = False
         for i in range(len(idx)):
