@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-30T15:04:11Z",
+ "gerado_em": "2026-12-31T11:38:04Z",
  "nota": "Resultados brutos do motor. Preços ajustados por splits, inplits e dividendos (retorno total). Comparação sempre contra comprar-e-segurar do mesmo universo, o que neutraliza inflação e câmbio. Carteira teórica; nada aqui é recomendação.",
  "resultados": [
   {
@@ -15,7 +15,7 @@
    "metricas": {
     "estrategia": {
      "dias": 5030,
-     "retorno_total_pct": 76.67,
+     "retorno_total_pct": 76.46,
      "cagr_pct": 2.89,
      "vol_anual_pct": 11.54,
      "sharpe": 0.3,
@@ -23,31 +23,31 @@
     },
     "benchmark_buy_hold": {
      "dias": 5030,
-     "retorno_total_pct": 293.03,
-     "cagr_pct": 7.1,
+     "retorno_total_pct": 290.34,
+     "cagr_pct": 7.06,
      "vol_anual_pct": 23.18,
      "sharpe": 0.41,
      "max_drawdown_pct": -58.46
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": 42.35,
-     "cagr_pct": 5.19,
+     "retorno_total_pct": 42.18,
+     "cagr_pct": 5.17,
      "vol_anual_pct": 11.65,
      "sharpe": 0.49,
      "max_drawdown_pct": -16.99
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 77.51,
-     "cagr_pct": 8.57,
+     "retorno_total_pct": 76.3,
+     "cagr_pct": 8.47,
      "vol_anual_pct": 20.79,
      "sharpe": 0.5,
      "max_drawdown_pct": -33.61
     }
    },
-   "excesso_cagr_total_pp": -4.21,
-   "excesso_cagr_oos_pp": -3.38,
+   "excesso_cagr_total_pp": -4.17,
+   "excesso_cagr_oos_pp": -3.3,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -233,7 +233,7 @@
     ],
     [
      "2010-10",
-     1.002
+     1.0019
     ],
     [
      "2010-11",
@@ -445,7 +445,7 @@
     ],
     [
      "2015-03",
-     1.0617
+     1.0616
     ],
     [
      "2015-04",
@@ -577,7 +577,7 @@
     ],
     [
      "2017-12",
-     1.2747
+     1.2746
     ],
     [
      "2018-01",
@@ -629,7 +629,7 @@
     ],
     [
      "2019-01",
-     1.2388
+     1.2387
     ],
     [
      "2019-02",
@@ -833,7 +833,7 @@
     ],
     [
      "2023-04",
-     1.2581
+     1.258
     ],
     [
      "2023-05",
@@ -945,7 +945,7 @@
     ],
     [
      "2025-08",
-     1.6769
+     1.6768
     ],
     [
      "2025-09",
@@ -997,7 +997,7 @@
     ],
     [
      "2026-09",
-     1.9113
+     1.9112
     ],
     [
      "2026-10",
@@ -1009,7 +1009,7 @@
     ],
     [
      "2026-12",
-     1.7667
+     1.7646
     ]
    ],
    "curva_mensal_benchmark": [
@@ -1435,7 +1435,7 @@
     ],
     [
      "2015-10",
-     1.3812
+     1.3813
     ],
     [
      "2015-11",
@@ -1971,7 +1971,7 @@
     ],
     [
      "2026-12",
-     3.9303
+     3.9034
     ]
    ]
   },
@@ -1988,38 +1988,38 @@
    "metricas": {
     "estrategia": {
      "dias": 5029,
-     "retorno_total_pct": 154.56,
-     "cagr_pct": 4.79,
+     "retorno_total_pct": 153.0,
+     "cagr_pct": 4.76,
      "vol_anual_pct": 22.78,
      "sharpe": 0.32,
      "max_drawdown_pct": -63.01
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 267.4,
-     "cagr_pct": 6.74,
+     "retorno_total_pct": 264.87,
+     "cagr_pct": 6.7,
      "vol_anual_pct": 22.61,
      "sharpe": 0.4,
      "max_drawdown_pct": -59.21
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": 49.65,
-     "cagr_pct": 5.95,
-     "vol_anual_pct": 21.91,
+     "retorno_total_pct": 48.73,
+     "cagr_pct": 5.85,
+     "vol_anual_pct": 21.92,
      "sharpe": 0.37,
      "max_drawdown_pct": -35.57
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 81.19,
-     "cagr_pct": 8.89,
+     "retorno_total_pct": 79.94,
+     "cagr_pct": 8.79,
      "vol_anual_pct": 20.35,
      "sharpe": 0.52,
      "max_drawdown_pct": -36.61
     }
    },
-   "excesso_cagr_total_pp": -1.95,
+   "excesso_cagr_total_pp": -1.94,
    "excesso_cagr_oos_pp": -2.94,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
@@ -2950,7 +2950,7 @@
     ],
     [
      "2026-04",
-     2.7391
+     2.7392
     ],
     [
      "2026-05",
@@ -2982,7 +2982,7 @@
     ],
     [
      "2026-12",
-     2.5456
+     2.53
     ]
    ],
    "curva_mensal_benchmark": [
@@ -3284,7 +3284,7 @@
     ],
     [
      "2013-03",
-     1.2957
+     1.2958
     ],
     [
      "2013-04",
@@ -3944,7 +3944,7 @@
     ],
     [
      "2026-12",
-     3.674
+     3.6487
     ]
    ]
   },
@@ -3969,8 +3969,8 @@
     },
     "benchmark_buy_hold": {
      "dias": 5030,
-     "retorno_total_pct": 458.5,
-     "cagr_pct": 9.0,
+     "retorno_total_pct": 453.58,
+     "cagr_pct": 8.95,
      "vol_anual_pct": 24.2,
      "sharpe": 0.48,
      "max_drawdown_pct": -59.14
@@ -3985,15 +3985,15 @@
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 102.31,
-     "cagr_pct": 10.63,
-     "vol_anual_pct": 22.6,
+     "retorno_total_pct": 100.53,
+     "cagr_pct": 10.49,
+     "vol_anual_pct": 22.61,
      "sharpe": 0.56,
      "max_drawdown_pct": -37.04
     }
    },
-   "excesso_cagr_total_pp": -3.42,
-   "excesso_cagr_oos_pp": -6.62,
+   "excesso_cagr_total_pp": -3.37,
+   "excesso_cagr_oos_pp": -6.48,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -4211,7 +4211,7 @@
     ],
     [
      "2011-06",
-     2.131
+     2.1311
     ],
     [
      "2011-07",
@@ -4379,7 +4379,7 @@
     ],
     [
      "2014-12",
-     2.0006
+     2.0007
     ],
     [
      "2015-01",
@@ -4531,7 +4531,7 @@
     ],
     [
      "2018-02",
-     2.2466
+     2.2467
     ],
     [
      "2018-03",
@@ -4603,7 +4603,7 @@
     ],
     [
      "2019-08",
-     2.2372
+     2.2373
     ],
     [
      "2019-09",
@@ -4691,7 +4691,7 @@
     ],
     [
      "2021-06",
-     2.0752
+     2.0753
     ],
     [
      "2021-07",
@@ -4715,7 +4715,7 @@
     ],
     [
      "2021-12",
-     2.1616
+     2.1617
     ],
     [
      "2022-01",
@@ -4855,11 +4855,11 @@
     ],
     [
      "2024-11",
-     2.4566
+     2.4567
     ],
     [
      "2024-12",
-     2.4887
+     2.4888
     ],
     [
      "2025-01",
@@ -4875,7 +4875,7 @@
     ],
     [
      "2025-04",
-     2.5902
+     2.5903
     ],
     [
      "2025-05",
@@ -4943,7 +4943,7 @@
     ],
     [
      "2026-09",
-     2.9511
+     2.9512
     ],
     [
      "2026-10",
@@ -5917,7 +5917,7 @@
     ],
     [
      "2026-12",
-     5.585
+     5.5358
     ]
    ]
   },
@@ -5942,8 +5942,8 @@
     },
     "benchmark_buy_hold": {
      "dias": 5030,
-     "retorno_total_pct": 196.07,
-     "cagr_pct": 5.59,
+     "retorno_total_pct": 190.01,
+     "cagr_pct": 5.48,
      "vol_anual_pct": 33.29,
      "sharpe": 0.33,
      "max_drawdown_pct": -76.28
@@ -5958,15 +5958,15 @@
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 122.9,
-     "cagr_pct": 12.18,
-     "vol_anual_pct": 37.91,
-     "sharpe": 0.5,
-     "max_drawdown_pct": -65.11
+     "retorno_total_pct": 118.35,
+     "cagr_pct": 11.84,
+     "vol_anual_pct": 37.92,
+     "sharpe": 0.49,
+     "max_drawdown_pct": -65.51
     }
    },
-   "excesso_cagr_total_pp": -3.43,
-   "excesso_cagr_oos_pp": -5.32,
+   "excesso_cagr_total_pp": -3.32,
+   "excesso_cagr_oos_pp": -4.98,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -7890,7 +7890,7 @@
     ],
     [
      "2026-12",
-     2.9607
+     2.9001
     ]
    ]
   },
@@ -7915,8 +7915,8 @@
     },
     "benchmark_buy_hold": {
      "dias": 5030,
-     "retorno_total_pct": 50.97,
-     "cagr_pct": 2.09,
+     "retorno_total_pct": 49.72,
+     "cagr_pct": 2.04,
      "vol_anual_pct": 37.5,
      "sharpe": 0.24,
      "max_drawdown_pct": -77.25
@@ -7931,15 +7931,15 @@
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 0.65,
-     "cagr_pct": 0.09,
+     "retorno_total_pct": -0.18,
+     "cagr_pct": -0.03,
      "vol_anual_pct": 36.38,
-     "sharpe": 0.19,
+     "sharpe": 0.18,
      "max_drawdown_pct": -56.99
     }
    },
-   "excesso_cagr_total_pp": -20.58,
-   "excesso_cagr_oos_pp": -19.66,
+   "excesso_cagr_total_pp": -20.53,
+   "excesso_cagr_oos_pp": -19.54,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -9863,7 +9863,7 @@
     ],
     [
      "2026-12",
-     1.5097
+     1.4972
     ]
    ]
   },
@@ -9880,39 +9880,39 @@
    "metricas": {
     "estrategia": {
      "dias": 5030,
-     "retorno_total_pct": 86.64,
-     "cagr_pct": 3.18,
+     "retorno_total_pct": 86.41,
+     "cagr_pct": 3.17,
      "vol_anual_pct": 12.25,
      "sharpe": 0.32,
      "max_drawdown_pct": -22.69
     },
     "benchmark_buy_hold": {
      "dias": 5030,
-     "retorno_total_pct": 293.06,
-     "cagr_pct": 7.1,
+     "retorno_total_pct": 290.34,
+     "cagr_pct": 7.06,
      "vol_anual_pct": 23.18,
      "sharpe": 0.41,
      "max_drawdown_pct": -58.46
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": 47.68,
-     "cagr_pct": 5.75,
+     "retorno_total_pct": 47.5,
+     "cagr_pct": 5.73,
      "vol_anual_pct": 12.24,
      "sharpe": 0.52,
      "max_drawdown_pct": -19.26
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 77.53,
-     "cagr_pct": 8.58,
+     "retorno_total_pct": 76.3,
+     "cagr_pct": 8.47,
      "vol_anual_pct": 20.79,
      "sharpe": 0.5,
      "max_drawdown_pct": -33.61
     }
    },
-   "excesso_cagr_total_pp": -3.92,
-   "excesso_cagr_oos_pp": -2.83,
+   "excesso_cagr_total_pp": -3.89,
+   "excesso_cagr_oos_pp": -2.74,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -10874,7 +10874,7 @@
     ],
     [
      "2026-12",
-     1.8664
+     1.8641
     ]
    ],
    "curva_mensal_benchmark": [
@@ -11300,7 +11300,7 @@
     ],
     [
      "2015-10",
-     1.3813
+     1.3812
     ],
     [
      "2015-11",
@@ -11836,7 +11836,7 @@
     ],
     [
      "2026-12",
-     3.9306
+     3.9034
     ]
    ]
   },
@@ -11974,39 +11974,39 @@
    "metricas": {
     "estrategia": {
      "dias": 5030,
-     "retorno_total_pct": -81.04,
-     "cagr_pct": -7.99,
+     "retorno_total_pct": -81.2,
+     "cagr_pct": -8.03,
      "vol_anual_pct": 23.2,
      "sharpe": -0.24,
      "max_drawdown_pct": -89.8
     },
     "benchmark_buy_hold": {
      "dias": 5030,
-     "retorno_total_pct": 50.97,
-     "cagr_pct": 2.09,
+     "retorno_total_pct": 49.72,
+     "cagr_pct": 2.04,
      "vol_anual_pct": 37.5,
      "sharpe": 0.24,
      "max_drawdown_pct": -77.25
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": -29.19,
-     "cagr_pct": -4.83,
+     "retorno_total_pct": -29.77,
+     "cagr_pct": -4.94,
      "vol_anual_pct": 24.71,
-     "sharpe": -0.07,
+     "sharpe": -0.08,
      "max_drawdown_pct": -53.72
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 0.65,
-     "cagr_pct": 0.09,
+     "retorno_total_pct": -0.18,
+     "cagr_pct": -0.03,
      "vol_anual_pct": 36.38,
-     "sharpe": 0.19,
+     "sharpe": 0.18,
      "max_drawdown_pct": -56.99
     }
    },
-   "excesso_cagr_total_pp": -10.08,
-   "excesso_cagr_oos_pp": -4.92,
+   "excesso_cagr_total_pp": -10.07,
+   "excesso_cagr_oos_pp": -4.91,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -12912,31 +12912,31 @@
     ],
     [
      "2025-10",
-     0.2039
+     0.2038
     ],
     [
      "2025-11",
-     0.2039
+     0.2038
     ],
     [
      "2025-12",
-     0.2039
+     0.2038
     ],
     [
      "2026-01",
-     0.2039
+     0.2038
     ],
     [
      "2026-02",
-     0.2039
+     0.2038
     ],
     [
      "2026-03",
-     0.2039
+     0.2038
     ],
     [
      "2026-04",
-     0.2039
+     0.2038
     ],
     [
      "2026-05",
@@ -12968,7 +12968,7 @@
     ],
     [
      "2026-12",
-     0.1896
+     0.188
     ]
    ],
    "curva_mensal_benchmark": [
@@ -13930,7 +13930,7 @@
     ],
     [
      "2026-12",
-     1.5097
+     1.4972
     ]
    ]
   },
@@ -13947,39 +13947,39 @@
    "metricas": {
     "estrategia": {
      "dias": 2028,
-     "retorno_total_pct": 119.69,
-     "cagr_pct": 10.27,
+     "retorno_total_pct": 118.46,
+     "cagr_pct": 10.2,
      "vol_anual_pct": 23.97,
-     "sharpe": 0.53,
+     "sharpe": 0.52,
      "max_drawdown_pct": -36.17
     },
     "benchmark_buy_hold": {
      "dias": 2028,
-     "retorno_total_pct": 338.26,
-     "cagr_pct": 20.15,
+     "retorno_total_pct": 335.67,
+     "cagr_pct": 20.07,
      "vol_anual_pct": 20.06,
-     "sharpe": 1.02,
+     "sharpe": 1.01,
      "max_drawdown_pct": -29.59
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": 119.91,
-     "cagr_pct": 11.96,
+     "retorno_total_pct": 118.68,
+     "cagr_pct": 11.87,
      "vol_anual_pct": 25.74,
-     "sharpe": 0.57,
+     "sharpe": 0.56,
      "max_drawdown_pct": -36.17
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 243.05,
-     "cagr_pct": 19.33,
+     "retorno_total_pct": 241.02,
+     "cagr_pct": 19.23,
      "vol_anual_pct": 20.52,
      "sharpe": 0.96,
      "max_drawdown_pct": -29.59
     }
    },
-   "excesso_cagr_total_pp": -9.88,
-   "excesso_cagr_oos_pp": -7.37,
+   "excesso_cagr_total_pp": -9.87,
+   "excesso_cagr_oos_pp": -7.36,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [
     "universo de ações atuais: viés de sobrevivência — empresas que quebraram não estão na amostra"
@@ -14371,7 +14371,7 @@
     ],
     [
      "2026-12",
-     2.1969
+     2.1846
     ]
    ],
    "curva_mensal_benchmark": [
@@ -14761,7 +14761,7 @@
     ],
     [
      "2026-12",
-     4.3826
+     4.3567
     ]
    ]
   },
@@ -14778,39 +14778,39 @@
    "metricas": {
     "estrategia": {
      "dias": 2006,
-     "retorno_total_pct": 210.88,
-     "cagr_pct": 15.31,
+     "retorno_total_pct": 211.66,
+     "cagr_pct": 15.35,
      "vol_anual_pct": 27.44,
      "sharpe": 0.66,
      "max_drawdown_pct": -38.92
     },
     "benchmark_buy_hold": {
      "dias": 2006,
-     "retorno_total_pct": 188.05,
-     "cagr_pct": 14.21,
+     "retorno_total_pct": 187.28,
+     "cagr_pct": 14.18,
      "vol_anual_pct": 27.35,
      "sharpe": 0.62,
      "max_drawdown_pct": -46.18
     },
     "estrategia_oos": {
      "dias": 1741,
-     "retorno_total_pct": 211.19,
-     "cagr_pct": 17.86,
+     "retorno_total_pct": 211.97,
+     "cagr_pct": 17.9,
      "vol_anual_pct": 29.45,
      "sharpe": 0.71,
      "max_drawdown_pct": -38.92
     },
     "benchmark_oos": {
      "dias": 1741,
-     "retorno_total_pct": 128.86,
-     "cagr_pct": 12.73,
+     "retorno_total_pct": 128.25,
+     "cagr_pct": 12.69,
      "vol_anual_pct": 28.1,
      "sharpe": 0.57,
      "max_drawdown_pct": -46.18
     }
    },
-   "excesso_cagr_total_pp": 1.1,
-   "excesso_cagr_oos_pp": 5.13,
+   "excesso_cagr_total_pp": 1.17,
+   "excesso_cagr_oos_pp": 5.21,
    "veredito_bruto": "supera_oos",
    "avisos": [
     "universo de ações atuais: viés de sobrevivência — empresas que quebraram não estão na amostra"
@@ -15202,7 +15202,7 @@
     ],
     [
      "2026-12",
-     3.1088
+     3.1166
     ]
    ],
    "curva_mensal_benchmark": [
@@ -15592,7 +15592,7 @@
     ],
     [
      "2026-12",
-     2.8805
+     2.8728
     ]
    ]
   },
@@ -15609,39 +15609,39 @@
    "metricas": {
     "estrategia": {
      "dias": 2029,
-     "retorno_total_pct": 90.68,
-     "cagr_pct": 8.35,
+     "retorno_total_pct": 90.15,
+     "cagr_pct": 8.31,
      "vol_anual_pct": 12.48,
      "sharpe": 0.7,
      "max_drawdown_pct": -19.26
     },
     "benchmark_buy_hold": {
      "dias": 2029,
-     "retorno_total_pct": 338.26,
-     "cagr_pct": 20.14,
+     "retorno_total_pct": 335.67,
+     "cagr_pct": 20.06,
      "vol_anual_pct": 20.05,
-     "sharpe": 1.02,
+     "sharpe": 1.01,
      "max_drawdown_pct": -29.59
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": 90.68,
-     "cagr_pct": 9.69,
+     "retorno_total_pct": 90.15,
+     "cagr_pct": 9.65,
      "vol_anual_pct": 13.4,
-     "sharpe": 0.76,
+     "sharpe": 0.75,
      "max_drawdown_pct": -19.26
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 243.05,
-     "cagr_pct": 19.33,
+     "retorno_total_pct": 241.02,
+     "cagr_pct": 19.23,
      "vol_anual_pct": 20.52,
      "sharpe": 0.96,
      "max_drawdown_pct": -29.59
     }
    },
-   "excesso_cagr_total_pp": -11.79,
-   "excesso_cagr_oos_pp": -9.64,
+   "excesso_cagr_total_pp": -11.75,
+   "excesso_cagr_oos_pp": -9.58,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [
     "universo de ações atuais: viés de sobrevivência — empresas que quebraram não estão na amostra"
@@ -16033,7 +16033,7 @@
     ],
     [
      "2026-12",
-     1.9068
+     1.9015
     ]
    ],
    "curva_mensal_benchmark": [
@@ -16423,7 +16423,7 @@
     ],
     [
      "2026-12",
-     4.3826
+     4.3567
     ]
    ]
   },
@@ -16440,7 +16440,7 @@
    "metricas": {
     "estrategia": {
      "dias": 4990,
-     "retorno_total_pct": -34.89,
+     "retorno_total_pct": -34.86,
      "cagr_pct": -2.14,
      "vol_anual_pct": 6.72,
      "sharpe": -0.29,
@@ -16448,31 +16448,31 @@
     },
     "benchmark_buy_hold": {
      "dias": 4990,
-     "retorno_total_pct": 3.94,
-     "cagr_pct": 0.2,
+     "retorno_total_pct": 3.84,
+     "cagr_pct": 0.19,
      "vol_anual_pct": 5.12,
      "sharpe": 0.06,
      "max_drawdown_pct": -26.37
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": -6.75,
-     "cagr_pct": -1.0,
+     "retorno_total_pct": -6.7,
+     "cagr_pct": -0.99,
      "vol_anual_pct": 5.22,
-     "sharpe": -0.17,
+     "sharpe": -0.16,
      "max_drawdown_pct": -10.81
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": -0.5,
-     "cagr_pct": -0.07,
+     "retorno_total_pct": -0.59,
+     "cagr_pct": -0.09,
      "vol_anual_pct": 4.83,
      "sharpe": 0.01,
      "max_drawdown_pct": -14.02
     }
    },
-   "excesso_cagr_total_pp": -2.34,
-   "excesso_cagr_oos_pp": -0.93,
+   "excesso_cagr_total_pp": -2.33,
+   "excesso_cagr_oos_pp": -0.9,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -17426,7 +17426,7 @@
     ],
     [
      "2026-12",
-     0.6511
+     0.6514
     ]
    ],
    "curva_mensal_benchmark": [
@@ -18380,7 +18380,7 @@
     ],
     [
      "2026-12",
-     1.0394
+     1.0384
     ]
    ]
   },
@@ -18397,34 +18397,34 @@
    "metricas": {
     "estrategia": {
      "dias": 5029,
-     "retorno_total_pct": 718.9,
-     "cagr_pct": 11.11,
+     "retorno_total_pct": 713.02,
+     "cagr_pct": 11.07,
      "vol_anual_pct": 14.34,
-     "sharpe": 0.81,
+     "sharpe": 0.8,
      "max_drawdown_pct": -26.2
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 404.76,
-     "cagr_pct": 8.45,
+     "retorno_total_pct": 401.19,
+     "cagr_pct": 8.41,
      "vol_anual_pct": 14.32,
      "sharpe": 0.64,
      "max_drawdown_pct": -41.22
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": 143.03,
-     "cagr_pct": 13.57,
-     "vol_anual_pct": 15.69,
-     "sharpe": 0.89,
+     "retorno_total_pct": 141.28,
+     "cagr_pct": 13.46,
+     "vol_anual_pct": 15.7,
+     "sharpe": 0.88,
      "max_drawdown_pct": -20.55
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 94.02,
-     "cagr_pct": 9.97,
+     "retorno_total_pct": 92.65,
+     "cagr_pct": 9.86,
      "vol_anual_pct": 13.72,
-     "sharpe": 0.76,
+     "sharpe": 0.75,
      "max_drawdown_pct": -22.29
     }
    },
@@ -18695,7 +18695,7 @@
     ],
     [
      "2012-06",
-     1.6827
+     1.6828
     ],
     [
      "2012-07",
@@ -18719,7 +18719,7 @@
     ],
     [
      "2012-12",
-     1.7114
+     1.7115
     ],
     [
      "2013-01",
@@ -18867,7 +18867,7 @@
     ],
     [
      "2016-01",
-     2.374
+     2.3741
     ],
     [
      "2016-02",
@@ -18987,7 +18987,7 @@
     ],
     [
      "2018-07",
-     2.9827
+     2.9828
     ],
     [
      "2018-08",
@@ -19011,7 +19011,7 @@
     ],
     [
      "2019-01",
-     2.8654
+     2.8655
     ],
     [
      "2019-02",
@@ -19083,7 +19083,7 @@
     ],
     [
      "2020-07",
-     3.9314
+     3.9315
     ],
     [
      "2020-08",
@@ -19143,7 +19143,7 @@
     ],
     [
      "2021-10",
-     4.5467
+     4.5468
     ],
     [
      "2021-11",
@@ -19155,7 +19155,7 @@
     ],
     [
      "2022-01",
-     4.4642
+     4.4643
     ],
     [
      "2022-02",
@@ -19215,7 +19215,7 @@
     ],
     [
      "2023-04",
-     4.3804
+     4.3805
     ],
     [
      "2023-05",
@@ -19299,15 +19299,15 @@
     ],
     [
      "2025-01",
-     6.6263
+     6.6264
     ],
     [
      "2025-02",
-     6.5793
+     6.5794
     ],
     [
      "2025-03",
-     6.4849
+     6.485
     ],
     [
      "2025-04",
@@ -19355,7 +19355,7 @@
     ],
     [
      "2026-03",
-     8.3381
+     8.3382
     ],
     [
      "2026-04",
@@ -19391,7 +19391,7 @@
     ],
     [
      "2026-12",
-     8.189
+     8.1302
     ]
    ],
    "curva_mensal_benchmark": [
@@ -20353,7 +20353,7 @@
     ],
     [
      "2026-12",
-     5.0476
+     5.0119
     ]
    ]
   },
@@ -20363,46 +20363,46 @@
    "fonte_dados": "yfinance+stooq",
    "periodo_testado": [
     "2014-09-17",
-    "2026-12-30"
+    "2026-12-31"
    ],
    "n_trades": 76,
    "exposicao_media_pct": 57.9,
    "metricas": {
     "estrategia": {
-     "dias": 4488,
+     "dias": 4489,
      "retorno_total_pct": 19324.56,
-     "cagr_pct": 34.43,
+     "cagr_pct": 34.42,
      "vol_anual_pct": 42.0,
      "sharpe": 0.91,
      "max_drawdown_pct": -70.12
     },
     "benchmark_buy_hold": {
-     "dias": 4488,
-     "retorno_total_pct": 10610.95,
-     "cagr_pct": 30.01,
+     "dias": 4489,
+     "retorno_total_pct": 11063.09,
+     "cagr_pct": 30.3,
      "vol_anual_pct": 54.83,
      "sharpe": 0.76,
      "max_drawdown_pct": -83.4
     },
     "estrategia_oos": {
-     "dias": 2556,
+     "dias": 2557,
      "retorno_total_pct": 559.37,
-     "cagr_pct": 20.44,
+     "cagr_pct": 20.43,
      "vol_anual_pct": 34.79,
      "sharpe": 0.71,
      "max_drawdown_pct": -64.32
     },
     "benchmark_oos": {
-     "dias": 2556,
-     "retorno_total_pct": 580.95,
-     "cagr_pct": 20.82,
-     "vol_anual_pct": 49.46,
-     "sharpe": 0.63,
+     "dias": 2557,
+     "retorno_total_pct": 609.69,
+     "cagr_pct": 21.3,
+     "vol_anual_pct": 49.47,
+     "sharpe": 0.64,
      "max_drawdown_pct": -76.63
     }
    },
-   "excesso_cagr_total_pp": 4.42,
-   "excesso_cagr_oos_pp": -0.38,
+   "excesso_cagr_total_pp": 4.12,
+   "excesso_cagr_oos_pp": -0.87,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -21590,7 +21590,7 @@
     ],
     [
      "2026-12",
-     107.1095
+     111.6309
     ]
    ]
   },
@@ -21615,8 +21615,8 @@
     },
     "benchmark_buy_hold": {
      "dias": 5030,
-     "retorno_total_pct": -9.38,
-     "cagr_pct": -0.49,
+     "retorno_total_pct": -9.54,
+     "cagr_pct": -0.5,
      "vol_anual_pct": 8.55,
      "sharpe": -0.02,
      "max_drawdown_pct": -35.39
@@ -21631,15 +21631,15 @@
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": -5.8,
-     "cagr_pct": -0.85,
+     "retorno_total_pct": -5.96,
+     "cagr_pct": -0.88,
      "vol_anual_pct": 6.49,
      "sharpe": -0.1,
      "max_drawdown_pct": -13.86
     }
    },
-   "excesso_cagr_total_pp": -0.68,
-   "excesso_cagr_oos_pp": -1.98,
+   "excesso_cagr_total_pp": -0.67,
+   "excesso_cagr_oos_pp": -1.95,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -21717,7 +21717,7 @@
     ],
     [
      "2008-07",
-     1.0631
+     1.0632
     ],
     [
      "2008-08",
@@ -21785,7 +21785,7 @@
     ],
     [
      "2009-12",
-     1.0959
+     1.0958
     ],
     [
      "2010-01",
@@ -21877,7 +21877,7 @@
     ],
     [
      "2011-11",
-     1.1294
+     1.1293
     ],
     [
      "2011-12",
@@ -21893,7 +21893,7 @@
     ],
     [
      "2012-03",
-     1.1559
+     1.1558
     ],
     [
      "2012-04",
@@ -21937,7 +21937,7 @@
     ],
     [
      "2013-02",
-     1.1321
+     1.132
     ],
     [
      "2013-03",
@@ -21989,7 +21989,7 @@
     ],
     [
      "2014-03",
-     1.1478
+     1.1477
     ],
     [
      "2014-04",
@@ -22097,7 +22097,7 @@
     ],
     [
      "2016-06",
-     1.1288
+     1.1287
     ],
     [
      "2016-07",
@@ -22173,7 +22173,7 @@
     ],
     [
      "2018-01",
-     1.051
+     1.0509
     ],
     [
      "2018-02",
@@ -22269,27 +22269,27 @@
     ],
     [
      "2020-01",
-     0.9541
+     0.954
     ],
     [
      "2020-02",
-     0.9541
+     0.954
     ],
     [
      "2020-03",
-     0.9541
+     0.954
     ],
     [
      "2020-04",
-     0.9541
+     0.954
     ],
     [
      "2020-05",
-     0.9541
+     0.954
     ],
     [
      "2020-06",
-     0.9541
+     0.954
     ],
     [
      "2020-07",
@@ -22345,11 +22345,11 @@
     ],
     [
      "2021-08",
-     0.9591
+     0.959
     ],
     [
      "2021-09",
-     0.9591
+     0.959
     ],
     [
      "2021-10",
@@ -22441,7 +22441,7 @@
     ],
     [
      "2023-08",
-     0.8922
+     0.8921
     ],
     [
      "2023-09",
@@ -22611,7 +22611,7 @@
     ],
     [
      "2007-02",
-     1.0079
+     1.008
     ],
     [
      "2007-03",
@@ -23367,7 +23367,7 @@
     ],
     [
      "2022-11",
-     0.9242
+     0.9243
     ],
     [
      "2022-12",
@@ -23563,7 +23563,7 @@
     ],
     [
      "2026-12",
-     0.9062
+     0.9046
     ]
    ]
   },
@@ -23573,46 +23573,46 @@
    "fonte_dados": "yfinance+stooq",
    "periodo_testado": [
     "2014-09-17",
-    "2026-12-30"
+    "2026-12-31"
    ],
    "n_trades": 62,
    "exposicao_media_pct": 75.6,
    "metricas": {
     "estrategia": {
-     "dias": 4488,
+     "dias": 4489,
      "retorno_total_pct": 60292.47,
-     "cagr_pct": 43.27,
-     "vol_anual_pct": 46.84,
+     "cagr_pct": 43.26,
+     "vol_anual_pct": 46.83,
      "sharpe": 1.0,
      "max_drawdown_pct": -69.72
     },
     "benchmark_buy_hold": {
-     "dias": 4488,
-     "retorno_total_pct": 10610.95,
-     "cagr_pct": 30.01,
+     "dias": 4489,
+     "retorno_total_pct": 11063.09,
+     "cagr_pct": 30.3,
      "vol_anual_pct": 54.83,
      "sharpe": 0.76,
      "max_drawdown_pct": -83.4
     },
     "estrategia_oos": {
-     "dias": 2556,
+     "dias": 2557,
      "retorno_total_pct": 1072.49,
-     "cagr_pct": 27.47,
-     "vol_anual_pct": 40.82,
+     "cagr_pct": 27.46,
+     "vol_anual_pct": 40.81,
      "sharpe": 0.8,
      "max_drawdown_pct": -53.55
     },
     "benchmark_oos": {
-     "dias": 2556,
-     "retorno_total_pct": 580.95,
-     "cagr_pct": 20.82,
-     "vol_anual_pct": 49.46,
-     "sharpe": 0.63,
+     "dias": 2557,
+     "retorno_total_pct": 609.69,
+     "cagr_pct": 21.3,
+     "vol_anual_pct": 49.47,
+     "sharpe": 0.64,
      "max_drawdown_pct": -76.63
     }
    },
-   "excesso_cagr_total_pp": 13.26,
-   "excesso_cagr_oos_pp": 6.65,
+   "excesso_cagr_total_pp": 12.96,
+   "excesso_cagr_oos_pp": 6.16,
    "veredito_bruto": "supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -24800,7 +24800,7 @@
     ],
     [
      "2026-12",
-     107.1095
+     111.6309
     ]
    ]
   },
@@ -24817,39 +24817,39 @@
    "metricas": {
     "estrategia": {
      "dias": 5029,
-     "retorno_total_pct": 374.03,
-     "cagr_pct": 8.11,
+     "retorno_total_pct": 371.3,
+     "cagr_pct": 8.08,
      "vol_anual_pct": 15.09,
      "sharpe": 0.59,
      "max_drawdown_pct": -38.05
     },
     "benchmark_buy_hold": {
      "dias": 5029,
-     "retorno_total_pct": 231.96,
-     "cagr_pct": 6.2,
+     "retorno_total_pct": 230.34,
+     "cagr_pct": 6.17,
      "vol_anual_pct": 14.51,
      "sharpe": 0.49,
      "max_drawdown_pct": -45.74
     },
     "estrategia_oos": {
      "dias": 1758,
-     "retorno_total_pct": 72.19,
-     "cagr_pct": 8.1,
+     "retorno_total_pct": 71.2,
+     "cagr_pct": 8.01,
      "vol_anual_pct": 17.79,
-     "sharpe": 0.53,
+     "sharpe": 0.52,
      "max_drawdown_pct": -38.05
     },
     "benchmark_oos": {
      "dias": 1758,
-     "retorno_total_pct": 74.31,
-     "cagr_pct": 8.29,
+     "retorno_total_pct": 73.46,
+     "cagr_pct": 8.22,
      "vol_anual_pct": 13.16,
      "sharpe": 0.67,
      "max_drawdown_pct": -26.46
     }
    },
    "excesso_cagr_total_pp": 1.91,
-   "excesso_cagr_oos_pp": -0.19,
+   "excesso_cagr_oos_pp": -0.21,
    "veredito_bruto": "nao_supera_oos",
    "avisos": [],
    "curva_mensal_estrategia": [
@@ -25111,7 +25111,7 @@
     ],
     [
      "2012-05",
-     1.4232
+     1.4231
     ],
     [
      "2012-06",
@@ -25299,7 +25299,7 @@
     ],
     [
      "2016-04",
-     2.0865
+     2.0864
     ],
     [
      "2016-05",
@@ -25407,7 +25407,7 @@
     ],
     [
      "2018-07",
-     2.5249
+     2.5248
     ],
     [
      "2018-08",
@@ -25595,7 +25595,7 @@
     ],
     [
      "2022-06",
-     3.4894
+     3.4893
     ],
     [
      "2022-07",
@@ -25811,7 +25811,7 @@
     ],
     [
      "2026-12",
-     4.7403
+     4.713
     ]
    ],
    "curva_mensal_benchmark": [
@@ -26557,7 +26557,7 @@
     ],
     [
      "2022-06",
-     2.2584
+     2.2585
     ],
     [
      "2022-07",
@@ -26773,7 +26773,3338 @@
     ],
     [
      "2026-12",
-     3.3196
+     3.3034
+    ]
+   ]
+  },
+  {
+   "id": "BT-018",
+   "ok": true,
+   "modo": "evento",
+   "n_eventos": 28,
+   "n_pulados": 0,
+   "benchmark_evento": "BOVA11.SA",
+   "car_medio": [
+    [
+     -5,
+     0.2
+    ],
+    [
+     -4,
+     -0.06
+    ],
+    [
+     -3,
+     0.23
+    ],
+    [
+     -2,
+     -0.02
+    ],
+    [
+     -1,
+     0.28
+    ],
+    [
+     0,
+     0.49
+    ],
+    [
+     1,
+     0.98
+    ],
+    [
+     2,
+     0.81
+    ],
+    [
+     3,
+     0.71
+    ],
+    [
+     4,
+     0.99
+    ],
+    [
+     5,
+     1.35
+    ],
+    [
+     6,
+     1.19
+    ],
+    [
+     7,
+     1.37
+    ],
+    [
+     8,
+     1.42
+    ],
+    [
+     9,
+     1.47
+    ],
+    [
+     10,
+     1.27
+    ],
+    [
+     11,
+     0.88
+    ],
+    [
+     12,
+     0.66
+    ],
+    [
+     13,
+     0.61
+    ],
+    [
+     14,
+     0.72
+    ],
+    [
+     15,
+     0.67
+    ],
+    [
+     16,
+     0.54
+    ],
+    [
+     17,
+     0.64
+    ],
+    [
+     18,
+     0.71
+    ],
+    [
+     19,
+     0.66
+    ],
+    [
+     20,
+     0.65
+    ]
+   ],
+   "car_apos_evento_pct": 0.36,
+   "taxa_acerto_pct": 57.1,
+   "avisos": [
+    "eventos escolhidos a posteriori: risco de viés de seleção — só datas levantadas por critério fixo valem veredito"
+   ],
+   "veredito_bruto": "reacao_positiva",
+   "fonte_dados": "yfinance+stooq"
+  },
+  {
+   "id": "BT-019",
+   "ok": true,
+   "fonte_dados": "yfinance+stooq",
+   "periodo_testado": [
+    "2007-01-04",
+    "2026-12-30"
+   ],
+   "n_trades": 167,
+   "exposicao_media_pct": 84.6,
+   "metricas": {
+    "estrategia": {
+     "dias": 5029,
+     "retorno_total_pct": 188.2,
+     "cagr_pct": 5.45,
+     "vol_anual_pct": 20.2,
+     "sharpe": 0.36,
+     "max_drawdown_pct": -47.36
+    },
+    "benchmark_buy_hold": {
+     "dias": 5029,
+     "retorno_total_pct": 264.87,
+     "cagr_pct": 6.7,
+     "vol_anual_pct": 22.61,
+     "sharpe": 0.4,
+     "max_drawdown_pct": -59.21
+    },
+    "estrategia_oos": {
+     "dias": 1758,
+     "retorno_total_pct": 88.19,
+     "cagr_pct": 9.49,
+     "vol_anual_pct": 24.42,
+     "sharpe": 0.49,
+     "max_drawdown_pct": -38.75
+    },
+    "benchmark_oos": {
+     "dias": 1758,
+     "retorno_total_pct": 79.94,
+     "cagr_pct": 8.79,
+     "vol_anual_pct": 20.35,
+     "sharpe": 0.52,
+     "max_drawdown_pct": -36.61
+    }
+   },
+   "excesso_cagr_total_pp": -1.25,
+   "excesso_cagr_oos_pp": 0.7,
+   "veredito_bruto": "supera_oos",
+   "avisos": [],
+   "curva_mensal_estrategia": [
+    [
+     "2007-01",
+     1.0
+    ],
+    [
+     "2007-02",
+     1.0
+    ],
+    [
+     "2007-03",
+     1.0
+    ],
+    [
+     "2007-04",
+     1.0
+    ],
+    [
+     "2007-05",
+     1.0
+    ],
+    [
+     "2007-06",
+     1.0
+    ],
+    [
+     "2007-07",
+     1.0
+    ],
+    [
+     "2007-08",
+     1.0
+    ],
+    [
+     "2007-09",
+     1.0
+    ],
+    [
+     "2007-10",
+     1.0
+    ],
+    [
+     "2007-11",
+     1.0
+    ],
+    [
+     "2007-12",
+     1.0
+    ],
+    [
+     "2008-01",
+     1.0
+    ],
+    [
+     "2008-02",
+     1.0
+    ],
+    [
+     "2008-03",
+     1.0
+    ],
+    [
+     "2008-04",
+     1.0
+    ],
+    [
+     "2008-05",
+     1.0
+    ],
+    [
+     "2008-06",
+     1.0
+    ],
+    [
+     "2008-07",
+     1.0
+    ],
+    [
+     "2008-08",
+     1.0
+    ],
+    [
+     "2008-09",
+     1.0
+    ],
+    [
+     "2008-10",
+     1.0
+    ],
+    [
+     "2008-11",
+     1.0
+    ],
+    [
+     "2008-12",
+     1.0
+    ],
+    [
+     "2009-01",
+     1.0
+    ],
+    [
+     "2009-02",
+     1.0
+    ],
+    [
+     "2009-03",
+     1.0
+    ],
+    [
+     "2009-04",
+     1.0
+    ],
+    [
+     "2009-05",
+     1.0
+    ],
+    [
+     "2009-06",
+     1.0
+    ],
+    [
+     "2009-07",
+     1.0
+    ],
+    [
+     "2009-08",
+     1.0
+    ],
+    [
+     "2009-09",
+     1.0
+    ],
+    [
+     "2009-10",
+     1.0
+    ],
+    [
+     "2009-11",
+     1.0
+    ],
+    [
+     "2009-12",
+     1.0
+    ],
+    [
+     "2010-01",
+     0.999
+    ],
+    [
+     "2010-02",
+     1.0094
+    ],
+    [
+     "2010-03",
+     1.0783
+    ],
+    [
+     "2010-04",
+     1.0612
+    ],
+    [
+     "2010-05",
+     0.956
+    ],
+    [
+     "2010-06",
+     0.9342
+    ],
+    [
+     "2010-07",
+     1.0274
+    ],
+    [
+     "2010-08",
+     0.9854
+    ],
+    [
+     "2010-09",
+     1.0795
+    ],
+    [
+     "2010-10",
+     1.1284
+    ],
+    [
+     "2010-11",
+     1.1036
+    ],
+    [
+     "2010-12",
+     1.1571
+    ],
+    [
+     "2011-01",
+     1.1754
+    ],
+    [
+     "2011-02",
+     1.227
+    ],
+    [
+     "2011-03",
+     1.2389
+    ],
+    [
+     "2011-04",
+     1.319
+    ],
+    [
+     "2011-05",
+     1.2979
+    ],
+    [
+     "2011-06",
+     1.3105
+    ],
+    [
+     "2011-07",
+     1.3019
+    ],
+    [
+     "2011-08",
+     1.1469
+    ],
+    [
+     "2011-09",
+     1.0453
+    ],
+    [
+     "2011-10",
+     1.1558
+    ],
+    [
+     "2011-11",
+     1.1409
+    ],
+    [
+     "2011-12",
+     1.0934
+    ],
+    [
+     "2012-01",
+     1.1925
+    ],
+    [
+     "2012-02",
+     1.2561
+    ],
+    [
+     "2012-03",
+     1.2316
+    ],
+    [
+     "2012-04",
+     1.2149
+    ],
+    [
+     "2012-05",
+     1.0768
+    ],
+    [
+     "2012-06",
+     1.1176
+    ],
+    [
+     "2012-07",
+     1.1123
+    ],
+    [
+     "2012-08",
+     1.1049
+    ],
+    [
+     "2012-09",
+     1.1361
+    ],
+    [
+     "2012-10",
+     1.1501
+    ],
+    [
+     "2012-11",
+     1.1524
+    ],
+    [
+     "2012-12",
+     1.2456
+    ],
+    [
+     "2013-01",
+     1.2719
+    ],
+    [
+     "2013-02",
+     1.2439
+    ],
+    [
+     "2013-03",
+     1.24
+    ],
+    [
+     "2013-04",
+     1.2586
+    ],
+    [
+     "2013-05",
+     1.2025
+    ],
+    [
+     "2013-06",
+     1.1054
+    ],
+    [
+     "2013-07",
+     1.127
+    ],
+    [
+     "2013-08",
+     1.1177
+    ],
+    [
+     "2013-09",
+     1.2136
+    ],
+    [
+     "2013-10",
+     1.2549
+    ],
+    [
+     "2013-11",
+     1.2544
+    ],
+    [
+     "2013-12",
+     1.2214
+    ],
+    [
+     "2014-01",
+     1.0966
+    ],
+    [
+     "2014-02",
+     1.1342
+    ],
+    [
+     "2014-03",
+     1.1901
+    ],
+    [
+     "2014-04",
+     1.2014
+    ],
+    [
+     "2014-05",
+     1.2305
+    ],
+    [
+     "2014-06",
+     1.2685
+    ],
+    [
+     "2014-07",
+     1.3196
+    ],
+    [
+     "2014-08",
+     1.3785
+    ],
+    [
+     "2014-09",
+     1.2283
+    ],
+    [
+     "2014-10",
+     1.2516
+    ],
+    [
+     "2014-11",
+     1.233
+    ],
+    [
+     "2014-12",
+     1.1598
+    ],
+    [
+     "2015-01",
+     1.1011
+    ],
+    [
+     "2015-02",
+     1.1511
+    ],
+    [
+     "2015-03",
+     1.0901
+    ],
+    [
+     "2015-04",
+     1.1967
+    ],
+    [
+     "2015-05",
+     1.1185
+    ],
+    [
+     "2015-06",
+     1.1081
+    ],
+    [
+     "2015-07",
+     1.0232
+    ],
+    [
+     "2015-08",
+     0.9299
+    ],
+    [
+     "2015-09",
+     0.8712
+    ],
+    [
+     "2015-10",
+     0.912
+    ],
+    [
+     "2015-11",
+     0.9026
+    ],
+    [
+     "2015-12",
+     0.8515
+    ],
+    [
+     "2016-01",
+     0.8183
+    ],
+    [
+     "2016-02",
+     0.8349
+    ],
+    [
+     "2016-03",
+     0.9826
+    ],
+    [
+     "2016-04",
+     1.0345
+    ],
+    [
+     "2016-05",
+     0.9652
+    ],
+    [
+     "2016-06",
+     1.0445
+    ],
+    [
+     "2016-07",
+     1.1028
+    ],
+    [
+     "2016-08",
+     1.1114
+    ],
+    [
+     "2016-09",
+     1.1207
+    ],
+    [
+     "2016-10",
+     1.1318
+    ],
+    [
+     "2016-11",
+     1.0924
+    ],
+    [
+     "2016-12",
+     1.1331
+    ],
+    [
+     "2017-01",
+     1.1969
+    ],
+    [
+     "2017-02",
+     1.2118
+    ],
+    [
+     "2017-03",
+     1.24
+    ],
+    [
+     "2017-04",
+     1.2345
+    ],
+    [
+     "2017-05",
+     1.234
+    ],
+    [
+     "2017-06",
+     1.2318
+    ],
+    [
+     "2017-07",
+     1.3026
+    ],
+    [
+     "2017-08",
+     1.3236
+    ],
+    [
+     "2017-09",
+     1.3727
+    ],
+    [
+     "2017-10",
+     1.3561
+    ],
+    [
+     "2017-11",
+     1.3431
+    ],
+    [
+     "2017-12",
+     1.4045
+    ],
+    [
+     "2018-01",
+     1.4944
+    ],
+    [
+     "2018-02",
+     1.4063
+    ],
+    [
+     "2018-03",
+     1.3871
+    ],
+    [
+     "2018-04",
+     1.4192
+    ],
+    [
+     "2018-05",
+     1.4245
+    ],
+    [
+     "2018-06",
+     1.3855
+    ],
+    [
+     "2018-07",
+     1.4534
+    ],
+    [
+     "2018-08",
+     1.4143
+    ],
+    [
+     "2018-09",
+     1.4132
+    ],
+    [
+     "2018-10",
+     1.3036
+    ],
+    [
+     "2018-11",
+     1.3207
+    ],
+    [
+     "2018-12",
+     1.2424
+    ],
+    [
+     "2019-01",
+     1.3257
+    ],
+    [
+     "2019-02",
+     1.35
+    ],
+    [
+     "2019-03",
+     1.3528
+    ],
+    [
+     "2019-04",
+     1.4001
+    ],
+    [
+     "2019-05",
+     1.3174
+    ],
+    [
+     "2019-06",
+     1.3926
+    ],
+    [
+     "2019-07",
+     1.3748
+    ],
+    [
+     "2019-08",
+     1.3432
+    ],
+    [
+     "2019-09",
+     1.3785
+    ],
+    [
+     "2019-10",
+     1.4374
+    ],
+    [
+     "2019-11",
+     1.4548
+    ],
+    [
+     "2019-12",
+     1.5314
+    ],
+    [
+     "2020-01",
+     1.4988
+    ],
+    [
+     "2020-02",
+     1.4317
+    ],
+    [
+     "2020-03",
+     1.1512
+    ],
+    [
+     "2020-04",
+     1.2468
+    ],
+    [
+     "2020-05",
+     1.3375
+    ],
+    [
+     "2020-06",
+     1.4051
+    ],
+    [
+     "2020-07",
+     1.4887
+    ],
+    [
+     "2020-08",
+     1.492
+    ],
+    [
+     "2020-09",
+     1.4203
+    ],
+    [
+     "2020-10",
+     1.3393
+    ],
+    [
+     "2020-11",
+     1.5905
+    ],
+    [
+     "2020-12",
+     1.7096
+    ],
+    [
+     "2021-01",
+     1.6589
+    ],
+    [
+     "2021-02",
+     1.6531
+    ],
+    [
+     "2021-03",
+     1.7225
+    ],
+    [
+     "2021-04",
+     1.7768
+    ],
+    [
+     "2021-05",
+     1.8553
+    ],
+    [
+     "2021-06",
+     1.8837
+    ],
+    [
+     "2021-07",
+     1.8006
+    ],
+    [
+     "2021-08",
+     1.7958
+    ],
+    [
+     "2021-09",
+     1.6829
+    ],
+    [
+     "2021-10",
+     1.6785
+    ],
+    [
+     "2021-11",
+     1.6162
+    ],
+    [
+     "2021-12",
+     1.6554
+    ],
+    [
+     "2022-01",
+     1.7585
+    ],
+    [
+     "2022-02",
+     1.726
+    ],
+    [
+     "2022-03",
+     1.7525
+    ],
+    [
+     "2022-04",
+     1.6187
+    ],
+    [
+     "2022-05",
+     1.7044
+    ],
+    [
+     "2022-06",
+     1.5533
+    ],
+    [
+     "2022-07",
+     1.541
+    ],
+    [
+     "2022-08",
+     1.5273
+    ],
+    [
+     "2022-09",
+     1.39
+    ],
+    [
+     "2022-10",
+     1.389
+    ],
+    [
+     "2022-11",
+     1.6933
+    ],
+    [
+     "2022-12",
+     1.67
+    ],
+    [
+     "2023-01",
+     1.8407
+    ],
+    [
+     "2023-02",
+     1.659
+    ],
+    [
+     "2023-03",
+     1.7106
+    ],
+    [
+     "2023-04",
+     1.6844
+    ],
+    [
+     "2023-05",
+     1.6287
+    ],
+    [
+     "2023-06",
+     1.708
+    ],
+    [
+     "2023-07",
+     1.8247
+    ],
+    [
+     "2023-08",
+     1.6953
+    ],
+    [
+     "2023-09",
+     1.6253
+    ],
+    [
+     "2023-10",
+     1.5661
+    ],
+    [
+     "2023-11",
+     1.6637
+    ],
+    [
+     "2023-12",
+     1.6927
+    ],
+    [
+     "2024-01",
+     1.6023
+    ],
+    [
+     "2024-02",
+     1.6952
+    ],
+    [
+     "2024-03",
+     1.7473
+    ],
+    [
+     "2024-04",
+     1.7558
+    ],
+    [
+     "2024-05",
+     1.8251
+    ],
+    [
+     "2024-06",
+     1.8142
+    ],
+    [
+     "2024-07",
+     1.8224
+    ],
+    [
+     "2024-08",
+     1.8918
+    ],
+    [
+     "2024-09",
+     2.0746
+    ],
+    [
+     "2024-10",
+     2.0179
+    ],
+    [
+     "2024-11",
+     1.9719
+    ],
+    [
+     "2024-12",
+     1.9594
+    ],
+    [
+     "2025-01",
+     2.086
+    ],
+    [
+     "2025-02",
+     2.1312
+    ],
+    [
+     "2025-03",
+     2.2016
+    ],
+    [
+     "2025-04",
+     2.2757
+    ],
+    [
+     "2025-05",
+     2.3471
+    ],
+    [
+     "2025-06",
+     2.4909
+    ],
+    [
+     "2025-07",
+     2.4444
+    ],
+    [
+     "2025-08",
+     2.5868
+    ],
+    [
+     "2025-09",
+     2.6887
+    ],
+    [
+     "2025-10",
+     2.7166
+    ],
+    [
+     "2025-11",
+     2.7874
+    ],
+    [
+     "2025-12",
+     2.8156
+    ],
+    [
+     "2026-01",
+     3.0574
+    ],
+    [
+     "2026-02",
+     3.1264
+    ],
+    [
+     "2026-03",
+     2.9964
+    ],
+    [
+     "2026-04",
+     3.1491
+    ],
+    [
+     "2026-05",
+     3.1179
+    ],
+    [
+     "2026-06",
+     2.9664
+    ],
+    [
+     "2026-07",
+     3.2227
+    ],
+    [
+     "2026-08",
+     3.1969
+    ],
+    [
+     "2026-09",
+     3.1316
+    ],
+    [
+     "2026-10",
+     3.0284
+    ],
+    [
+     "2026-11",
+     2.9609
+    ],
+    [
+     "2026-12",
+     2.882
+    ]
+   ],
+   "curva_mensal_benchmark": [
+    [
+     "2007-01",
+     0.9998
+    ],
+    [
+     "2007-02",
+     0.991
+    ],
+    [
+     "2007-03",
+     1.0238
+    ],
+    [
+     "2007-04",
+     1.0688
+    ],
+    [
+     "2007-05",
+     1.1248
+    ],
+    [
+     "2007-06",
+     1.1496
+    ],
+    [
+     "2007-07",
+     1.1502
+    ],
+    [
+     "2007-08",
+     1.161
+    ],
+    [
+     "2007-09",
+     1.2717
+    ],
+    [
+     "2007-10",
+     1.3839
+    ],
+    [
+     "2007-11",
+     1.292
+    ],
+    [
+     "2007-12",
+     1.2687
+    ],
+    [
+     "2008-01",
+     1.1631
+    ],
+    [
+     "2008-02",
+     1.1704
+    ],
+    [
+     "2008-03",
+     1.1403
+    ],
+    [
+     "2008-04",
+     1.2419
+    ],
+    [
+     "2008-05",
+     1.2841
+    ],
+    [
+     "2008-06",
+     1.1728
+    ],
+    [
+     "2008-07",
+     1.1351
+    ],
+    [
+     "2008-08",
+     1.0899
+    ],
+    [
+     "2008-09",
+     0.9395
+    ],
+    [
+     "2008-10",
+     0.7275
+    ],
+    [
+     "2008-11",
+     0.6799
+    ],
+    [
+     "2008-12",
+     0.7287
+    ],
+    [
+     "2009-01",
+     0.6599
+    ],
+    [
+     "2009-02",
+     0.6092
+    ],
+    [
+     "2009-03",
+     0.6792
+    ],
+    [
+     "2009-04",
+     0.7672
+    ],
+    [
+     "2009-05",
+     0.8733
+    ],
+    [
+     "2009-06",
+     0.8662
+    ],
+    [
+     "2009-07",
+     0.9495
+    ],
+    [
+     "2009-08",
+     0.9644
+    ],
+    [
+     "2009-09",
+     1.027
+    ],
+    [
+     "2009-10",
+     1.0032
+    ],
+    [
+     "2009-11",
+     1.0673
+    ],
+    [
+     "2009-12",
+     1.0834
+    ],
+    [
+     "2010-01",
+     1.0093
+    ],
+    [
+     "2010-02",
+     1.0378
+    ],
+    [
+     "2010-03",
+     1.1135
+    ],
+    [
+     "2010-04",
+     1.1056
+    ],
+    [
+     "2010-05",
+     1.0045
+    ],
+    [
+     "2010-06",
+     0.9744
+    ],
+    [
+     "2010-07",
+     1.067
+    ],
+    [
+     "2010-08",
+     1.0267
+    ],
+    [
+     "2010-09",
+     1.1348
+    ],
+    [
+     "2010-10",
+     1.1786
+    ],
+    [
+     "2010-11",
+     1.1548
+    ],
+    [
+     "2010-12",
+     1.23
+    ],
+    [
+     "2011-01",
+     1.2295
+    ],
+    [
+     "2011-02",
+     1.2711
+    ],
+    [
+     "2011-03",
+     1.2766
+    ],
+    [
+     "2011-04",
+     1.3219
+    ],
+    [
+     "2011-05",
+     1.2872
+    ],
+    [
+     "2011-06",
+     1.2717
+    ],
+    [
+     "2011-07",
+     1.2538
+    ],
+    [
+     "2011-08",
+     1.1572
+    ],
+    [
+     "2011-09",
+     1.0069
+    ],
+    [
+     "2011-10",
+     1.1395
+    ],
+    [
+     "2011-11",
+     1.1188
+    ],
+    [
+     "2011-12",
+     1.0908
+    ],
+    [
+     "2012-01",
+     1.1819
+    ],
+    [
+     "2012-02",
+     1.2378
+    ],
+    [
+     "2012-03",
+     1.2228
+    ],
+    [
+     "2012-04",
+     1.2087
+    ],
+    [
+     "2012-05",
+     1.0801
+    ],
+    [
+     "2012-06",
+     1.1303
+    ],
+    [
+     "2012-07",
+     1.1433
+    ],
+    [
+     "2012-08",
+     1.1664
+    ],
+    [
+     "2012-09",
+     1.2026
+    ],
+    [
+     "2012-10",
+     1.2044
+    ],
+    [
+     "2012-11",
+     1.2141
+    ],
+    [
+     "2012-12",
+     1.2697
+    ],
+    [
+     "2013-01",
+     1.3034
+    ],
+    [
+     "2013-02",
+     1.2859
+    ],
+    [
+     "2013-03",
+     1.2958
+    ],
+    [
+     "2013-04",
+     1.3305
+    ],
+    [
+     "2013-05",
+     1.289
+    ],
+    [
+     "2013-06",
+     1.2337
+    ],
+    [
+     "2013-07",
+     1.2821
+    ],
+    [
+     "2013-08",
+     1.2669
+    ],
+    [
+     "2013-09",
+     1.353
+    ],
+    [
+     "2013-10",
+     1.4049
+    ],
+    [
+     "2013-11",
+     1.4145
+    ],
+    [
+     "2013-12",
+     1.4233
+    ],
+    [
+     "2014-01",
+     1.3334
+    ],
+    [
+     "2014-02",
+     1.3981
+    ],
+    [
+     "2014-03",
+     1.4135
+    ],
+    [
+     "2014-04",
+     1.431
+    ],
+    [
+     "2014-05",
+     1.4627
+    ],
+    [
+     "2014-06",
+     1.4991
+    ],
+    [
+     "2014-07",
+     1.5045
+    ],
+    [
+     "2014-08",
+     1.542
+    ],
+    [
+     "2014-09",
+     1.4433
+    ],
+    [
+     "2014-10",
+     1.4637
+    ],
+    [
+     "2014-11",
+     1.4631
+    ],
+    [
+     "2014-12",
+     1.4188
+    ],
+    [
+     "2015-01",
+     1.3939
+    ],
+    [
+     "2015-02",
+     1.4778
+    ],
+    [
+     "2015-03",
+     1.4402
+    ],
+    [
+     "2015-04",
+     1.5236
+    ],
+    [
+     "2015-05",
+     1.4869
+    ],
+    [
+     "2015-06",
+     1.4511
+    ],
+    [
+     "2015-07",
+     1.414
+    ],
+    [
+     "2015-08",
+     1.2968
+    ],
+    [
+     "2015-09",
+     1.2381
+    ],
+    [
+     "2015-10",
+     1.327
+    ],
+    [
+     "2015-11",
+     1.3185
+    ],
+    [
+     "2015-12",
+     1.2774
+    ],
+    [
+     "2016-01",
+     1.2021
+    ],
+    [
+     "2016-02",
+     1.1871
+    ],
+    [
+     "2016-03",
+     1.3152
+    ],
+    [
+     "2016-04",
+     1.3488
+    ],
+    [
+     "2016-05",
+     1.3262
+    ],
+    [
+     "2016-06",
+     1.349
+    ],
+    [
+     "2016-07",
+     1.421
+    ],
+    [
+     "2016-08",
+     1.4349
+    ],
+    [
+     "2016-09",
+     1.4578
+    ],
+    [
+     "2016-10",
+     1.4491
+    ],
+    [
+     "2016-11",
+     1.4326
+    ],
+    [
+     "2016-12",
+     1.4475
+    ],
+    [
+     "2017-01",
+     1.518
+    ],
+    [
+     "2017-02",
+     1.5498
+    ],
+    [
+     "2017-03",
+     1.5761
+    ],
+    [
+     "2017-04",
+     1.588
+    ],
+    [
+     "2017-05",
+     1.6126
+    ],
+    [
+     "2017-06",
+     1.616
+    ],
+    [
+     "2017-07",
+     1.6879
+    ],
+    [
+     "2017-08",
+     1.7107
+    ],
+    [
+     "2017-09",
+     1.7425
+    ],
+    [
+     "2017-10",
+     1.7765
+    ],
+    [
+     "2017-11",
+     1.7857
+    ],
+    [
+     "2017-12",
+     1.832
+    ],
+    [
+     "2018-01",
+     1.9597
+    ],
+    [
+     "2018-02",
+     1.8587
+    ],
+    [
+     "2018-03",
+     1.8342
+    ],
+    [
+     "2018-04",
+     1.8348
+    ],
+    [
+     "2018-05",
+     1.8116
+    ],
+    [
+     "2018-06",
+     1.7712
+    ],
+    [
+     "2018-07",
+     1.8324
+    ],
+    [
+     "2018-08",
+     1.7967
+    ],
+    [
+     "2018-09",
+     1.809
+    ],
+    [
+     "2018-10",
+     1.7109
+    ],
+    [
+     "2018-11",
+     1.7326
+    ],
+    [
+     "2018-12",
+     1.6295
+    ],
+    [
+     "2019-01",
+     1.7866
+    ],
+    [
+     "2019-02",
+     1.8088
+    ],
+    [
+     "2019-03",
+     1.8178
+    ],
+    [
+     "2019-04",
+     1.8697
+    ],
+    [
+     "2019-05",
+     1.772
+    ],
+    [
+     "2019-06",
+     1.8812
+    ],
+    [
+     "2019-07",
+     1.8633
+    ],
+    [
+     "2019-08",
+     1.8064
+    ],
+    [
+     "2019-09",
+     1.8529
+    ],
+    [
+     "2019-10",
+     1.9159
+    ],
+    [
+     "2019-11",
+     1.936
+    ],
+    [
+     "2019-12",
+     2.0277
+    ],
+    [
+     "2020-01",
+     1.9623
+    ],
+    [
+     "2020-02",
+     1.8222
+    ],
+    [
+     "2020-03",
+     1.5155
+    ],
+    [
+     "2020-04",
+     1.6444
+    ],
+    [
+     "2020-05",
+     1.7341
+    ],
+    [
+     "2020-06",
+     1.8121
+    ],
+    [
+     "2020-07",
+     1.9061
+    ],
+    [
+     "2020-08",
+     1.9898
+    ],
+    [
+     "2020-09",
+     1.9163
+    ],
+    [
+     "2020-10",
+     1.8761
+    ],
+    [
+     "2020-11",
+     2.1271
+    ],
+    [
+     "2020-12",
+     2.2405
+    ],
+    [
+     "2021-01",
+     2.2349
+    ],
+    [
+     "2021-02",
+     2.2621
+    ],
+    [
+     "2021-03",
+     2.3097
+    ],
+    [
+     "2021-04",
+     2.3856
+    ],
+    [
+     "2021-05",
+     2.4552
+    ],
+    [
+     "2021-06",
+     2.4781
+    ],
+    [
+     "2021-07",
+     2.4215
+    ],
+    [
+     "2021-08",
+     2.4503
+    ],
+    [
+     "2021-09",
+     2.3443
+    ],
+    [
+     "2021-10",
+     2.413
+    ],
+    [
+     "2021-11",
+     2.3287
+    ],
+    [
+     "2021-12",
+     2.3993
+    ],
+    [
+     "2022-01",
+     2.3716
+    ],
+    [
+     "2022-02",
+     2.3176
+    ],
+    [
+     "2022-03",
+     2.373
+    ],
+    [
+     "2022-04",
+     2.1831
+    ],
+    [
+     "2022-05",
+     2.2319
+    ],
+    [
+     "2022-06",
+     2.0405
+    ],
+    [
+     "2022-07",
+     2.1221
+    ],
+    [
+     "2022-08",
+     2.0534
+    ],
+    [
+     "2022-09",
+     1.8578
+    ],
+    [
+     "2022-10",
+     1.9185
+    ],
+    [
+     "2022-11",
+     2.1433
+    ],
+    [
+     "2022-12",
+     2.0685
+    ],
+    [
+     "2023-01",
+     2.2683
+    ],
+    [
+     "2023-02",
+     2.146
+    ],
+    [
+     "2023-03",
+     2.2162
+    ],
+    [
+     "2023-04",
+     2.2457
+    ],
+    [
+     "2023-05",
+     2.1964
+    ],
+    [
+     "2023-06",
+     2.3338
+    ],
+    [
+     "2023-07",
+     2.4375
+    ],
+    [
+     "2023-08",
+     2.3187
+    ],
+    [
+     "2023-09",
+     2.243
+    ],
+    [
+     "2023-10",
+     2.1706
+    ],
+    [
+     "2023-11",
+     2.3529
+    ],
+    [
+     "2023-12",
+     2.4654
+    ],
+    [
+     "2024-01",
+     2.4133
+    ],
+    [
+     "2024-02",
+     2.5006
+    ],
+    [
+     "2024-03",
+     2.5681
+    ],
+    [
+     "2024-04",
+     2.5054
+    ],
+    [
+     "2024-05",
+     2.5926
+    ],
+    [
+     "2024-06",
+     2.593
+    ],
+    [
+     "2024-07",
+     2.6396
+    ],
+    [
+     "2024-08",
+     2.7257
+    ],
+    [
+     "2024-09",
+     2.8317
+    ],
+    [
+     "2024-10",
+     2.7379
+    ],
+    [
+     "2024-11",
+     2.7657
+    ],
+    [
+     "2024-12",
+     2.6835
+    ],
+    [
+     "2025-01",
+     2.8053
+    ],
+    [
+     "2025-02",
+     2.8296
+    ],
+    [
+     "2025-03",
+     2.8223
+    ],
+    [
+     "2025-04",
+     2.8848
+    ],
+    [
+     "2025-05",
+     3.0271
+    ],
+    [
+     "2025-06",
+     3.1668
+    ],
+    [
+     "2025-07",
+     3.1472
+    ],
+    [
+     "2025-08",
+     3.2818
+    ],
+    [
+     "2025-09",
+     3.3911
+    ],
+    [
+     "2025-10",
+     3.4285
+    ],
+    [
+     "2025-11",
+     3.4477
+    ],
+    [
+     "2025-12",
+     3.491
+    ],
+    [
+     "2026-01",
+     3.6639
+    ],
+    [
+     "2026-02",
+     3.782
+    ],
+    [
+     "2026-03",
+     3.5467
+    ],
+    [
+     "2026-04",
+     3.8063
+    ],
+    [
+     "2026-05",
+     3.8598
+    ],
+    [
+     "2026-06",
+     3.7877
+    ],
+    [
+     "2026-07",
+     3.8745
+    ],
+    [
+     "2026-08",
+     3.9501
+    ],
+    [
+     "2026-09",
+     3.8818
+    ],
+    [
+     "2026-10",
+     3.7953
+    ],
+    [
+     "2026-11",
+     3.6812
+    ],
+    [
+     "2026-12",
+     3.6487
+    ]
+   ]
+  },
+  {
+   "id": "BT-020",
+   "ok": true,
+   "fonte_dados": "yfinance+stooq",
+   "periodo_testado": [
+    "2014-09-17",
+    "2026-12-31"
+   ],
+   "n_trades": 76,
+   "exposicao_media_pct": 32.5,
+   "metricas": {
+    "estrategia": {
+     "dias": 4489,
+     "retorno_total_pct": 6822.38,
+     "cagr_pct": 26.85,
+     "vol_anual_pct": 35.24,
+     "sharpe": 0.85,
+     "max_drawdown_pct": -77.02
+    },
+    "benchmark_buy_hold": {
+     "dias": 4489,
+     "retorno_total_pct": 11060.46,
+     "cagr_pct": 30.3,
+     "vol_anual_pct": 54.83,
+     "sharpe": 0.76,
+     "max_drawdown_pct": -83.4
+    },
+    "estrategia_oos": {
+     "dias": 2557,
+     "retorno_total_pct": 402.44,
+     "cagr_pct": 17.24,
+     "vol_anual_pct": 30.01,
+     "sharpe": 0.69,
+     "max_drawdown_pct": -51.67
+    },
+    "benchmark_oos": {
+     "dias": 2557,
+     "retorno_total_pct": 609.53,
+     "cagr_pct": 21.3,
+     "vol_anual_pct": 49.47,
+     "sharpe": 0.64,
+     "max_drawdown_pct": -76.63
+    }
+   },
+   "excesso_cagr_total_pp": -3.45,
+   "excesso_cagr_oos_pp": -4.06,
+   "veredito_bruto": "nao_supera_oos",
+   "avisos": [],
+   "curva_mensal_estrategia": [
+    [
+     "2014-09",
+     1.0
+    ],
+    [
+     "2014-10",
+     1.0
+    ],
+    [
+     "2014-11",
+     1.0
+    ],
+    [
+     "2014-12",
+     1.0
+    ],
+    [
+     "2015-01",
+     1.0
+    ],
+    [
+     "2015-02",
+     1.0
+    ],
+    [
+     "2015-03",
+     1.0
+    ],
+    [
+     "2015-04",
+     1.0
+    ],
+    [
+     "2015-05",
+     1.0
+    ],
+    [
+     "2015-06",
+     1.0
+    ],
+    [
+     "2015-07",
+     1.0
+    ],
+    [
+     "2015-08",
+     0.9645
+    ],
+    [
+     "2015-09",
+     0.9389
+    ],
+    [
+     "2015-10",
+     1.0986
+    ],
+    [
+     "2015-11",
+     1.0986
+    ],
+    [
+     "2015-12",
+     1.091
+    ],
+    [
+     "2016-01",
+     1.091
+    ],
+    [
+     "2016-02",
+     1.2706
+    ],
+    [
+     "2016-03",
+     1.2872
+    ],
+    [
+     "2016-04",
+     1.3848
+    ],
+    [
+     "2016-05",
+     1.6414
+    ],
+    [
+     "2016-06",
+     2.0798
+    ],
+    [
+     "2016-07",
+     1.9802
+    ],
+    [
+     "2016-08",
+     1.8242
+    ],
+    [
+     "2016-09",
+     1.9328
+    ],
+    [
+     "2016-10",
+     1.9397
+    ],
+    [
+     "2016-11",
+     1.9397
+    ],
+    [
+     "2016-12",
+     1.9397
+    ],
+    [
+     "2017-01",
+     1.9397
+    ],
+    [
+     "2017-02",
+     1.9397
+    ],
+    [
+     "2017-03",
+     1.9397
+    ],
+    [
+     "2017-04",
+     2.087
+    ],
+    [
+     "2017-05",
+     3.3974
+    ],
+    [
+     "2017-06",
+     3.6863
+    ],
+    [
+     "2017-07",
+     4.2725
+    ],
+    [
+     "2017-08",
+     6.9888
+    ],
+    [
+     "2017-09",
+     6.4469
+    ],
+    [
+     "2017-10",
+     9.6114
+    ],
+    [
+     "2017-11",
+     15.2061
+    ],
+    [
+     "2017-12",
+     21.035
+    ],
+    [
+     "2018-01",
+     15.1875
+    ],
+    [
+     "2018-02",
+     15.4502
+    ],
+    [
+     "2018-03",
+     10.362
+    ],
+    [
+     "2018-04",
+     13.7776
+    ],
+    [
+     "2018-05",
+     13.7776
+    ],
+    [
+     "2018-06",
+     13.7776
+    ],
+    [
+     "2018-07",
+     13.7776
+    ],
+    [
+     "2018-08",
+     13.7776
+    ],
+    [
+     "2018-09",
+     13.7776
+    ],
+    [
+     "2018-10",
+     13.7776
+    ],
+    [
+     "2018-11",
+     13.7776
+    ],
+    [
+     "2018-12",
+     13.7776
+    ],
+    [
+     "2019-01",
+     13.7776
+    ],
+    [
+     "2019-02",
+     13.7776
+    ],
+    [
+     "2019-03",
+     13.7776
+    ],
+    [
+     "2019-04",
+     13.7776
+    ],
+    [
+     "2019-05",
+     13.7776
+    ],
+    [
+     "2019-06",
+     13.7776
+    ],
+    [
+     "2019-07",
+     13.7776
+    ],
+    [
+     "2019-08",
+     13.7776
+    ],
+    [
+     "2019-09",
+     13.7776
+    ],
+    [
+     "2019-10",
+     13.7776
+    ],
+    [
+     "2019-11",
+     13.7776
+    ],
+    [
+     "2019-12",
+     13.7776
+    ],
+    [
+     "2020-01",
+     13.7776
+    ],
+    [
+     "2020-02",
+     13.7776
+    ],
+    [
+     "2020-03",
+     7.4921
+    ],
+    [
+     "2020-04",
+     7.4921
+    ],
+    [
+     "2020-05",
+     7.4921
+    ],
+    [
+     "2020-06",
+     6.7265
+    ],
+    [
+     "2020-07",
+     8.3352
+    ],
+    [
+     "2020-08",
+     8.5982
+    ],
+    [
+     "2020-09",
+     7.9384
+    ],
+    [
+     "2020-10",
+     10.1442
+    ],
+    [
+     "2020-11",
+     14.4465
+    ],
+    [
+     "2020-12",
+     21.3481
+    ],
+    [
+     "2021-01",
+     24.3754
+    ],
+    [
+     "2021-02",
+     33.2258
+    ],
+    [
+     "2021-03",
+     42.4672
+    ],
+    [
+     "2021-04",
+     41.4848
+    ],
+    [
+     "2021-05",
+     26.818
+    ],
+    [
+     "2021-06",
+     25.7541
+    ],
+    [
+     "2021-07",
+     25.7541
+    ],
+    [
+     "2021-08",
+     25.7541
+    ],
+    [
+     "2021-09",
+     25.7541
+    ],
+    [
+     "2021-10",
+     25.7541
+    ],
+    [
+     "2021-11",
+     25.7541
+    ],
+    [
+     "2021-12",
+     25.7541
+    ],
+    [
+     "2022-01",
+     25.7541
+    ],
+    [
+     "2022-02",
+     25.7541
+    ],
+    [
+     "2022-03",
+     25.7541
+    ],
+    [
+     "2022-04",
+     25.7541
+    ],
+    [
+     "2022-05",
+     25.7541
+    ],
+    [
+     "2022-06",
+     25.7541
+    ],
+    [
+     "2022-07",
+     25.7541
+    ],
+    [
+     "2022-08",
+     25.7541
+    ],
+    [
+     "2022-09",
+     25.7541
+    ],
+    [
+     "2022-10",
+     25.7541
+    ],
+    [
+     "2022-11",
+     25.7541
+    ],
+    [
+     "2022-12",
+     23.9431
+    ],
+    [
+     "2023-01",
+     33.1869
+    ],
+    [
+     "2023-02",
+     32.6742
+    ],
+    [
+     "2023-03",
+     45.1966
+    ],
+    [
+     "2023-04",
+     46.4509
+    ],
+    [
+     "2023-05",
+     41.7527
+    ],
+    [
+     "2023-06",
+     49.4792
+    ],
+    [
+     "2023-07",
+     48.5819
+    ],
+    [
+     "2023-08",
+     49.2733
+    ],
+    [
+     "2023-09",
+     49.2733
+    ],
+    [
+     "2023-10",
+     49.2733
+    ],
+    [
+     "2023-11",
+     49.2733
+    ],
+    [
+     "2023-12",
+     48.2513
+    ],
+    [
+     "2024-01",
+     48.2513
+    ],
+    [
+     "2024-02",
+     48.2513
+    ],
+    [
+     "2024-03",
+     48.2513
+    ],
+    [
+     "2024-04",
+     48.2513
+    ],
+    [
+     "2024-05",
+     48.2513
+    ],
+    [
+     "2024-06",
+     48.2513
+    ],
+    [
+     "2024-07",
+     48.2513
+    ],
+    [
+     "2024-08",
+     48.2436
+    ],
+    [
+     "2024-09",
+     51.5438
+    ],
+    [
+     "2024-10",
+     49.2996
+    ],
+    [
+     "2024-11",
+     49.2996
+    ],
+    [
+     "2024-12",
+     49.2996
+    ],
+    [
+     "2025-01",
+     49.2996
+    ],
+    [
+     "2025-02",
+     49.2996
+    ],
+    [
+     "2025-03",
+     49.2996
+    ],
+    [
+     "2025-04",
+     58.6743
+    ],
+    [
+     "2025-05",
+     65.1708
+    ],
+    [
+     "2025-06",
+     66.7261
+    ],
+    [
+     "2025-07",
+     72.0966
+    ],
+    [
+     "2025-08",
+     67.4121
+    ],
+    [
+     "2025-09",
+     71.0365
+    ],
+    [
+     "2025-10",
+     73.4633
+    ],
+    [
+     "2025-11",
+     73.4633
+    ],
+    [
+     "2025-12",
+     73.4633
+    ],
+    [
+     "2026-01",
+     69.2238
+    ],
+    [
+     "2026-02",
+     69.2238
+    ],
+    [
+     "2026-03",
+     69.2238
+    ],
+    [
+     "2026-04",
+     69.2238
+    ],
+    [
+     "2026-05",
+     69.2238
+    ],
+    [
+     "2026-06",
+     69.2238
+    ],
+    [
+     "2026-07",
+     69.2238
+    ],
+    [
+     "2026-08",
+     69.2238
+    ],
+    [
+     "2026-09",
+     69.2238
+    ],
+    [
+     "2026-10",
+     69.2238
+    ],
+    [
+     "2026-11",
+     69.2238
+    ],
+    [
+     "2026-12",
+     69.2238
+    ]
+   ],
+   "curva_mensal_benchmark": [
+    [
+     "2014-09",
+     0.8461
+    ],
+    [
+     "2014-10",
+     0.7398
+    ],
+    [
+     "2014-11",
+     0.8266
+    ],
+    [
+     "2014-12",
+     0.7001
+    ],
+    [
+     "2015-01",
+     0.4755
+    ],
+    [
+     "2015-02",
+     0.556
+    ],
+    [
+     "2015-03",
+     0.534
+    ],
+    [
+     "2015-04",
+     0.5164
+    ],
+    [
+     "2015-05",
+     0.5033
+    ],
+    [
+     "2015-06",
+     0.5752
+    ],
+    [
+     "2015-07",
+     0.6224
+    ],
+    [
+     "2015-08",
+     0.503
+    ],
+    [
+     "2015-09",
+     0.5162
+    ],
+    [
+     "2015-10",
+     0.687
+    ],
+    [
+     "2015-11",
+     0.825
+    ],
+    [
+     "2015-12",
+     0.9415
+    ],
+    [
+     "2016-01",
+     0.8063
+    ],
+    [
+     "2016-02",
+     0.9571
+    ],
+    [
+     "2016-03",
+     0.9112
+    ],
+    [
+     "2016-04",
+     0.9803
+    ],
+    [
+     "2016-05",
+     1.1619
+    ],
+    [
+     "2016-06",
+     1.4723
+    ],
+    [
+     "2016-07",
+     1.3659
+    ],
+    [
+     "2016-08",
+     1.2583
+    ],
+    [
+     "2016-09",
+     1.3332
+    ],
+    [
+     "2016-10",
+     1.5327
+    ],
+    [
+     "2016-11",
+     1.6305
+    ],
+    [
+     "2016-12",
+     2.1073
+    ],
+    [
+     "2017-01",
+     2.1219
+    ],
+    [
+     "2017-02",
+     2.5801
+    ],
+    [
+     "2017-03",
+     2.3436
+    ],
+    [
+     "2017-04",
+     2.9473
+    ],
+    [
+     "2017-05",
+     4.9994
+    ],
+    [
+     "2017-06",
+     5.4246
+    ],
+    [
+     "2017-07",
+     6.2872
+    ],
+    [
+     "2017-08",
+     10.2844
+    ],
+    [
+     "2017-09",
+     9.487
+    ],
+    [
+     "2017-10",
+     14.1437
+    ],
+    [
+     "2017-11",
+     22.3766
+    ],
+    [
+     "2017-12",
+     30.9542
+    ],
+    [
+     "2018-01",
+     22.3493
+    ],
+    [
+     "2018-02",
+     22.7359
+    ],
+    [
+     "2018-03",
+     15.2482
+    ],
+    [
+     "2018-04",
+     20.2053
+    ],
+    [
+     "2018-05",
+     16.3866
+    ],
+    [
+     "2018-06",
+     14.0029
+    ],
+    [
+     "2018-07",
+     17.0126
+    ],
+    [
+     "2018-08",
+     15.3883
+    ],
+    [
+     "2018-09",
+     14.4874
+    ],
+    [
+     "2018-10",
+     13.814
+    ],
+    [
+     "2018-11",
+     8.7841
+    ],
+    [
+     "2018-12",
+     8.1837
+    ],
+    [
+     "2019-01",
+     7.5608
+    ],
+    [
+     "2019-02",
+     8.4288
+    ],
+    [
+     "2019-03",
+     8.9768
+    ],
+    [
+     "2019-04",
+     11.6998
+    ],
+    [
+     "2019-05",
+     18.7489
+    ],
+    [
+     "2019-06",
+     23.6526
+    ],
+    [
+     "2019-07",
+     22.0531
+    ],
+    [
+     "2019-08",
+     21.0583
+    ],
+    [
+     "2019-09",
+     18.1353
+    ],
+    [
+     "2019-10",
+     20.1157
+    ],
+    [
+     "2019-11",
+     16.5516
+    ],
+    [
+     "2019-12",
+     15.7294
+    ],
+    [
+     "2020-01",
+     20.4457
+    ],
+    [
+     "2020-02",
+     18.8036
+    ],
+    [
+     "2020-03",
+     14.0786
+    ],
+    [
+     "2020-04",
+     18.9327
+    ],
+    [
+     "2020-05",
+     20.6874
+    ],
+    [
+     "2020-06",
+     19.981
+    ],
+    [
+     "2020-07",
+     24.7597
+    ],
+    [
+     "2020-08",
+     25.5411
+    ],
+    [
+     "2020-09",
+     23.5812
+    ],
+    [
+     "2020-10",
+     30.1333
+    ],
+    [
+     "2020-11",
+     42.9136
+    ],
+    [
+     "2020-12",
+     63.4147
+    ],
+    [
+     "2021-01",
+     72.4074
+    ],
+    [
+     "2021-02",
+     98.6976
+    ],
+    [
+     "2021-03",
+     128.8311
+    ],
+    [
+     "2021-04",
+     126.2757
+    ],
+    [
+     "2021-05",
+     81.6315
+    ],
+    [
+     "2021-06",
+     76.6198
+    ],
+    [
+     "2021-07",
+     91.0192
+    ],
+    [
+     "2021-08",
+     103.134
+    ],
+    [
+     "2021-09",
+     95.7525
+    ],
+    [
+     "2021-10",
+     134.0792
+    ],
+    [
+     "2021-11",
+     124.6472
+    ],
+    [
+     "2021-12",
+     101.253
+    ],
+    [
+     "2022-01",
+     84.1466
+    ],
+    [
+     "2022-02",
+     94.4457
+    ],
+    [
+     "2022-03",
+     99.5742
+    ],
+    [
+     "2022-04",
+     82.4668
+    ],
+    [
+     "2022-05",
+     69.5166
+    ],
+    [
+     "2022-06",
+     43.261
+    ],
+    [
+     "2022-07",
+     51.0281
+    ],
+    [
+     "2022-08",
+     43.8405
+    ],
+    [
+     "2022-09",
+     42.4893
+    ],
+    [
+     "2022-10",
+     44.8158
+    ],
+    [
+     "2022-11",
+     37.5405
+    ],
+    [
+     "2022-12",
+     36.1825
+    ],
+    [
+     "2023-01",
+     50.596
+    ],
+    [
+     "2023-02",
+     50.6137
+    ],
+    [
+     "2023-03",
+     62.2706
+    ],
+    [
+     "2023-04",
+     63.9988
+    ],
+    [
+     "2023-05",
+     59.5181
+    ],
+    [
+     "2023-06",
+     66.6411
+    ],
+    [
+     "2023-07",
+     63.9141
+    ],
+    [
+     "2023-08",
+     56.7014
+    ],
+    [
+     "2023-09",
+     58.9677
+    ],
+    [
+     "2023-10",
+     75.8041
+    ],
+    [
+     "2023-11",
+     82.4621
+    ],
+    [
+     "2023-12",
+     92.4165
+    ],
+    [
+     "2024-01",
+     93.1105
+    ],
+    [
+     "2024-02",
+     133.8155
+    ],
+    [
+     "2024-03",
+     155.9771
+    ],
+    [
+     "2024-04",
+     132.5877
+    ],
+    [
+     "2024-05",
+     147.5758
+    ],
+    [
+     "2024-06",
+     137.0515
+    ],
+    [
+     "2024-07",
+     141.2955
+    ],
+    [
+     "2024-08",
+     128.9427
+    ],
+    [
+     "2024-09",
+     138.4754
+    ],
+    [
+     "2024-10",
+     153.5315
+    ],
+    [
+     "2024-11",
+     210.8941
+    ],
+    [
+     "2024-12",
+     204.291
+    ],
+    [
+     "2025-01",
+     223.9174
+    ],
+    [
+     "2025-02",
+     184.4888
+    ],
+    [
+     "2025-03",
+     180.5003
+    ],
+    [
+     "2025-04",
+     205.9924
+    ],
+    [
+     "2025-05",
+     228.8002
+    ],
+    [
+     "2025-06",
+     234.2606
+    ],
+    [
+     "2025-07",
+     253.1152
+    ],
+    [
+     "2025-08",
+     236.6688
+    ],
+    [
+     "2025-09",
+     249.3934
+    ],
+    [
+     "2025-10",
+     239.5539
+    ],
+    [
+     "2025-11",
+     197.6549
+    ],
+    [
+     "2025-12",
+     191.3455
+    ],
+    [
+     "2026-01",
+     171.9118
+    ],
+    [
+     "2026-02",
+     146.4922
+    ],
+    [
+     "2026-03",
+     149.198
+    ],
+    [
+     "2026-04",
+     166.8459
+    ],
+    [
+     "2026-05",
+     160.8883
+    ],
+    [
+     "2026-06",
+     128.044
+    ],
+    [
+     "2026-07",
+     137.3476
+    ],
+    [
+     "2026-08",
+     171.7533
+    ],
+    [
+     "2026-09",
+     182.6977
+    ],
+    [
+     "2026-10",
+     169.3177
+    ],
+    [
+     "2026-11",
+     130.1798
+    ],
+    [
+     "2026-12",
+     111.6046
     ]
    ]
   }
