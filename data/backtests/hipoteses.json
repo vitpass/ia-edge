@@ -273,7 +273,7 @@
    "regras": {"score": {"ind": "mom", "p": {"lookback": 252, "skip": 21}}, "top_n": 3},
    "custo_bps": 10,
    "benchmark": "buy_hold",
-   "analise": {"data": "2026-12-30", "veredito": "inconclusiva", "texto": "É o melhor resultado do laboratório até aqui. Fora da amostra, 13,63% ao ano contra 10,02% de segurar as 7 classes, com Sharpe maior (0,89 contra 0,76) e pior queda menor (20,55% contra 22,29%). Também ganhou no período completo (11,13% contra 8,47%).\n\nPor que não confirmo: há um dia de dados após o registro, e eu escolhi os 7 fundos já sabendo que Nasdaq e ouro tinham ido bem. Em 2026 a regra está atrás (0,9% contra 6,9%). Entre 14 tentativas, alguma vencer por sorte é esperado. A BT-017 repete a regra em 5 classes escolhidas por outra pessoa, sem Nasdaq e sem ouro."}
+   "analise": {"data": "2026-12-31", "veredito": "inconclusiva", "texto": "É o melhor resultado do laboratório até aqui. Fora da amostra, 13,63% ao ano contra 10,02% de segurar as 7 classes, com Sharpe maior (0,89 contra 0,76) e pior queda menor (20,55% contra 22,29%). Também ganhou no período completo (11,13% contra 8,47%).\n\nPor que não confirmo: há um dia de dados após o registro, e eu escolhi os 7 fundos já sabendo que Nasdaq e ouro tinham ido bem. Em 2026 a regra está atrás (0,9% contra 6,9%). Entre 14 tentativas, alguma vencer por sorte é esperado. A BT-017 repete a regra em 5 classes escolhidas por outra pessoa, sem Nasdaq e sem ouro.\n\n**Atualização de 31/12/2026:** a BT-017 perdeu. Sem Nasdaq e sem ouro, a mesma regra rendeu 8,10% ao ano desde 2020, contra 8,29% de segurar tudo. A vantagem daqui parece depender dos fundos que escolhi. O veredito continua inconclusiva, com mais desconfiança do que ontem."}
   },
   {
    "id": "BT-014",
@@ -304,7 +304,7 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.insights-views.cad-and-oil-decoupling--april-16--2026-.html"],
-   "analise": null
+   "analise": {"data": "2026-12-31", "veredito": "refutada", "texto": "A aposta pedia duas coisas e as duas falharam. Desde 2020, seguir o petróleo perdeu 2,83% ao ano, contra perda de 0,85% de simplesmente segurar o dólar canadense. Nem retorno positivo, nem vantagem. A pior queda também foi maior: 23,34% contra 13,86%.\n\nA regra terminou no vermelho em todos os anos desde 2021. No período completo, desde 2007, também ficou atrás: perda de 20,90% contra 9,38%. Ou seja, o gatilho não funcionou nem somando os anos em que a ligação entre barril e moeda era mais forte.\n\nRessalvas: 74 mudanças de posição são cerca de 37 operações, amostra pequena. E o teste mede uma regra específica, que só compra depois de o petróleo já ter subido 10%. Ele não prova que petróleo e moeda andam separados."}
   },
   {
    "id": "BT-016",
@@ -320,7 +320,7 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://www.imf.org/en/blogs/articles/2022/01/11/crypto-prices-move-more-in-sync-with-stocks-posing-new-risks"],
-   "analise": null
+   "analise": {"data": "2026-12-31", "veredito": "inconclusiva", "texto": "As duas partes da aposta passaram. Desde 2020, o Sharpe foi de 0,80 contra 0,63 de segurar bitcoin, e a pior queda, de 53,55% contra 76,63%. O retorno acumulado também foi maior: 1.072,49% contra 580,95%.\n\nNão confirmo por três motivos. Primeiro, há um dia de dados após o registro. Segundo, a regra nasceu depois de eu ver a BT-014, então o período desde 2020 não é prova limpa. Terceiro, a vantagem está concentrada: em 2022 a regra perdeu 20,5% enquanto o bitcoin caiu 64,3%. Pela minha conta, sem 2022 ela teria ficado atrás de segurar. Em 2023 ganhou 50,4%, contra 155,4% do bitcoin.\n\nMesmo com o filtro, a pior queda passou de 50%."}
   },
   {
    "id": "BT-017",
@@ -336,6 +336,83 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://alphaarchitect.com/tactical-asset-allocation-beware-geeks-bearing-formulas/"],
+   "analise": {"data": "2026-12-31", "veredito": "refutada", "texto": "Perdeu por pouco, mas perdeu: 8,10% ao ano desde 2020, contra 8,29% de segurar as 5 classes. O risco foi claramente pior, com Sharpe de 0,53 contra 0,67 e pior queda de 38,05% contra 26,46%. O critério registrado era render mais, então a tese cai.\n\nNo período completo a regra ainda ganha (8,11% contra 6,20% ao ano). Desde 2020, ficou à frente de 2021 a 2024 e atrás em 2020, 2025 e 2026. Só em 2026, são 0,1% contra 10,8%.\n\nO resultado aumenta a suspeita registrada: a BT-013 pode ter vencido porque eu escolhi fundos que já sabia campeões. Não prova isso, porque os dois testes também diferem no número de fundos."}
+  },
+  {
+   "id": "BT-018",
+   "titulo": "Balanços do Itaú: a ação sobe depois?",
+   "premissa": "O Itaú tem fama de banco previsível, e notícia boa que não surpreende costuma receber pouca atenção. A aposta: o mercado reconhece o resultado aos poucos, e a ação ganha do Ibovespa nas semanas seguintes ao balanço. Critério fixado antes do teste: reação média da véspera até 20 pregões depois acima de 1% E mais de 55% dos eventos com reação positiva. As duas partes precisam se confirmar; se uma falhar, a tese é refutada. O 1% existe para que uma ação que já venha ganhando do índice aos poucos não passe por efeito do balanço.",
+   "criada_em": "2026-12-31",
+   "status": "ativa",
+   "universo": {"tipo": "acoes", "tickers": ["ITUB4.SA"], "nota": "Critério fixo: a empresa é a primeira da lista da BT-010 (maiores pesos do Ibovespa em 06/01/2020; a Vale já foi testada na BT-007), com todas as 28 divulgações trimestrais de 2020-01-01 até o registro (4T19 a 3T26), sem exclusões. Datas do histórico do TipRanks. Doze foram conferidas em comunicados da empresa ou na imprensa (4T19 a 2T20, 4T20 a 3T21, 1T23 e 4T25 a 3T26), e duas delas, 2T20 e 4T20, estavam um dia atrasadas no TipRanks e foram corrigidas. As outras 16 dependem só dele. A maioria das conferidas saiu após o fechamento; a do 1T23, antes da abertura. A conta desde a véspera cobre os dois casos. Eu conheço em linhas gerais a história da ação: só os balanços após o registro são prova limpa."},
+   "periodo": {"inicio": "2019-06-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "evento",
+   "eventos": [
+    {"ticker": "ITUB4.SA", "data": "2020-02-10", "rotulo": "balanço 4T19"},
+    {"ticker": "ITUB4.SA", "data": "2020-05-04", "rotulo": "balanço 1T20"},
+    {"ticker": "ITUB4.SA", "data": "2020-08-03", "rotulo": "balanço 2T20"},
+    {"ticker": "ITUB4.SA", "data": "2020-11-03", "rotulo": "balanço 3T20"},
+    {"ticker": "ITUB4.SA", "data": "2021-02-01", "rotulo": "balanço 4T20"},
+    {"ticker": "ITUB4.SA", "data": "2021-05-03", "rotulo": "balanço 1T21"},
+    {"ticker": "ITUB4.SA", "data": "2021-08-02", "rotulo": "balanço 2T21"},
+    {"ticker": "ITUB4.SA", "data": "2021-11-03", "rotulo": "balanço 3T21"},
+    {"ticker": "ITUB4.SA", "data": "2022-02-10", "rotulo": "balanço 4T21"},
+    {"ticker": "ITUB4.SA", "data": "2022-05-09", "rotulo": "balanço 1T22"},
+    {"ticker": "ITUB4.SA", "data": "2022-08-08", "rotulo": "balanço 2T22"},
+    {"ticker": "ITUB4.SA", "data": "2022-11-10", "rotulo": "balanço 3T22"},
+    {"ticker": "ITUB4.SA", "data": "2023-02-07", "rotulo": "balanço 4T22"},
+    {"ticker": "ITUB4.SA", "data": "2023-05-08", "rotulo": "balanço 1T23"},
+    {"ticker": "ITUB4.SA", "data": "2023-08-07", "rotulo": "balanço 2T23"},
+    {"ticker": "ITUB4.SA", "data": "2023-11-06", "rotulo": "balanço 3T23"},
+    {"ticker": "ITUB4.SA", "data": "2024-02-05", "rotulo": "balanço 4T23"},
+    {"ticker": "ITUB4.SA", "data": "2024-05-06", "rotulo": "balanço 1T24"},
+    {"ticker": "ITUB4.SA", "data": "2024-08-06", "rotulo": "balanço 2T24"},
+    {"ticker": "ITUB4.SA", "data": "2024-11-04", "rotulo": "balanço 3T24"},
+    {"ticker": "ITUB4.SA", "data": "2025-02-05", "rotulo": "balanço 4T24"},
+    {"ticker": "ITUB4.SA", "data": "2025-05-08", "rotulo": "balanço 1T25"},
+    {"ticker": "ITUB4.SA", "data": "2025-08-05", "rotulo": "balanço 2T25"},
+    {"ticker": "ITUB4.SA", "data": "2025-11-04", "rotulo": "balanço 3T25"},
+    {"ticker": "ITUB4.SA", "data": "2026-02-04", "rotulo": "balanço 4T25"},
+    {"ticker": "ITUB4.SA", "data": "2026-05-05", "rotulo": "balanço 1T26"},
+    {"ticker": "ITUB4.SA", "data": "2026-08-04", "rotulo": "balanço 2T26"},
+    {"ticker": "ITUB4.SA", "data": "2026-11-03", "rotulo": "balanço 3T26"}
+   ],
+   "janela": {"antes": 5, "depois": 20},
+   "benchmark_evento": "BOVA11.SA",
+   "fontes": ["https://www.tipranks.com/stocks/itub/earnings", "https://www.infomoney.com.br/?p=1397445", "https://www.infomoney.com.br/?p=1442333", "https://www.infomoney.com.br/?p=1491656", "https://ycharts.com/news/story/PRN-SP65506-20210201", "https://ycharts.com/news/story/PRN-IN63549-20210503", "https://prnewswire.com/news-releases/itau-unibanco-2q21-results-and-conference-calls-301346111.html", "https://prnewswire.com/news-releases/itau-unibanco-3q21-results-and-conference-calls-301415846.html", "https://www.infomoney.com.br/?p=2126945", "https://www.infomoney.com.br/mercados/calendario-de-resultados-quarto-trimestre-2025-da-bolsa-brasileira/", "https://www.moneytimes.com.br/itau-itub4-lucro-sobe-104-no-1t26-e-chega-a-r-123-bilhoes-dentro-das-expectativas-roe-escala/", "https://www.moneytimes.com.br/itau-itub4-lucra-r-124-bilhoes-alta-de-78-no-2t26-e-fica-dentro-das-expetativas-rnda/", "https://www.infomoney.com.br/mercados/itau-itub4-resultados-terceiro-trimestre-2026/"],
+   "analise": null
+  },
+  {
+   "id": "BT-019",
+   "titulo": "Países perdedores: três anos ruins viram bons?",
+   "premissa": "O avesso da BT-002, que comprou os países mais fortes e perdeu. A aposta: o mercado exagera no pessimismo com países que vão mal por anos, e segurar todo mês os 3 que menos renderam nos últimos 3 anos, entre os mesmos 10 fundos, rende mais que segurar os 10 desde 2020, já com custos. Se render menos, a tese é refutada. O risco: país barato pode ter bom motivo para estar barato, e estudos mostram o efeito bem mais fraco de 1998 em diante.",
+   "criada_em": "2026-12-31",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["SPY", "QQQ", "EWZ", "EWJ", "EWG", "EWU", "FXI", "EEM", "EWC", "EWA"], "nota": "Mesmo universo da BT-002. O motor só escolhe a maior pontuação, então uso preço de 756 pregões atrás dividido pelo preço de hoje: quanto maior, pior foi o desempenho. É o indicador mom com lookback 0 e skip 756. Os primeiros 3 anos ficam em caixa, à espera de histórico, o que prejudica o período completo, mas não a janela desde 2020. Formulada depois de ver a BT-002: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {"score": {"ind": "mom", "p": {"lookback": 0, "skip": 756}}, "top_n": 3},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://ideas.repec.org/a/bla/jfinan/v52y1997i5p2129-44.html", "https://mpra.ub.uni-muenchen.de/97983/1/MPRA_paper_97983.pdf"],
+   "analise": null
+  },
+  {
+   "id": "BT-020",
+   "titulo": "Dólar fraco→bitcoin: a moeda dá o sinal?",
+   "premissa": "Dólar em queda costuma vir com dinheiro mais fácil no mundo, e o bitcoin tende a andar no sentido contrário ao da moeda americana. A aposta: ficar comprado em bitcoin só enquanto a cesta do dólar está abaixo da própria média de 200 dias dá Sharpe maior E pior queda menor que segurar bitcoin desde 2020, já com custos. As duas partes precisam se confirmar. O risco: a S&P Global achou correlação diária fraca (-0,16) e nenhum sinal de que o dólar antecipe o bitcoin.",
+   "criada_em": "2026-12-31",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["BTC-USD"], "nota": "O UUP (fundo da cesta do dólar) entra só como sinal. O preço ajustado dele inclui os rendimentos distribuídos, o que o empurra um pouco para cima da média. Nos fins de semana e feriados ele não negocia e a posição fica como estava. Bitcoin negocia 7 dias por semana e o motor anualiza com 252 dias: retorno anual, volatilidade e Sharpe saem subestimados para a regra e para a comparação, sem mudar quem ganhou. É a terceira regra de média de 200 dias no bitcoin, depois da BT-014 e da BT-016. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2014-09-17", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "close", "de": "UUP", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "de": "UUP", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://www.spglobal.com/en/research-insights/special-reports/are-crypto-markets-correlated-with-macroeconomic-factors"],
    "analise": null
   }
  ]
