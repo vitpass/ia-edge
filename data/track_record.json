@@ -1,7 +1,7 @@
 {
   "inicio": "2026-07-19",
   "capital_inicial": 100000.0,
-  "caixa": 57579.0,
+  "caixa": 57608.0,
   "posicoes": [
     {
       "ativo": "ITUB4",
@@ -1008,6 +1008,13 @@
       "cdi_acum": 6.67,
       "ibov_acum": -3.12,
       "sp500_acum": -0.86
+    },
+    {
+      "data": "2026-12-31",
+      "patrimonio": 92132.0,
+      "cdi_acum": 6.72,
+      "ibov_acum": -3.19,
+      "sp500_acum": -1.69
     }
   ],
   "decisoes": [
@@ -1117,10 +1124,10 @@
     }
   ],
   "estatisticas": {
-    "retorno_total_pct": -7.79,
-    "vs_cdi_pct": -14.46,
-    "vs_ibov_pct": -4.67,
-    "vs_sp500_pct": -6.93,
+    "retorno_total_pct": -7.87,
+    "vs_cdi_pct": -14.59,
+    "vs_ibov_pct": -4.68,
+    "vs_sp500_pct": -6.18,
     "acertos": 0,
     "erros": 0
   }
