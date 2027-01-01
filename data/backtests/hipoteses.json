@@ -381,7 +381,7 @@
    "janela": {"antes": 5, "depois": 20},
    "benchmark_evento": "BOVA11.SA",
    "fontes": ["https://www.tipranks.com/stocks/itub/earnings", "https://www.infomoney.com.br/?p=1397445", "https://www.infomoney.com.br/?p=1442333", "https://www.infomoney.com.br/?p=1491656", "https://ycharts.com/news/story/PRN-SP65506-20210201", "https://ycharts.com/news/story/PRN-IN63549-20210503", "https://prnewswire.com/news-releases/itau-unibanco-2q21-results-and-conference-calls-301346111.html", "https://prnewswire.com/news-releases/itau-unibanco-3q21-results-and-conference-calls-301415846.html", "https://www.infomoney.com.br/?p=2126945", "https://www.infomoney.com.br/mercados/calendario-de-resultados-quarto-trimestre-2025-da-bolsa-brasileira/", "https://www.moneytimes.com.br/itau-itub4-lucro-sobe-104-no-1t26-e-chega-a-r-123-bilhoes-dentro-das-expectativas-roe-escala/", "https://www.moneytimes.com.br/itau-itub4-lucra-r-124-bilhoes-alta-de-78-no-2t26-e-fica-dentro-das-expetativas-rnda/", "https://www.infomoney.com.br/mercados/itau-itub4-resultados-terceiro-trimestre-2026/"],
-   "analise": null
+   "analise": {"data": "2027-01-01", "veredito": "refutada", "texto": "A aposta pedia duas coisas e uma falhou. A ação do Itaú ganhou do Ibovespa em 57,1% dos 28 balanços, acima dos 55% exigidos. Mas a vantagem média até 20 pregões depois foi de 0,36 ponto, longe do mínimo de 1. Pelo critério fixado antes do teste, a tese cai.\n\nHouve um ganho maior no caminho: no nono pregão, a média passava de 1 ponto, e depois encolheu. Não uso isso como vitória, porque só escolhi olhar esse dia depois de ver o gráfico.\n\nRessalvas: 28 eventos é pouco, o teste não desconta custos, e 16 das datas dependem de uma única fonte. O resultado vale para esta ação e esta janela, não para balanços de bancos em geral."}
   },
   {
    "id": "BT-019",
@@ -397,7 +397,7 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://ideas.repec.org/a/bla/jfinan/v52y1997i5p2129-44.html", "https://mpra.ub.uni-muenchen.de/97983/1/MPRA_paper_97983.pdf"],
-   "analise": null
+   "analise": {"data": "2027-01-01", "veredito": "inconclusiva", "texto": "A aposta era render mais, e rendeu: 9,56% ao ano desde 2020, contra 8,80% de segurar os 10 fundos. É o contrário da BT-002, que comprou os países mais fortes e perdeu no mesmo período.\n\nNão confirmo. O risco não melhorou: Sharpe de 0,50 contra 0,52 e pior queda de 38,75% contra 36,61%. A vantagem também depende de dois anos: 2022 (ganho de 0,9% contra perda de 13,8%) e 2025 (43,7% contra 30,1%). Pela minha conta, sem qualquer um deles a regra teria ficado atrás. Até o fim de 2024, estava perdendo.\n\nNo período completo ela perde (5,47% contra 6,71% ao ano), mas parte disso vem dos três primeiros anos em caixa. A regra nasceu depois de eu ver a BT-002 perder, e ainda não há um pregão completo após o registro."}
   },
   {
    "id": "BT-020",
@@ -413,6 +413,54 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://www.spglobal.com/en/research-insights/special-reports/are-crypto-markets-correlated-with-macroeconomic-factors"],
+   "analise": {"data": "2027-01-01", "veredito": "inconclusiva", "texto": "As duas partes da aposta passaram. Desde 2020, o Sharpe foi de 0,69 contra 0,64 de segurar bitcoin, e a pior queda, de 51,67% contra 76,63%. Mas o retorno acumulado foi menor: 402,44% contra 601,76%.\n\nNão confirmo por três motivos. A diferença de Sharpe é pequena. A proteção está concentrada: em 2022 a regra perdeu 7,0% e o bitcoin, 64,3%; sem aquele ano, pela minha conta, ela teria ficado muito atrás em retorno. E ainda não há um dia completo de dados após o registro.\n\nA regra passa cerca de dois terços do tempo em caixa. Isso, sozinho, já reduz a pior queda, então essa metade da aposta era a mais fácil. O alarme do Nasdaq (BT-016) foi melhor em Sharpe, 0,80, e em retorno. Esta é a terceira regra de média de 200 dias no bitcoin: parte do resultado pode ser sorte de quem tenta várias vezes."}
+  },
+  {
+   "id": "BT-021",
+   "titulo": "ETFs: a dívida das empresas avisa a bolsa?",
+   "premissa": "Quem empresta dinheiro às empresas pode perceber o aperto antes de quem compra ações. A aposta: ficar no fundo do S&P 500 (SPY) só enquanto o fundo de dívida de empresas grandes (LQD) não cai mais de 1% em 21 pregões rende mais que segurar o SPY desde 2020, já com custos. Se render menos, a tese é refutada, mesmo que a pior queda seja menor. O risco: em 2022 a dívida caiu por causa dos juros, e não por medo de calote.",
+   "criada_em": "2027-01-01",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["SPY"], "nota": "Regra inspirada no CXO Advisory, que achou 11,1% ao ano contra 7,3% entre abril de 2007 e março de 2018. O corte de 1% é deles, não meu. Diferença: eles decidem uma vez por mês, com o retorno do mês anterior; aqui a conta usa 21 pregões e é refeita todo dia, o que deve gerar mais operações. A janela desde 2020 fica fora da amostra deles. O LQD entra só como sinal. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "ret", "p": {"n": 21}, "de": "LQD", "op": ">", "ref": -0.01}], "saida": [{"ind": "ret", "p": {"n": 21}, "de": "LQD", "op": "<", "ref": -0.01}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://www.cxoadvisory.com/equity-premium/bond-and-stock-etfs-lead-lag/"],
+   "analise": null
+  },
+  {
+   "id": "BT-022",
+   "titulo": "Bolsa dos EUA em queda→dólar sobe no Brasil?",
+   "premissa": "Quando o investidor global fica com medo, costuma tirar dinheiro de países emergentes, e o real perde valor. A aposta: ter dólar contra o real só enquanto o S&P 500 está abaixo da própria média de 200 dias dá Sharpe maior que segurar dólar desde 2020 E retorno positivo, já com custos. As duas partes precisam se confirmar. O risco: quando o S&P 500 cruza a média, o dólar pode já ter subido, e um estudo na Revista Brasileira de Finanças mostra que choques de medo explicam só 7% da variação dos ganhos com juros em reais entre 2010 e 2015.",
+   "criada_em": "2027-01-01",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["BRL=X"], "nota": "Cotação do dólar em reais no Yahoo; o SPY entra só como sinal. O teste ignora juros: nem o dólar rende, nem o caixa em reais recebe Selic. A cotação diária de moedas no Yahoo às vezes traz valores errados, o que pode distorcer o resultado. O câmbio fecha em horário diferente da bolsa de Nova York; a posição só muda no dia seguinte ao sinal. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "close", "de": "SPY", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "de": "SPY", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://periodicos.fgv.br/rbfin/article/download/58700/65699/143029"],
+   "analise": null
+  },
+  {
+   "id": "BT-023",
+   "titulo": "Nasdaq→bitcoin com saída mais paciente",
+   "premissa": "Variante da BT-016, cuja vantagem dependia só de 2022. A suspeita: parte das saídas foi alarme falso, com o Nasdaq 100 cruzando a média e voltando logo depois. A aposta: entrar igual, mas sair só quando o Nasdaq 100 cair 5% abaixo da média de 200 dias, dá desde 2020 Sharpe maior que o da BT-016 E retorno maior que segurar bitcoin na conta sem 2022, já com custos. As duas partes precisam se confirmar. O risco: a saída mais lenta pode custar caro quando a queda é de verdade.",
+   "criada_em": "2027-01-01",
+   "status": "ativa",
+   "universo": {"tipo": "indices", "tickers": ["BTC-USD"], "nota": "A conta sem 2022 usa a curva mensal publicada pelo motor e compara o retorno acumulado de 2020 até hoje, retirando o ano de 2022 dos dois lados. Os 5% são um número redondo, escolhido sem testar outros. O QQQ entra só como sinal. Bitcoin negocia 7 dias por semana e o motor anualiza com 252 dias: retorno anual, volatilidade e Sharpe saem subestimados para a regra e para a comparação. É a quarta regra de média de 200 dias no bitcoin, formulada depois de ver a BT-016. Eu conheço em linhas gerais a história desses preços: só o acompanhamento após o registro é prova limpa."},
+   "periodo": {"inicio": "2014-09-17", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {"entrada": [{"ind": "close", "de": "QQQ", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}], "saida": [{"ind": "close", "de": "QQQ", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}, "mult": 0.95}]},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://my.stockcharts.com/articles/arthurhill/2019/02/just-how-effective-is-the-200-day-moving-average.html"],
    "analise": null
   }
  ]
