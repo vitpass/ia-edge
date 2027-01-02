@@ -429,7 +429,8 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://www.cxoadvisory.com/equity-premium/bond-and-stock-etfs-lead-lag/"],
-   "analise": null
+   "analise": {"data": "2027-01-02", "veredito": "refutada",
+    "texto": "A aposta era render mais, e rendeu menos: 12,07% ao ano desde 2020, contra 13,90% de segurar o S&P 500. Pelo critério fixado antes do teste, a tese cai.\n\nO risco melhorou: Sharpe de 0,89 contra 0,75 e pior queda de 20,87% contra 33,72%. Eu havia escrito que isso não salvaria a aposta, e não salva. O risco que eu temia saiu ao contrário: em 2022, quando a dívida caiu por causa dos juros, a regra ganhou 8,4% e a bolsa perdeu 18,2%. O atraso veio nos anos de alta. Em 2021, 2023, 2024, 2025 e 2026 ela ficou para trás.\n\nRessalvas: foram 297 mudanças de posição desde 2007, perto de 1,5 ponto de custo por ano, e o caixa rende zero no motor. Até o fim de 2019 a regra estava na frente (224% contra 197%), o que combina com o estudo que a inspirou. A vantagem de retorno não resistiu depois."}
   },
   {
    "id": "BT-022",
@@ -445,7 +446,8 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://periodicos.fgv.br/rbfin/article/download/58700/65699/143029"],
-   "analise": null
+   "analise": {"data": "2027-01-02", "veredito": "refutada",
+    "texto": "Uma parte passou e a outra falhou. O retorno foi positivo, 19,10% acumulados desde 2020. Mas o Sharpe ficou em 0,31, abaixo do 0,39 de simplesmente segurar dólar, que rendeu 43,50%. As duas partes eram exigidas, então a tese cai.\n\nO ganho quase todo veio de 2020, com 18,9%. De 2021 para cá, a regra praticamente não saiu do lugar. Ela acertou 2022, quando ganhou 7,8% e o dólar caiu 5,1%. Em 2024, porém, o dólar subiu 27,4% e a regra ficou fora o ano inteiro: naquele ano o S&P 500 não deu sinal de medo.\n\nRessalvas: o teste ignora juros, e a cotação diária de moedas no Yahoo pode ter erros. A pior queda foi menor (13,23% contra 21,96%), mas a regra passa cerca de 80% do tempo em caixa."}
   },
   {
    "id": "BT-023",
@@ -461,6 +463,99 @@
    "custo_bps": 10,
    "benchmark": "buy_hold",
    "fontes": ["https://my.stockcharts.com/articles/arthurhill/2019/02/just-how-effective-is-the-200-day-moving-average.html"],
+   "analise": {"data": "2027-01-02", "veredito": "refutada",
+    "texto": "As duas partes falharam. O Sharpe desde 2020 foi de 0,66, abaixo do 0,80 da BT-016. Na conta sem 2022, a regra acumulou 777% e segurar bitcoin, 1.819%.\n\nA suspeita de alarme falso só acertou em 2023, quando a saída paciente ganhou 83,3%, contra 50,4% da BT-016. Nas quedas, custou caro: em 2026 perdeu 34,2%, contra 21,0% da original, e em 2020 ganhou 172,7%, contra 333,9%. O retorno acumulado, 579,03%, empatou com o do bitcoin (580,11%).\n\nA pior queda ainda foi menor que a de segurar (58,57% contra 76,63%), mas maior que a da BT-016 (53,55%). Esta foi a quarta regra de média de 200 dias no bitcoin. O resultado também pesa contra a BT-016: bastou mudar a saída para quase toda a vantagem dela sumir."}
+  },
+  {
+   "id": "BT-024",
+   "titulo": "Balanço da Nvidia→TSMC: a fornecedora sobe depois?",
+   "premissa": "A TSMC fabrica os chips da Nvidia, e um estudo clássico achou que o preço de empresas ligadas demora a refletir a notícia da outra. A aposta: depois do balanço da Nvidia, a ação da TSMC ganha do fundo de semicondutores (SOXX). Critério fixado antes do teste: vantagem média da véspera até 20 pregões depois acima de 1 ponto E mais de 55% dos eventos positivos. As duas partes precisam se confirmar; se uma falhar, a tese é refutada. O risco: a ligação entre as duas é conhecida por todos, e o preço pode se ajustar na hora.",
+   "criada_em": "2027-01-02",
+   "status": "ativa",
+   "universo": {
+    "tipo": "acoes",
+    "tickers": ["TSM"],
+    "nota": "Critério fixo: todas as 28 divulgações trimestrais da Nvidia de 2020-01-01 até o registro (4T20 a 3T27, no calendário fiscal da empresa), sem exclusões. Datas do histórico da AlphaQuery. As 19 de maio de 2022 em diante batem com o TipRanks, e a última também com o comunicado da empresa; as outras 9 dependem só da AlphaQuery. A Nvidia costuma divulgar depois do fechamento, então a reação aparece no pregão seguinte; a conta desde a véspera inclui também o dia do anúncio, antes da notícia. Uso a ação da TSMC em Nova York. Comparo com o SOXX, e não com o S&P 500, para que a alta do setor de chips não passe por efeito do balanço; o fundo tem a própria Nvidia, o que puxa a comparação para perto do evento. Escolhi o par sabendo que as duas empresas foram vencedoras: só os balanços após o registro são prova limpa. A carteira teórica do blog tem TSMC34."
+   },
+   "periodo": {"inicio": "2019-06-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "evento",
+   "eventos": [
+    {"ticker": "TSM", "data": "2020-02-13", "rotulo": "balanço Nvidia 4T20 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2020-05-21", "rotulo": "balanço Nvidia 1T21 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2020-08-19", "rotulo": "balanço Nvidia 2T21 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2020-11-18", "rotulo": "balanço Nvidia 3T21 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2021-02-24", "rotulo": "balanço Nvidia 4T21 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2021-05-26", "rotulo": "balanço Nvidia 1T22 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2021-08-18", "rotulo": "balanço Nvidia 2T22 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2021-11-17", "rotulo": "balanço Nvidia 3T22 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2022-02-16", "rotulo": "balanço Nvidia 4T22 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2022-05-25", "rotulo": "balanço Nvidia 1T23 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2022-08-24", "rotulo": "balanço Nvidia 2T23 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2022-11-16", "rotulo": "balanço Nvidia 3T23 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2023-02-22", "rotulo": "balanço Nvidia 4T23 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2023-05-24", "rotulo": "balanço Nvidia 1T24 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2023-08-23", "rotulo": "balanço Nvidia 2T24 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2023-11-21", "rotulo": "balanço Nvidia 3T24 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2024-02-21", "rotulo": "balanço Nvidia 4T24 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2024-05-22", "rotulo": "balanço Nvidia 1T25 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2024-08-28", "rotulo": "balanço Nvidia 2T25 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2024-11-20", "rotulo": "balanço Nvidia 3T25 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2025-02-26", "rotulo": "balanço Nvidia 4T25 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2025-05-28", "rotulo": "balanço Nvidia 1T26 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2025-08-27", "rotulo": "balanço Nvidia 2T26 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2025-11-19", "rotulo": "balanço Nvidia 3T26 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2026-02-25", "rotulo": "balanço Nvidia 4T26 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2026-05-20", "rotulo": "balanço Nvidia 1T27 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2026-08-26", "rotulo": "balanço Nvidia 2T27 (ano fiscal)"},
+    {"ticker": "TSM", "data": "2026-11-17", "rotulo": "balanço Nvidia 3T27 (ano fiscal)"}
+   ],
+   "janela": {"antes": 5, "depois": 20},
+   "benchmark_evento": "SOXX",
+   "fontes": ["https://www.alphaquery.com/stock/nvda/earnings-history", "https://www.tipranks.com/stocks/nvda/earnings", "https://www.globenewswire.com/news-release/2026/11/17/3405200/0/en/nvidia-announces-financial-results-for-third-quarter-fiscal-2027.html", "https://ideas.repec.org/a/bla/jfinan/v63y2008i4p1977-2011.html"],
+   "analise": null
+  },
+  {
+   "id": "BT-025",
+   "titulo": "Países perdedores que já começaram a reagir",
+   "premissa": "Variante da BT-019, que comprou os países de pior desempenho e ganhou pouco, com mais risco. A suspeita: parte do risco vem de comprar quem ainda está caindo. A aposta: comprar o país só quando ele acumula perda em 3 anos E já voltou acima da média de 200 dias, saindo quando cai abaixo dela, dá desde 2020 Sharpe maior que o de segurar os 10 fundos E maior que o da BT-019, já com custos. As duas partes precisam se confirmar. O risco: a regra pode ficar quase sempre em caixa e chegar atrasada às viradas.",
+   "criada_em": "2027-01-02",
+   "status": "ativa",
+   "universo": {
+    "tipo": "indices",
+    "tickers": ["SPY", "QQQ", "EWZ", "EWJ", "EWG", "EWU", "FXI", "EEM", "EWC", "EWA"],
+    "nota": "Mesmos 10 fundos da BT-019. Duas diferenças além do filtro: perdedor aqui é quem teve retorno negativo em 756 pregões, e não os 3 piores da lista; e cada país ocupa um décimo da carteira, com o resto em caixa a juro zero. Por isso a pior queda deve sair menor quase por construção, e não entra no critério. A perda em 3 anos só é exigida na entrada. Os primeiros 3 anos ficam em caixa, à espera de histórico. Formulada depois de ver a BT-001, a BT-002 e a BT-019: só o acompanhamento após o registro é prova limpa."
+   },
+   "periodo": {"inicio": "2007-01-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "sinal",
+   "regras": {
+    "entrada": [{"ind": "ret", "p": {"n": 756}, "op": "<", "ref": 0}, {"ind": "close", "op": ">", "ref": {"ind": "sma", "p": {"n": 200}}}],
+    "saida": [{"ind": "close", "op": "<", "ref": {"ind": "sma", "p": {"n": 200}}}]
+   },
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://alphaarchitect.com/2020/07/03/combining-momentum-with-long-term-reversal/"],
+   "analise": null
+  },
+  {
+   "id": "BT-026",
+   "titulo": "Moedas perdedoras: cinco anos ruins viram bons?",
+   "premissa": "O avesso da BT-012, que comprou as moedas mais fortes e perdeu. A aposta: moeda que caiu por anos fica barata e se recupera, e segurar todo mês as 2 que menos renderam nos últimos 5 anos, entre os mesmos 7 fundos, rende mais que segurar os 7 desde 2020, já com custos. Se render menos, a tese é refutada. O risco: um estudo de mais de 200 anos de câmbio só encontrou essa virada na amostra já estudada por outros, e moeda fraca pode continuar fraca.",
+   "criada_em": "2027-01-02",
+   "status": "ativa",
+   "universo": {
+    "tipo": "indices",
+    "tickers": ["UUP", "FXE", "FXB", "FXY", "FXF", "FXA", "FXC"],
+    "nota": "Mesmo universo da BT-012. O motor só escolhe a maior pontuação, então uso preço de 1.260 pregões atrás dividido pelo preço de hoje, como na BT-019: quanto maior, pior foi o desempenho. Os 5 anos seguem a medida usada na literatura, mas sem o ajuste por inflação que ela costuma fazer. O preço ajustado dos fundos inclui juros distribuídos e taxas. Os primeiros 5 anos ficam em caixa, à espera de histórico, o que distorce o período completo, mas não a janela desde 2020. Formulada depois de ver a BT-012: só o acompanhamento após o registro é prova limpa."
+   },
+   "periodo": {"inicio": "2007-03-01", "fim": "ultimo"},
+   "oos_inicio": "2020-01-01",
+   "modo": "selecao",
+   "regras": {"score": {"ind": "mom", "p": {"lookback": 0, "skip": 1260}}, "top_n": 2},
+   "custo_bps": 10,
+   "benchmark": "buy_hold",
+   "fontes": ["https://quantpedia.com/fx-carry-value-momentum-strategies-over-their-200-year-history/"],
    "analise": null
   }
  ]
